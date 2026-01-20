@@ -1,0 +1,140 @@
+export interface User {
+  id: string;
+  email: string;
+  name: string;
+  createdAt?: string;
+}
+
+export interface AuthResponse {
+  user: User;
+  token: string;
+}
+
+export interface Amaro {
+  id: string;
+  name: string;
+  abv?: number;
+  styleId?: string;
+  description?: string;
+  amarolistUrl?: string;
+  createdAt: string;
+  updatedAt: string;
+  style?: StyleCategory;
+  manufacturers?: AmaroManufacturer[];
+  locations?: AmaroLocation[];
+  flavorProfile?: FlavorProfile;
+  tastingNotes?: TastingNote[];
+}
+
+export interface Manufacturer {
+  id: string;
+  name: string;
+  website?: string;
+}
+
+export interface Location {
+  id: string;
+  city?: string;
+  region?: string;
+  country: string;
+}
+
+export interface StyleCategory {
+  id: string;
+  name: string;
+  description?: string;
+  colorDescription?: string;
+  examples?: string;
+  flavorIntensities?: StyleFlavorIntensity[];
+}
+
+export interface FlavorProfile {
+  id: string;
+  amaroId: string;
+  bitterness?: number;
+  sweetness?: number;
+  citrus?: number;
+  darkFruit?: number;
+  warmSpices?: number;
+  mint?: number;
+  menthol?: number;
+  herbalGrassy?: number;
+  woodResin?: number;
+  floral?: number;
+  vegetal?: number;
+  nutty?: number;
+  vanilla?: number;
+  cocoa?: number;
+  smokyRoasty?: number;
+  body?: string;
+  balance?: string;
+  linger?: string;
+}
+
+export interface TastingNote {
+  id: string;
+  amaroId: string;
+  reviewerId?: string;
+  color?: string;
+  nose?: string;
+  taste?: string;
+  aftertaste?: string;
+  opinion?: string;
+  createdAt: string;
+  reviewer?: Reviewer;
+}
+
+export interface Reviewer {
+  id: string;
+  name: string;
+  source?: string;
+}
+
+export interface AmaroManufacturer {
+  id: string;
+  amaroId: string;
+  manufacturerId: string;
+  manufacturer: Manufacturer;
+}
+
+export interface AmaroLocation {
+  id: string;
+  amaroId: string;
+  locationId: string;
+  isPrimary: boolean;
+  location: Location;
+}
+
+export interface FlavorDescriptor {
+  id: string;
+  name: string;
+}
+
+export interface StyleFlavorIntensity {
+  id: string;
+  styleCategoryId: string;
+  flavorDescriptorId: string;
+  intensity: string;
+  flavorDescriptor: FlavorDescriptor;
+}
+
+export interface UserTastingHistory {
+  id: string;
+  userId: string;
+  amaroId: string;
+  personalNotes?: string;
+  rating?: number;
+  tastedAt: string;
+  updatedAt: string;
+  amaro: Amaro;
+}
+
+export interface PaginatedResponse<T> {
+  data: T[];
+  pagination: {
+    total: number;
+    page: number;
+    limit: number;
+    totalPages: number;
+  };
+}

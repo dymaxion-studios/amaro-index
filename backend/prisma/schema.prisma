@@ -1,0 +1,248 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Core Entities
+model Amaro {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  abv         Float?
+  styleId     String?
+  description String?
+  amarolistUrl String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  style             StyleCategory?    @relation(fields: [styleId], references: [id])
+  flavorProfile     FlavorProfile?
+  tastingNotes      TastingNote[]
+  manufacturers     AmaroManufacturer[]
+  locations         AmaroLocation[]
+  userTastings      UserTastingHistory[]
+
+  @@index([name])
+  @@index([styleId])
+}
+
+model Manufacturer {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  website   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  amaros AmaroManufacturer[]
+
+  @@index([name])
+}
+
+model Location {
+  id        String   @id @default(cuid())
+  city      String?
+  region    String?
+  country   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  amaros AmaroLocation[]
+
+  @@unique([city, region, country])
+  @@index([country])
+}
+
+// Join Tables
+model AmaroManufacturer {
+  id             String   @id @default(cuid())
+  amaroId        String
+  manufacturerId String
+  createdAt      DateTime @default(now())
+
+  amaro        Amaro        @relation(fields: [amaroId], references: [id], onDelete: Cascade)
+  manufacturer Manufacturer @relation(fields: [manufacturerId], references: [id], onDelete: Cascade)
+
+  @@unique([amaroId, manufacturerId])
+  @@index([amaroId])
+  @@index([manufacturerId])
+}
+
+model AmaroLocation {
+  id         String   @id @default(cuid())
+  amaroId    String
+  locationId String
+  isPrimary  Boolean  @default(true)
+  createdAt  DateTime @default(now())
+
+  amaro    Amaro    @relation(fields: [amaroId], references: [id], onDelete: Cascade)
+  location Location @relation(fields: [locationId], references: [id], onDelete: Cascade)
+
+  @@unique([amaroId, locationId])
+  @@index([amaroId])
+  @@index([locationId])
+}
+
+// Flavor and Tasting Data
+model FlavorProfile {
+  id           String  @id @default(cuid())
+  amaroId      String  @unique
+
+  // Rating scales (0-10)
+  bitterness   Float?
+  sweetness    Float?
+  citrus       Float?
+  darkFruit    Float?
+  warmSpices   Float?
+  mint         Float?
+  menthol      Float?
+  herbalGrassy Float?
+  woodResin    Float?
+  floral       Float?
+  vegetal      Float?
+  nutty        Float?
+  vanilla      Float?
+  cocoa        Float?
+  smokyRoasty  Float?
+
+  // Descriptive fields
+  body         String?
+  balance      String?
+  linger       String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  amaro Amaro @relation(fields: [amaroId], references: [id], onDelete: Cascade)
+
+  @@index([amaroId])
+}
+
+model TastingNote {
+  id         String   @id @default(cuid())
+  amaroId    String
+  reviewerId String?
+
+  color      String?
+  nose       String?
+  taste      String?
+  aftertaste String?
+  opinion    String?
+
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  // Relations
+  amaro    Amaro     @relation(fields: [amaroId], references: [id], onDelete: Cascade)
+  reviewer Reviewer? @relation(fields: [reviewerId], references: [id])
+
+  @@index([amaroId])
+  @@index([reviewerId])
+}
+
+model Reviewer {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  source    String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  tastingNotes TastingNote[]
+
+  @@index([name])
+}
+
+// Style Categories and Flavor Matrix
+model StyleCategory {
+  id               String  @id @default(cuid())
+  name             String  @unique
+  description      String?
+  colorDescription String?
+  examples         String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  amaros             Amaro[]
+  flavorIntensities  StyleFlavorIntensity[]
+
+  @@index([name])
+}
+
+model FlavorDescriptor {
+  id   String @id @default(cuid())
+  name String @unique
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  styleIntensities StyleFlavorIntensity[]
+
+  @@index([name])
+}
+
+model StyleFlavorIntensity {
+  id                  String @id @default(cuid())
+  styleCategoryId     String
+  flavorDescriptorId  String
+  intensity           String // "strong", "moderate", "low"
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  styleCategory     StyleCategory     @relation(fields: [styleCategoryId], references: [id], onDelete: Cascade)
+  flavorDescriptor  FlavorDescriptor  @relation(fields: [flavorDescriptorId], references: [id], onDelete: Cascade)
+
+  @@unique([styleCategoryId, flavorDescriptorId])
+  @@index([styleCategoryId])
+  @@index([flavorDescriptorId])
+}
+
+// User Authentication and Personal Tracking
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  // Relations
+  tastingHistory UserTastingHistory[]
+
+  @@index([email])
+}
+
+model UserTastingHistory {
+  id            String   @id @default(cuid())
+  userId        String
+  amaroId       String
+  personalNotes String?
+  rating        Int?     // Personal rating 1-5
+  tastedAt      DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relations
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  amaro Amaro @relation(fields: [amaroId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, amaroId])
+  @@index([userId])
+  @@index([amaroId])
+}

@@ -1,0 +1,386 @@
+,,,,,,,,Amaro Review List,,,
+OrderID,Amaro,Distillery,City,Country,,Status,Match?,Amaro Name,Manufacturer,Origin,Country
+,,,,,,Tasting List only,x,Altvater,Rhön Hessian distillery Dworzak,"Fulda, Germany",Germany
+,,,,,,Tasting List only,x,Amaro al Tartufo Nero di Cascia,Antica Valle Francescana,"Bastia Umbra, Italy",Italy
+,,,,,,Tasting List only,x,Amaro Alpe,Alpe,"Bard, Lombardy, Italy",Italy
+,,,,,,Tasting List only,x,Amaro delle Sacra,Antica Torino,"Rivoli, Piemonte, Italy",Italy
+,,,,,,Tasting List only,x,Amaro Filippi,Filippi,"Rome, Italy",Italy
+,,,,,,Tasting List only,x,Amaro Lys,Alpe,"Bard, Lombardy, Italy",Italy
+,,,,,,Tasting List only,x,Amaro Pellegrino,Pellegrino,"Sicily, Italy",Italy
+,,,,,,Tasting List only,x,Amer Picon,Picon,"Marseille, France",Italy
+,,,,,,Tasting List only,x,Art in the Age Root Liqueur,NO LONGER PRODUCED,"Philadelphia, PA, USA",USA
+,,,,,,Tasting List only,x,Aster Amaro,Victoria James,"New York, NY, USA",USA
+,,,,,,Tasting List only,x,Averna,Averna,"Caltanisseetta, Sicily, Italy",Italy
+,,,,,,Tasting List only,x,Aveze Gentiane Liqueur,Maison Ferrand,,France
+,,,,,,Tasting List only,x,"Barolo Chinato, Cappellano",Cappellano,"Serralung d'Alba, Italy",Italy
+,,,,,,Tasting List only,x,Bigallet Genepi Grand Tetras,Giffard,France,France
+,,,,,,Tasting List only,x,Bràulio,Campari Group,"Valtellina, Lombardy, Italy",Italy
+,,,,,,Tasting List only,x,California Fernet,St. George Spirits,"Alameda, CA, USA",USA
+,,,,,,Tasting List only,x,Clementi Antico China Elixir Liqueur,China Clementi,"Fivizzano, Italy",Italy
+,,,,,,Tasting List only,x,Cynar 70,Campari Group,"Novi Ligure, Alessandria, Italy",Italy
+,,,,,,Tasting List only,x,Distilleria Alpe Genepy Herbetet,Distilleria Alpe,"Hone, Italy",Italy
+,,,,,,Tasting List only,x,Distilleria Alpe Genepy Herbetet Riserva,Distilleria Alpe,"Hone, Italy",Italy
+,,,,,,Tasting List only,x,Dolin Coeur de Genepy 1821,Dolin,France,France
+,,,,,,Tasting List only,x,Dolin Genepy Le Chamois (Des Alpes),Dolin,France,France
+,,,,,,Tasting List only,x,Fernet Cannella,Cannella Spirits,"San Francisco, CA, USA",USA
+,,,,,,Tasting List only,x,Florio Fernet,Cantine Florio,"Sicily, Italy",Italy
+,,,,,,Tasting List only,x,Genepi Des Peres Chartreux,Chartreuse,France,France
+,,,,,,Tasting List only,x,Genepi Guillaumette,Guillaumette,"Orcieres, France",France
+,,,,,,Tasting List only,x,Golden Moon Distillery Ex Gratia Genepy,Golden Moon Distillery,"Golden, CO",USA
+,,,,,,Tasting List only,x,Killepitsch,Likörfabrik Peter Busch GmbH & Co. KG,Dusseldorf,Germany
+,,,,,,Tasting List only,x,Kuemmerling,Kuemmerling KG,Bodenheim,Germany
+,,,,,,Tasting List only,x,L’Orvietan,L'Orvietan,"Orvieto, Umbria, Italy",Italy
+,,,,,,Tasting List only,x,La Canellese Eolo Dio di Vento,La Canallese Distillery,"Piedmont, Italy",Italy
+,,,,,,Tasting List only,x,Lazzaroni Fernet Amaro,Paolo Lazzaroni et Figli,"Lombardy, Italy",Italy
+,,,,,,Tasting List only,x,Liquor Amaro al Tartufo Franciscano,Antica Valle Francescana,"Bastia Umbra, Italy",Italy
+,,,,,,Tasting List only,x,Lo-Fi Gentian Amaro,Lo Fi Aperitifs,"Napa, California, USA",USA
+,,,,,,Tasting List only,x,Lorenzo Inga My Amaro,Lorenzo Inga,"Piedmont, Italy",Italy
+,,,,,,Tasting List only,x,Luxardo Amaro Abano,Luxardo,Torreglia,Italy
+,,,,,,Tasting List only,x,Luxardo Fernet Amaro,Luxardo,Torreglia,Italy
+,,,,,,Tasting List only,x,Never Bitter Amaro,Founding Spirits,"Washington DC, USA",USA
+,,,,,,Tasting List only,x,Nonino,Nonino,"Percoto, Friuli, Italy",Italy
+,,,,,,Tasting List only,x,Opal,Olgerdin Egil Skallagrimsson,,Iceland
+,,,,,,Tasting List only,x,Pio Cesare Barolo Chinato,Pio Cesare,"Alba, Italy",Italy
+,,,,,,Tasting List only,x,Quaglia Genepy,Quaglia,"Castelnuovo Don Bosco, Italy",Italy
+,,,,,,Tasting List only,x,Riga Black Balsam,Latvijas Balzams,Riga,Latvia
+,,,,,,Tasting List only,x,Rossi D'Angers Genepi,Rossi d'Angera,"Angera, Italy",Italy
+,,,,,,Tasting List only,x,Rucolino,Ischia Sapori,"Rucola, Campania, Italy",Italy
+,,,,,,Tasting List only,x,Schiavo Amaro Felsina,Schiavo Grappa,"Costabissara, Vicenza, Italy",Italy
+,,,,,,Tasting List only,x,Schierker Feuerstein,Schierker Feuerstein GmbH & Co. KG,Schierke,Germany
+,,,,,,Tasting List only,x,Tilus L'Amaro al Tartufo,Bibe Fidento Animo,"San Marino, Italy",Italy
+,,,,,,Tasting List only,x,Tilus Liquore al Tartufo,San Marino,"San Marino, Italy",Italy
+,176,,,,,both,x,Wurzelpeter,Wurzelpeter,Berlin,Germany
+34,#04,BroVo Spirits,Everett,US,USA,Map only,,,,,
+98,Amare,Antica Distilleria Petrone,Giugliano in Campania,IT,Italy,Map only,,,,,
+155,Amargo Obrero aperitivo,CEPAS ARGENTINAS SA,Adrogué,AR,Argentina,Map only,,,,,
+40,Amaro 18 Isolabella,Illva Saronno Spa,Milan,IT,Italy,Map only,,,,,
+101,Amaro al Tartufo,Acqualagna Tartufi S.R.L.,Acqualagna,IT,Italy,Map only,,,,,
+103,Amaro al Tartufo Nero Pregiato,Moscatelli Tartufi Norcia s.r.l.,Serravalle,IT,Italy,Map only,,,,,
+120,Amaro All'Olivo,La Locanda Dei Golosi,Perugia,IT,Italy,Map only,,,,,
+124,Amaro Amarischia,Amarischia SPA,Naples,IT,Italy,Map only,,,,,
+80,Amaro Angelino,Ventura Spirits,Ventura,US,USA,Map only,,,,,
+139,Amaro Anorino,Letterpress Distilling,Seattle,US,USA,Map only,,,,,
+33,Amaro Aplomado,Falcon Spirits Distillery,San Francisco,US,USA,Map only,,,,,
+133,Amaro Badel 1862,BADEL 1862,Zagreb,HR,Croatia,Map only,,,,,
+87,Amaro Black Note,Turin Vermouth,Turin,IT,Italy,Map only,,,,,
+153,Amaro Cent'anni,Gagliano Marcati,Verona,IT,Italy,Map only,,,,,
+29,Amaro d'Angera,Rossi d'Angera Distillatori SRI,Verbania,IT,Italy,Map only,,,,,
+18,Amaro D'Erbe,Liquori Zamperoni,Padova,IT,Italy,Map only,,,,,
+120,Amaro D'Erbe La Locanda Dei Golosi,La Locanda Dei Golosi,Perugia,IT,Italy,Map only,,,,,
+111,Amaro dei Sardi,Liquorificio Pacini,Assemini,IT,Italy,Map only,,,,,
+127,Amaro del Diavolo,Labadia S.R.L.,Giugliano in Campania,IT,Italy,Map only,,,,,
+128,Amaro del Gargano,Antica Tradizione,Cerignola,IT,Italy,Map only,,,,,
+5,Amaro dell'Eborista,Distilleria Varnelli Spa,Muccia,IT,Italy,Map only,,,,,
+91,Amaro Della Rocca,Bomapi s.r.l.,Catania,IT,Italy,Map only,,,,,
+99,Amaro delle Alpi,Liquorificio Alta Valle Carmonica,Edolo,IT,Italy,Map only,,,,,
+141,Amaro delle Alpi,Torino Distillati Srl,Turin,IT,Italy,Map only,,,,,
+150,Amaro Dente di Leone,La Valdotaine s.r.l.,Aosta,IT,Italy,Map only,,,,,
+74,Amaro di Angostura,Angostura,Chaguanas,TT,Trinidad And Tobago,Map only,,,,,
+7,Amaro di Bosco,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,Map only,,,,,
+118,Amaro di Chianciano,Gabriello Santoni SRL,Chianciano Terme,IT,Italy,Map only,,,,,
+116,Amaro di Ellicriso,Liquorificio Artigianale Lugas Rosa,Laconi,IT,Italy,Map only,,,,,
+5,Amaro di Erbe Tonico-Digestive,Distilleria Varnelli Spa,Muccia,IT,Italy,Map only,,,,,
+126,Amaro di Fiano,Vini Contrada Azienda Vitivinicola Contrada Di Michele Contrada,Benevento,IT,Italy,Map only,,,,,
+105,Amaro di Non,Zucal Sergio,Merano,IT,Italy,Map only,,,,,
+56,Amaro di Santa Maria al Monte Centenario,Distillerie dei Dogi SRL,Genoa,IT,Italy,Map only,,,,,
+118,Amaro di Toscana,Gabriello Santoni SRL,Chianciano Terme,IT,Italy,Map only,,,,,
+164,Amaro Empolese,China Gambacciani Di Leonardo Gambacciani,Empoli,IT,Italy,Map only,,,,,
+22,"Amaro Erbe ""Vecchia Baita""",Fernet Vittone Dal 1842,Girona,ES,Spain,Map only,,,,,
+20,Amaro Etrusco,Liquori Morelli,Livorno,IT,Italy,Map only,,,,,
+164,Amaro Finitivo,China Gambacciani Di Leonardo Gambacciani,Empoli,IT,Italy,Map only,,,,,
+168,Amaro Flora,Eda Rhyne Distilling Company,Asheville,US,USA,Map only,,,,,
+113,Amaro Gariga,Liquorificio Arigianale Amari & Rosoli,Andria,IT,Italy,Map only,,,,,
+129,Amaro Imperatore,Principe Di Calascio Srl,Pescara,IT,Italy,Map only,,,,,
+29,Amaro Lago Maggiori,Rossi d'Angera Distillatori SRI,Verbania,IT,Italy,Map only,,,,,
+82,Amaro Luigi Francoli,Distillerie Francoli,Novara,IT,Italy,Map only,,,,,
+165,Amaro Magna Grecia,Nobili Di Calabria Srl,Cassano Allo Ionio,IT,Italy,Map only,,,,,
+96,Amaro Mandragola,Riserva Carlo Alberto,Biella,IT,Italy,Map only,,,,,
+170,Amaro Marzadro,Distilleria Marzadro,Trento,IT,Italy,Map only,,,,,
+56,Amaro Menta,Distillerie dei Dogi SRL,Genoa,IT,Italy,Map only,,,,,
+86,Amaro Mondino,Destillerie K. u. S. Schnitzer GbR,Waldkraiburg,DE,Germany,Map only,,,,,
+20,Amaro Morelli,Liquori Morelli,Livorno,IT,Italy,Map only,,,,,
+114,Amaro Murgia,Villacidro Murgia,Iglesias,IT,Italy,Map only,,,,,
+158,Amaro Negroni,Distilleria Negroni srl,Pordenone,IT,Italy,Map only,,,,,
+171,Amaro Nepèta,Testa Dell'acqua,Modica,IT,Italy,Map only,,,,,
+127,Amaro Nero Arancio Labadia,Labadia S.R.L.,Giugliano in Campania,IT,Italy,Map only,,,,,
+92,Amaro Punico,Punico Liquori,Marsala,IT,Italy,Map only,,,,,
+130,Amaro Salento,Amaro Salento,Lecce,IT,Italy,Map only,,,,,
+94,Amaro San Simone,Amaro San Simone Srl,Turin,IT,Italy,Map only,,,,,
+166,Amaro Storico Liqueur Domenis,DOMENIS1898 SRL,Gorizia,IT,Italy,Map only,,,,,
+120,Amaro Tartufo Nero Pregiato La Locanda Dei Golosi,La Locanda Dei Golosi,Perugia,IT,Italy,Map only,,,,,
+99,Amaro Terre Camune,Liquorificio Alta Valle Carmonica,Edolo,IT,Italy,Map only,,,,,
+7,Amaro Trentino,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,Map only,,,,,
+158,Amaro Trevisano,Distilleria Negroni srl,Pordenone,IT,Italy,Map only,,,,,
+166,Amaro Trittico D3,DOMENIS1898 SRL,Gorizia,IT,Italy,Map only,,,,,
+58,Amaro Virgilio,Ilar Pallini,Rome,IT,Italy,Map only,,,,,
+97,Amaro Zeroundici,Zeroundici,Turin,IT,Italy,Map only,,,,,
+95,Amarot,Distillatori di Castelnuovo Don Bosco,Turin,IT,Italy,Map only,,,,,
+133,Antique Pelinkovac,BADEL 1862,Zagreb,HR,Croatia,Map only,,,,,
+26,Aperitivo Select (a Venezia favorite),Montenegro S.R.L.,Modena,IT,Italy,Map only,,,,,
+20,Apertivo S. Luca,Liquori Morelli,Livorno,IT,Italy,Map only,,,,,
+29,Apollo 11,Rossi d'Angera Distillatori SRI,Verbania,IT,Italy,Map only,,,,,
+168,Appalachian Fernet,Eda Rhyne Distilling Company,Asheville,US,USA,Map only,,,,,
+133,Badel Lavov,BADEL 1862,Zagreb,HR,Croatia,Map only,,,,,
+133,Badel Pelinkovac,BADEL 1862,Zagreb,HR,Croatia,Map only,,,,,
+133,Badel Pelinkovac Orange,BADEL 1862,Zagreb,HR,Croatia,Map only,,,,,
+53,Balsam American Amaro. Working with Rare Tea Cellar in Chicago,Pennsylvania Pure Distillers,Pittsburgh,US,USA,Map only,,,,,
+169,Baltimaro Coffee,Baltimore Spirits Company,Baltimore,US,USA,Map only,,,,,
+169,Baltimaro Fernet,Baltimore Spirits Company,Baltimore,US,USA,Map only,,,,,
+169,Baltimaro Szechuan Amaro,Baltimore Spirits Company,Baltimore,US,USA,Map only,,,,,
+149,Barolo Chinato Cocchi,Giulio Cocchi Spumanti,Asti,IT,Italy,Map only,,,,,
+69,Bäska Snaps Med Malört. Swedish in origin. Label owned by Bittermens,Distillerie les Fils d'Emile Pernot,Yverdon-les-Bains,CH,Switzerland,Map only,,,,,
+90,Berto Aperitivo,Antica Distilleria Quaglia,Asti,IT,Italy,Map only,,,,,
+90,Berto Bitter,Antica Distilleria Quaglia,Asti,IT,Italy,Map only,,,,,
+131,Biadina Massagli,China Massagli,Lucca,IT,Italy,Map only,,,,,
+164,Bitter,China Gambacciani Di Leonardo Gambacciani,Empoli,IT,Italy,Map only,,,,,
+27,Bitter Nardini,Grapperia Nardini,Bassano del Grappa,IT,Italy,Map only,,,,,
+31,Black Fox. Originally a Czech company,Stock Spirits Group,Brent,GB,United Kingdom,Map only,,,,,
+142,Boalsart KP Beerenburg,Herman Jansen Beverages Netherlands B.V.,Rotterdam,NL,Netherlands,Map only,,,,,
+143,Bokma Beerenburg,Bokma Distillateurs B.V.,Amsterdam,NL,Netherlands,Map only,,,,,
+146,Boomsma Beerenburger,Boomsma Distilleerderij,Leeuwarden,NL,Netherlands,Map only,,,,,
+85,Borsci San Marzano,Borsci San Marzano SRL,Martina Franca,IT,Italy,Map only,,,,,
+48,Breckenridge Bitter,Breckenridge Distillery,Breckenridge,US,USA,Map only,,,,,
+146,Brons Beerenburg,Boomsma Distilleerderij,Leeuwarden,NL,Netherlands,Map only,,,,,
+34,BroVo Amaro #01,BroVo Spirits,Everett,US,USA,Map only,,,,,
+172,Bully Boy Amaro,Bully Boy Distillers,Boston,US,USA,Map only,,,,,
+72,Byrrh,Pernod,Perpignan,FR,France,Map only,,,,,
+24,C3 Carciofo,Don Ciccio and Figli,"Washington, D.C.",US,USA,Map only,,,,,
+112,Carciò,Fabbrica liquori artigianali San Martino,Assemini,IT,Italy,Map only,,,,,
+141,Carciò Liqueur,Torino Distillati Srl,Turin,IT,Italy,Map only,,,,,
+28,Carlotto Amaro 900,Carlotto,Vicenza,IT,Italy,Map only,,,,,
+28,Carlotto Bitter,Carlotto,Vicenza,IT,Italy,Map only,,,,,
+152,Cedratine,Maison L.N MATTEI - CAP CORSE,Bastia,FR,France,Map only,,,,,
+7,Cent'anni Amaro,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,Map only,,,,,
+45,CH Amaro,CH Distillery,Chicago,US,USA,Map only,,,,,
+45,CH Fernet-Dogma,CH Distillery,Chicago,US,USA,Map only,,,,,
+45,CH-Dogma Amargo de Chile,CH Distillery,Chicago,US,USA,Map only,,,,,
+45,CH-Dogma Bitter Dog,CH Distillery,Chicago,US,USA,Map only,,,,,
+45,CH-Dogma Rubin,CH Distillery,Chicago,US,USA,Map only,,,,,
+131,China Massagli,China Massagli,Lucca,IT,Italy,Map only,,,,,
+24,Cinque Apertivo,Don Ciccio and Figli,"Washington, D.C.",US,USA,Map only,,,,,
+3,Cinzano,Spazio Davide Campari,Milan,IT,Italy,Map only,,,,,
+25,Contratto Aperitif,Contratto,Savona,IT,Italy,Map only,,,,,
+134,Dana Pelinkovec,"Dana, production and sale of beverages, l.l.c.",Novo Mesto,SI,Slovenia,Map only,,,,,
+135,Darna Pelinkovac,Darna Ltd.,Rovinj,HR,Croatia,Map only,,,,,
+88,Dispense Amaro,Asterley Bros.,London,GB,United Kingdom,Map only,,,,,
+157,Doc Herson's Bitter Liqueur,Doc Herson’s Natural Spirits,New York City,US,USA,Map only,,,,,
+24,Don Fernet,Don Ciccio and Figli,"Washington, D.C.",US,USA,Map only,,,,,
+24,Donna Rosa Rabarbaro,Don Ciccio and Figli,"Washington, D.C.",US,USA,Map only,,,,,
+149,Dopo Teatro Cocchi Vermouth Amaro,Giulio Cocchi Spumanti,Asti,IT,Italy,Map only,,,,,
+151,Eda Rhyne Amaro Flora,Eda Rhyne Distillery,Asheville,US,USA,Map only,,,,,
+151,Eda Rhyne Appalachian Fernet,Eda Rhyne Distillery,Asheville,US,USA,Map only,,,,,
+165,Elesir Silano,Nobili Di Calabria Srl,Cassano Allo Ionio,IT,Italy,Map only,,,,,
+,Elfo Rosso,China Gambacciani Di Leonardo Gambacciani,Empoli,IT,Italy,Map only,,,,,
+7,Elisir dello Speziale,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,Map only,,,,,
+81,Elisir di Rabarbaro,Oficina di Farmaceutica di Santa Maria Novella,Florence,IT,Italy,Map only,,,,,
+27,Elixir China Nardini,Grapperia Nardini,Bassano del Grappa,IT,Italy,Map only,,,,,
+147,Elixir d'Anvers,FX de Beukelaer,Brussels,BE,Belgium,Map only,,,,,
+99,Elixir Noreas Cento Anni,Liquorificio Alta Valle Carmonica,Edolo,IT,Italy,Map only,,,,,
+112,Fenù,Fabbrica liquori artigianali San Martino,Assemini,IT,Italy,Map only,,,,,
+93,Fernet 1882,Porta Hnos. S.A,Córdoba,AR,Argentina,Map only,,,,,
+75,Fernet de Fratelli Loreto,Elixir Craft Spirits,Eugene,US,USA,Map only,,,,,
+153,Fernet Gagliano,Gagliano Marcati,Verona,IT,Italy,Map only,,,,,
+27,Fernet Nardini,Grapperia Nardini,Bassano del Grappa,IT,Italy,Map only,,,,,
+31,Fernet Stock,Stock Spirits Group,Brent,GB,United Kingdom,Map only,,,,,
+31,Fernet Stock Leonello,Stock Spirits Group,Brent,GB,United Kingdom,Map only,,,,,
+58,Ferro China Baliva,Ilar Pallini,Rome,IT,Italy,Map only,,,,,
+117,Finò,Bosco Liquori S.R.L.,Catanzaro,IT,Italy,Map only,,,,,
+104,Flora di Monteoliveto,Abbazia di Monte Oliveto Maggiore,Asciano,IT,Italy,Map only,,,,,
+84,Forthave Marseille Amaro,Forthave Spirits,New York City,US,USA,Map only,,,,,
+84,Forthave Red Aperitivo,Forthave Spirits,New York City,US,USA,Map only,,,,,
+115,Frenugiu,Bottiglieria Sanna,Sassari,IT,Italy,Map only,,,,,
+140,Galliano,Maraschi & Quirici Spa,Asti,IT,Italy,Map only,,,,,
+7,Gino,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,Map only,,,,,
+49,Golden Moon Amer Dit Picon,Golden Moon Distillery,Denver,US,USA,Map only,,,,,
+136,Grand Hops Amaro,Greenbar Distillery,Los Angeles,US,USA,Map only,,,,,
+160,Gulch Distillers Burrone Fernet,Gulch Distillers,Helena,US,USA,Map only,,,,,
+146,Haachje,Boomsma Distilleerderij,Leeuwarden,NL,Netherlands,Map only,,,,,
+153,Happy Spritz Aperitivo,Gagliano Marcati,Verona,IT,Italy,Map only,,,,,
+162,Heirloom Alchemes,Bittercube Bitters,Milwaukee,US,USA,Map only,,,,,
+162,Heirloom Creme de Flora,Bittercube Bitters,Milwaukee,US,USA,Map only,,,,,
+162,Heirloom Pineapple Amaro,Bittercube Bitters,Milwaukee,US,USA,Map only,,,,,
+35,Hiver Amer,Bittermens LLC (Dala Spirits),Portland,US,USA,Map only,,,,,
+145,Hooghoudt Authentieke Beerenburg,Hooghoudt distillery,Groningen,NL,Netherlands,Map only,,,,,
+145,Hooghoudt Zachbitter,Hooghoudt distillery,Groningen,NL,Netherlands,Map only,,,,,
+161,Ibisco Bitter Liqueur,Lockhouse Distillery and Bar,Buffalo,US,USA,Map only,,,,,
+38,Inferno Bitter,St. Agrestis,New York City,US,USA,Map only,,,,,
+75,Iris Recetta Originale,Elixir Craft Spirits,Eugene,US,USA,Map only,,,,,
+40,Isolabella Aperitivo,Illva Saronno Spa,Milan,IT,Italy,Map only,,,,,
+40,Isolabella Bitter,Illva Saronno Spa,Milan,IT,Italy,Map only,,,,,
+146,It Pompeblêdsje,Boomsma Distilleerderij,Leeuwarden,NL,Netherlands,Map only,,,,,
+141,Italicus,Torino Distillati Srl,Turin,IT,Italy,Map only,,,,,
+47,J. Rieger & Co. Caffè Amaro,J. Rieger & Co.,Kansas City,US,USA,Map only,,,,,
+64,Jägermeister Manifest,Jägermeister,Salzgitter,DE,Germany,Map only,,,,,
+57,Jannamaro,Ival Sas - Industria Liquori,Sulmona,IT,Italy,Map only,,,,,
+145,Kalmoes Beerenburg,Hooghoudt distillery,Groningen,NL,Netherlands,Map only,,,,,
+12,Kina L'aero D'or,Matter Luginbühl AG,Biel/Bienne,CH,Switzerland,Map only,,,,,
+83,Kurfürstlicher Magenbitter,Preussische Spirituosen Manufaktur Schroff und Stahl,Berlin,DE,Germany,Map only,,,,,
+41,KV14 Aperitiv,Becherovka,Karlovy Vary,CZ,Czech Republic,Map only,,,,,
+152,L.N.Mattei Cap Corse Blanc Aperitif,Maison L.N MATTEI - CAP CORSE,Bastia,FR,France,Map only,,,,,
+28,La China di Carlotto,Carlotto,Vicenza,IT,Italy,Map only,,,,,
+13,Leopold Bros. Aperitivo,Leopold Bros.,Thornton,US,USA,Map only,,,,,
+152,Les Grandes Reserves,Maison L.N MATTEI - CAP CORSE,Bastia,FR,France,Map only,,,,,
+32,Letherbee Besk and Letherbee R. Franklin’s Original Recipe Besk (Malort),Letherbee Distillers,Chicago,US,USA,Map only,,,,,
+31,Limoncè Amaro,Stock Spirits Group,Brent,GB,United Kingdom,Map only,,,,,
+61,Limone Amaro,Distillerie Bepi Tosolini,Gorizia,IT,Italy,Map only,,,,,
+90,Liquore Fernet,Antica Distilleria Quaglia,Asti,IT,Italy,Map only,,,,,
+81,Liquore Mediceo,Oficina di Farmaceutica di Santa Maria Novella,Florence,IT,Italy,Map only,,,,,
+117,Liquore Millefiori,Bosco Liquori S.R.L.,Catanzaro,IT,Italy,Map only,,,,,
+90,Liquore Rabarbaro,Antica Distilleria Quaglia,Asti,IT,Italy,Map only,,,,,
+99,Liquore Tutterbe Premiato Amaro di Boario,Liquorificio Alta Valle Carmonica,Edolo,IT,Italy,Map only,,,,,
+161,Lockhouse Amaro,Lockhouse Distillery and Bar,Buffalo,US,USA,Map only,,,,,
+163,Long Road Distillers Amaro Pazzo,Long Road Distillers,Grand Rapids,US,USA,Map only,,,,,
+108,Lucrezio Mirto,Lucrezio R. Distilleria Berchidda S.R.L.,Berchidda,IT,Italy,Map only,,,,,
+24,Luna Amara,Don Ciccio and Figli,"Washington, D.C.",US,USA,Map only,,,,,
+137,Lyskamm,Herbaline S.N.C. Di Ugo Venara & C.,Novara,IT,Italy,Map only,,,,,
+112,M18,Fabbrica liquori artigianali San Martino,Assemini,IT,Italy,Map only,,,,,
+31,Magister,Stock Spirits Group,Brent,GB,United Kingdom,Map only,,,,,
+132,Maraska Pelinkovac,Maraska,Zadar,HR,Croatia,Map only,,,,,
+156,Margerum Amaro,Margerum Wine Company,Goleta,US,USA,Map only,,,,,
+46,Margerum Amaro,Margerum Wine Company,Ventura,US,USA,Map only,,,,,
+12,Martinazzi Bitter,Matter Luginbühl AG,Biel/Bienne,CH,Switzerland,Map only,,,,,
+30,Martini Bitter,Martini,Asti,IT,Italy,Map only,,,,,
+30,Martini Riserva Speciale Rubino,Martini,Asti,IT,Italy,Map only,,,,,
+30,Martini Rosso,Martini,Asti,IT,Italy,Map only,,,,,
+11,Meletti 1870 Bitter,Ditta Silvio Meletti - Distilleria - Spaccio…,Ascoli Piceno,IT,Italy,Map only,,,,,
+27,Mezzoemezzo Nardini,Grapperia Nardini,Bassano del Grappa,IT,Italy,Map only,,,,,
+159,Mia Amata Amaro,Odd Society Spirits,Burnaby,CA,Canada,Map only,,,,,
+83,Michelberger Forest Herbal Liqueur,Preussische Spirituosen Manufaktur Schroff und Stahl,Berlin,DE,Germany,Map only,,,,,
+83,Michelberger Mountain Herbal Liqueur,Preussische Spirituosen Manufaktur Schroff und Stahl,Berlin,DE,Germany,Map only,,,,,
+112,Mirtajò,Fabbrica liquori artigianali San Martino,Assemini,IT,Italy,Map only,,,,,
+110,Mirto de Domu,Liquoreria Campidano Di Luciano Dessi,Oristano,IT,Italy,Map only,,,,,
+112,Mirto de Sardegna,Fabbrica liquori artigianali San Martino,Assemini,IT,Italy,Map only,,,,,
+111,Mirto di Mirto,Liquorificio Pacini,Assemini,IT,Italy,Map only,,,,,
+107,Mirto di Sardegna,Bresca Dorada S.R.L.,Muravera,IT,Italy,Map only,,,,,
+109,Mirto Zedda Piras,Tenute Sella & Mosca,Sassari,IT,Italy,Map only,,,,,
+154,Montanaro 6 PM aperitivo,Distilleria Dr. M. Montanaro,Alba,IT,Italy,Map only,,,,,
+78,Montanaro Aperitivo,Distilleria Dr. Mario Montanaro,Alba,IT,Italy,Map only,,,,,
+109,Monte Arcuso,Tenute Sella & Mosca,Sassari,IT,Italy,Map only,,,,,
+20,Morelli Bitter,Liquori Morelli,Livorno,IT,Italy,Map only,,,,,
+115,Murta,Bottiglieria Sanna,Sassari,IT,Italy,Map only,,,,,
+152,Myrttei Blanche,Maison L.N MATTEI - CAP CORSE,Bastia,FR,France,Map only,,,,,
+113,Noceamaro,Liquorificio Arigianale Amari & Rosoli,Andria,IT,Italy,Map only,,,,,
+167,Økar Amaro,Applewood Distillery,Gumeracha,AU,Australia,Map only,,,,,
+100,Palènt Amaro,Palènt,Palent,IT,Italy,Map only,,,,,
+31,Pelin 27,Stock Spirits Group,Brent,GB,United Kingdom,Map only,,,,,
+122,Petrus Boonekamp,Wed. A.P. Boonekamp B.V.,Amsterdam,NL,Netherlands,Map only,,,,,
+52,Picon Bière,Les Anciennes Usines Picon,Marseille,FR,France,Map only,,,,,
+52,Picon Bière au Citron,Les Anciennes Usines Picon,Marseille,FR,France,Map only,,,,,
+79,Prickly Ash Bitters,Boot Hill Distillery,Dodge City,US,USA,Map only,,,,,
+127,Quirì,Labadia S.R.L.,Giugliano in Campania,IT,Italy,Map only,,,,,
+62,R. Jelînek Amaro,Rudolf Jelînek,Trenčín,SK,Slovakia,Map only,,,,,
+62,R. Jelînek Fernet,Rudolf Jelînek,Trenčín,SK,Slovakia,Map only,,,,,
+118,Rabarbaro di Santoni,Gabriello Santoni SRL,Chianciano Terme,IT,Italy,Map only,,,,,
+27,Rabarbaro Nardini,Grapperia Nardini,Bassano del Grappa,IT,Italy,Map only,,,,,
+31,Radis Amaro D'Erbe,Stock Spirits Group,Brent,GB,United Kingdom,Map only,,,,,
+6,Ramazzotti Aperitivo Rosato,Pernod Ricard Ramazzotti,Savona,IT,Italy,Map only,,,,,
+6,Ramazzotti Fernet,Pernod Ricard Ramazzotti,Savona,IT,Italy,Map only,,,,,
+6,Ramazzotti Menta,Pernod Ricard Ramazzotti,Savona,IT,Italy,Map only,,,,,
+141,Red Aperitif,Torino Distillati Srl,Turin,IT,Italy,Map only,,,,,
+29,Rossi d'Angera Bitter,Rossi d'Angera Distillatori SRI,Verbania,IT,Italy,Map only,,,,,
+29,Rossi d'Angera Spitz Genziana,Rossi d'Angera Distillatori SRI,Verbania,IT,Italy,Map only,,,,,
+27,Rosso Nardini,Grapperia Nardini,Bassano del Grappa,IT,Italy,Map only,,,,,
+152,Rouge Aperitif,Maison L.N MATTEI - CAP CORSE,Bastia,FR,France,Map only,,,,,
+89,Rowhouse Spirits Demon Weed Amaro,Rowhouse Spirits,Philadelphia,US,USA,Map only,,,,,
+89,Rowhouse Spirits High Street Amaro,Rowhouse Spirits,Philadelphia,US,USA,Map only,,,,,
+89,Rowhouse Spirits Standard Amaro,Rowhouse Spirits,Philadelphia,US,USA,Map only,,,,,
+71,Salers Aperitif la Bounoux Gentiane Liqueur,Distillerie de Terres Rouges,Fuyu,CN,China,Map only,,,,,
+106,Silvio Carta Mirto,Distilleria Silvio Carta,Oristano,IT,Italy,Map only,,,,,
+142,Sonnema Beerenberg,Herman Jansen Beverages Netherlands B.V.,Rotterdam,NL,Netherlands,Map only,,,,,
+125,Strega,Strega Alberti Benevento S P A,Benevento,IT,Italy,Map only,,,,,
+112,Su Zerriu 'e su Cabroni,Fabbrica liquori artigianali San Martino,Assemini,IT,Italy,Map only,,,,,
+72,Suze,Pernod,Perpignan,FR,France,Map only,,,,,
+43,Tattersall Amaro,Tattersall Distilling,Saint Paul,US,USA,Map only,,,,,
+43,Tattersall Americano,Tattersall Distilling,Saint Paul,US,USA,Map only,,,,,
+43,Tattersall Italiano,Tattersall Distilling,Saint Paul,US,USA,Map only,,,,,
+148,Tiber (with Capitoline Vermouth),New Columbia Distillers,"Washington, D.C.",US,USA,Map only,,,,,
+51,Torani Amer,R. Torre and Co.,Daly City,US,USA,Map only,,,,,
+42,Townshend's Bluebird Alpine Liqueur,Thomas and Sons Distillery,Portland,US,USA,Map only,,,,,
+42,Townshend's Kashmiri Amaro,Thomas and Sons Distillery,Portland,US,USA,Map only,,,,,
+87,Turin Fernet Amaro Tuvè,Turin Vermouth,Turin,IT,Italy,Map only,,,,,
+87,Tuvè Bitter,Turin Vermouth,Turin,IT,Italy,Map only,,,,,
+90,Vecchio Amaro Piedmontese,Antica Distilleria Quaglia,Asti,IT,Italy,Map only,,,,,
+83,Weddinger Kräuterlikör,Preussische Spirituosen Manufaktur Schroff und Stahl,Berlin,DE,Germany,Map only,,,,,
+144,Weduwe Joustra Beerenburg,Weduwe S. Joustra & Zn. bv,Sneek,NL,Netherlands,Map only,,,,,
+165,Zagara di Calabria,Nobili Di Calabria Srl,Cassano Allo Ionio,IT,Italy,Map only,,,,,
+105,Zucal Amar,Zucal Sergio,Merano,IT,Italy,Map only,,,,,
+34,#14,BroVo Spirits,Everett,US,USA,both,x,"Project Amaro, Batch 14",Brovo Spirits,"Woodinville, WA, USA",USA
+15,Amara Amaro D'Arancia Rossa,Rossa Sicily,Catania,IT,Italy,both,x,Amara Amaro d’Arancia Rossa,Amara Sicily,"Mt Etna, Sicily, Italy",Italy
+36,Amargo-Vallet,Balance Liquido,Pachuca de Soto,MX,Mexico,both,x,Amargo Vallet Amaro,Imported by Haas Brothers,"Guadalajara, Mexico",Mexico
+102,Amaro al Tartufo Nero di Norcia,Italiana Liquori E Natura Srl,Perugia,IT,Italy,both,x,Amaro al Tartufo Nero di Norcia,Italiana Liquori,"Pontenuovo de Torgiano, Italy",Italy
+7,Amaro Alta Verde,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,both,x,Amaro Alta Verde,Cappeletti,"Trento, Trentino-Alto Adige, Italy",Italy
+44,Amaro Bilaro,Bilaro Spirits,Windsor,US,USA,both,x,Bilaro Amaro,Bilaro Spirits,"Sebastopol, CA, USA",USA
+165,Amaro Calabrisella,Nobili Di Calabria Srl,Cassano Allo Ionio,IT,Italy,both,x,Amaro Calabrisella,Rossa,"Calabria, Italy",
+17,Amaro Ciociaro,Paolucci Liquori,Frosinone,IT,Italy,both,x,Amaro Ciociaro,Paulucci Spirits International Srl,"Sora, Lazio, Italy",Italy
+19,Amaro D'Erbe Nina,La Vigne de Alice,Pordenone,IT,Italy,both,x,Amaro d’Erbe Nina,Vigne Alice,"Veneto, Italy",Italy
+22,Amaro del Sole Vittone. Originally from Milano,Fernet Vittone Dal 1842,Girona,ES,Spain,both,x,Amaro Del Sole Vittone,Vittone,"Milan, Italy",Italy
+77,Amaro dell'Etna,Agrosan Sicilia SAS,Catania,IT,Italy,both,x,Amaro dell'Etna,Agrosan,"Mt Etna, Sicily, Italy",Italy
+24,Amaro Delle Sirene,Don Ciccio and Figli,"Washington, D.C.",US,USA,both,x,Amaro Delle Sirene,Don Ciccio & Figli,"Washington DC, USA",USA
+56,Amaro di Santa Maria al Monte,Distillerie dei Dogi SRL,Genoa,IT,Italy,both,x,Amaro di Santa Maria al Monte,Vignale,"Florence, Italy",Italy
+21,Amaro Lazzaroni,Paolo Lazzaroni E Figli,Milan,IT,Italy,both,x,Amaro Lazzaroni,Paolo Lazzaroni et Figli,"Lombardy, Italy",Italy
+54,Amaro Lucano,Lucano 1894 S.R.L.,Matera,IT,Italy,both,x,Amaro Lucano,Amaro Lucano S.p.A.,"Pisticci, Basilicata, Italy",Italy
+54,Amaro Lucano Anniversario,Lucano 1894 S.R.L.,Matera,IT,Italy,both,x,Lucano Anniversario Amaro,Amaro Lucano S.p.A.,"Pisticci, Basilicata, Italy",Italy
+26,Amaro Montenegro,Montenegro S.R.L.,Modena,IT,Italy,both,x,Amaro Montenegro,San Lazzaro di Savena of Montenegro Srl.,"Bologna, Emiglia-Romana, Italy",Italy
+27,Amaro Nardini,Grapperia Nardini,Bassano del Grappa,IT,Italy,both,x,Amaro Nardini Liqueur,Nardini,"Bassano del Grappa, Veneto, Italy",Italy
+55,Amaro Nonino Quintessentia,Nonino Distillatori,Gorizia,IT,Italy,both,x,Amaro Nonino Quintessentia,Nonino,"Fruili, Italy",Italy
+59,Amaro Segesta,Giuseppe Bianchi Distillati SRL,Marsala,IT,Italy,both,x,Amaro Segesta,Amaro Segesta,"Sicily, Italy",
+7,Amaro Sfumato,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,both,x,Amaro Sfumato Rubarbaro,Cappeletti,"Trento, Trentino-Alto Adige, Italy",Italy
+5,Amaro Sibilla,Distilleria Varnelli Spa,Muccia,IT,Italy,both,x,Amaro Sibilia,,"Le Marche, Italy",Italy
+60,Amaro Sibona,Distilleria Sibona,Alba,IT,Italy,both,x,Amaro Sibona,DISTERILLERIA SIBONA,"Piemonte, Italy",Italy
+117,Amaro Silano,Bosco Liquori S.R.L.,Catanzaro,IT,Italy,both,x,Amaro Silano,Bosco Liquori,,Italy
+24,Amaro Tonico Ferra Kina,Don Ciccio and Figli,"Washington, D.C.",US,USA,both,x,Amaro Tonico Ferro-Kina,Don Ciccio & Figli,"Washington DC, USA",USA
+61,Amaro Tosolini,Distillerie Bepi Tosolini,Gorizia,IT,Italy,both,x,Amaro Tosolini,Distillerie Bepi Tosolini,"Povoletto, Udine, Italy",Italy
+52,Amer Picon,Les Anciennes Usines Picon,Marseille,FR,France,both,x,Amer Picon,Picon,"Marseille, France",
+35,Amère Nouvelle,Bittermens LLC (Dala Spirits),Portland,US,USA,both,x,Bittermens Spirits Amère Nouvelle,Bittermens,"Mayville, NY, USA",USA
+35,Amère Sauvage,Bittermens LLC (Dala Spirits),Portland,US,USA,both,x,Bittermens Spirits Citron Sauvage,Bittermens,"Mayville, NY, USA",USA
+82,Antico Amaro Noveis,Distillerie Francoli,Novara,IT,Italy,both,x,Noveis Antico Amaro,Distillerie Francoli,"Piemonte, Italy",Italy
+3,Aperol,Spazio Davide Campari,Milan,IT,Italy,both,x,Aperol,Campari Group,"Canale, Piedmont, Italy",Italy
+37,Arcane Fernet,Arcane Distilling,New York City,US,USA,both,x,Arcane Fernet,Arcane Distilling,"Brooklyn, NY, USA",USA
+60,Barolo Chinato,Distilleria Sibona,Alba,IT,Italy,both,x,Sibona Barolo Chinato,Sibona Antica Distilleria,"Piobesi d'Alba, Italy",Italy
+41,Becherovka,Becherovka,Karlovy Vary,CZ,Czech Republic,both,x,Becherovka,Jan Becher company,"Karlovy Vary, Czech Republic",Czech Republic
+68,Bigallet China-China Amer Liqueur,Bigallet SAS,Bourgoin-Jallieu,FR,France,both,x,Bigallet China-China,Felix Bigallet,"Lyons, France",France
+1,Branca Menta,Fratelli Branca Distillerie,Milan,IT,Italy,both,x,Branca Menta,Vittone 1842,"Milan, Lombardy, Italy",Italy
+50,Bruto Americano,St. George Spirits,San Francisco,US,USA,both,x,Bruto Americano,,,
+75,Calisaya,Elixir Craft Spirits,Eugene,US,USA,both,x,Calisaya,Andrea Loreto,"Eugene, Oregon, USA",
+3,Campari,Spazio Davide Campari,Milan,IT,Italy,both,x,Campari,Campari Group,"Novi Ligure, Alessandria, Italy",Italy
+7,Cappelletti Pasubio Vino Amaro,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,both,x,Pasubio Vino Amaro,Cappelletti,"Aldeno, Trentino-Alto Adige, Italy",Italy
+7,Cappelletti Vino Aperitivo Americano Rosso,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,both,x,Aperitivo Cappeletti,Antica Erboristeria Cappelletti,"Aldeno, Trentino-Alto Adige, Italy",Italy
+16,Cardamaro,Tosti Giovanni Bosca,Savona,IT,Italy,both,x,Cardamaro Vino Amaro,Bosca,"Piemonte, Italy",Italy
+25,Contratto Bitter,Contratto,Savona,IT,Italy,both,x,Contratto Bitter,Contratto,"Asti, Italy",Italy
+25,Contratto Liquore Fernet,Contratto,Savona,IT,Italy,both,x,Contratto Liqueur Fernet,Giorgio Riveti,"Canelli, Asti, Italy",Italy
+3,Cynar,Spazio Davide Campari,Milan,IT,Italy,both,x,Cynar,Campari Group,"Novi Ligure, Alessandria, Italy",Italy
+164,Elisir China,China Gambacciani Di Leonardo Gambacciani,Empoli,IT,Italy,both,x,Elixir China Gambacciani,Empoli FI,"Tuscany, Italy",Italy
+81,Elisir di China,Oficina di Farmaceutica di Santa Maria Novella,Florence,IT,Italy,both,x,Sm Novella Elisir Di China,Santa Maria Novella,"Firenze, Italy",Italy
+7,Elisir Novasalus,Antica Erboristeria dott. Cappelletti,Trento,IT,Italy,both,x,Elisir Novasalus,Cappelletti,"Aldeno, Trentino-Alto Adige, Italy",Italy
+81,Elisir Stomatico,Oficina di Farmaceutica di Santa Maria Novella,Florence,IT,Italy,both,x,Sm Novella Elisir Stomatico,Santa Maria Novella,"Florence, Italy",Italy
+1,Fernet Branca,Fratelli Branca Distillerie,Milan,IT,Italy,both,x,Fernet Branca,Vittone 1842,"Milan, Lombardy, Italy",Italy
+12,Fernet del Frate Angelico,Matter Luginbühl AG,Biel/Bienne,CH,Switzerland,both,x,Fernet del Frante Angelico,Tempus Fugit,Switzerland,Switzerland
+33,Fernet Francisco,Falcon Spirits Distillery,San Francisco,US,USA,both,x,Fernet Francisco,Fernet Francisco,"San Francisco, California, USA",USA
+13,Fernet Leopold Highland Amaro,Leopold Bros.,Thornton,US,USA,both,x,Fernet Leopold Highland Amaro,Leopold Brothers,"Denver, Colorado, USA",USA
+22,Fernet Vittone,Fernet Vittone Dal 1842,Girona,ES,Spain,both,x,Fernet Vittone,Vittone 1842,"Milan, Lombardy, Italy",Italy
+36,Fernet-Vallet,Balance Liquido,Pachuca de Soto,MX,Mexico,both,x,Fernet-Vallet Aperitivo,Imported by Haas Brothers,"Guadalajara, Mexico",Mexico
+140,Galliano L'Aperitivo,Maraschi & Quirici Spa,Asti,IT,Italy,both,x,Galliano L’Aperitivo,Lucas Bols,"Livorno, Tuscany, Italy",Italy
+123,Gammel Dansk,Arcus Gruppen AS,Hagan,NO,Norway,both,x,Gammel Dansk,Aalborg,"Dalby, Denmark",Denmark
+12,Gran Classico,Matter Luginbühl AG,Biel/Bienne,CH,Switzerland,both,x,Gran Classico,imported by Tempus Fugit Spirits,"Bern, Switzerland",Switzerland
+136,Grand Poppy Amaro,Greenbar Distillery,Los Angeles,US,USA,both,x,Grand Poppy Amaro,Greenbar Distillery,"LA, California, United States",
+64,Jägermeister,Jägermeister,Salzgitter,DE,Germany,both,x,Jägermeister,Mast-Jägermeister SE,"Wolfenbüttel, Germany",Germany
+70,Jeppson's Malört,Carl Jeppson Company,Chicago,US,USA,both,x,Jeppson's Malört,Carl Jeppson Company,"Chicago, IL, USA",USA
+32,Letherbee Fernet,Letherbee Distillers,Chicago,US,USA,both,x,Letherbee Fernet,Leatherbee,"Chicago, Illinois, USA",USA
+10,Luxardo Aperitivo,Luxardo Distillery,Torreglia,IT,Italy,both,x,Luxardo Aperitivo,Luxardo,Torreglia,Italy
+10,Luxardo Bitter,Luxardo Distillery,Torreglia,IT,Italy,both,x,Luxardo Bitter Bianco Liqueur,Luxardo,Torreglia,Italy
+11,Meletti,Ditta Silvio Meletti - Distilleria - Spaccio…,Ascoli Piceno,IT,Italy,both,x,Meletti Amaro,Meletti,"Le Marche, Italy",Italy
+138,Pacific Northwest Amaro,the woods spirit co.,Burnaby,CA,Canada,both,x,Pacific Northwest Amaro,The Woods Spirit Co.,"Vancouver, BC, Canada",Canada
+14,Peychaud's Aperitivo,Buffalo Trace Distillery,Frankfort,US,USA,both,x,Peychaud's Aperitivo,Sazerac Co.,"Metairie, Louisiana, USA",
+40,Rabarbaro Zucca,Illva Saronno Spa,Milan,IT,Italy,both,x,Zucca Rabarbaro Amaro,,"Saronno, Lombardy, Italy",Italy
+6,Ramazzotti,Pernod Ricard Ramazzotti,Savona,IT,Italy,both,x,Amaro Felsina Ramazzotti,Ramazzotti,"Canelli, Asti, Italy",
+35,Salmiakki Dala,Bittermens LLC (Dala Spirits),Portland,US,USA,both,x,Salmiakki Dala,Dala Spirits/Bittermens,Iceland,Iceland
+66,Schwartzhog Kräuter Liqueur,Hardenberg-Wilthen AG,Göttingen,DE,Germany,both,x,Schwartzhog,,Wilthen,Germany
+76,Southern Amaro,High Wire Distilling,Charleston,US,USA,both,x,Southern Amaro,High Wire Distilling Company,"Charleston, SC, USA",USA
+38,St. Agrestis Amaro,St. Agrestis,New York City,US,USA,both,x,St. Agrestis Amaro,Saint Agrestis,"Brooklyn, NY, USA",USA
+43,Tattersall Fernet,Tattersall Distilling,Saint Paul,US,USA,both,x,Tattersall Fernet,Tattersall Distilling,"Minneapolis, Minnesota, USA",USA
+121,Tilus,Liquorificio San Marino,Rimini,IT,Italy,both,x,Tilus Liquore al Tartufo,San Marino,"San Marino, Italy",
+42,Townshend's Pacific Northwest Fernet,Thomas and Sons Distillery,Portland,US,USA,both,x,Townshend’s Pacific Northwest Fernet,Townshend,"Portland, Oregon, usa",USA
+63,Underberg,Underberg AG,Krefeld,DE,Germany,both,x,Underberg,,"Dietlikon/Zurich, Switzerland",Switzerland
+23,Vecchio Amaro del Capo,Distilleria F.lli Caffo S.r.l.,Vibo Valentia,IT,Italy,both,x,Vecchio Amaro Del Capo,Caffo,"Limbadi, Calabria, Italy",Italy
+73,Wolfberger Wolfamer Liqueur a L'orange,Wolfberger Distillery,Mulhouse,FR,France,both,x,Wolfberger Wolfamer Liqueur a l’Orange,Wolfberger,"Alsace, France",France
+39,Zwack Unicum and Mecseki Itóka,Zwack Unicum,Budapest,HU,Hungary,both,x,Zwack Unicum,Zwack,"Budapest, Hungary",Hungary

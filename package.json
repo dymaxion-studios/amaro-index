@@ -1,0 +1,21 @@
+{
+  "name": "amaro-index",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jackhulbertpdx/amaro-index.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jackhulbertpdx/amaro-index/issues"
+  },
+  "homepage": "https://github.com/jackhulbertpdx/amaro-index#readme"
+}

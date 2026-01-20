@@ -1,1 +1,336 @@
-# amaro-index
+# Amaro Index
+
+A comprehensive web application for cataloging and managing amaro varieties, tasting notes, and flavor profiles. Built with a fully normalized database and RESTful API with complete CRUD functionality.
+
+## Project Overview
+
+The Amaro Index transforms three spreadsheets containing amaro data into a normalized, queryable database with a full-featured API. The system includes:
+
+- **514 Amaros** with detailed information
+- **295 Manufacturers**
+- **187 Locations** across 12+ countries
+- **16 Style Categories** with flavor profiles
+- **251 Reviewers** and tasting notes
+- **30 Flavor Descriptors** with intensity mappings
+
+## Technology Stack
+
+### Backend
+- **Node.js + TypeScript** - Type-safe server-side development
+- **Express** - RESTful API framework
+- **Prisma ORM** - Database modeling and migrations
+- **PostgreSQL** - Relational database (via Prisma Postgres)
+- **csv-parse** - CSV data transformation
+
+## Project Structure
+
+```
+amaro-index/
+├── backend/
+│   ├── src/
+│   │   ├── controllers/      # Request handlers for each entity
+│   │   ├── routes/            # API route definitions
+│   │   ├── scripts/           # Data transformation & seeding
+│   │   │   ├── parseTastingNotes.ts
+│   │   │   ├── parseVarieties.ts
+│   │   │   ├── parseMapAlignment.ts
+│   │   │   └── seed.ts
+│   │   └── index.ts           # Express server entry point
+│   ├── prisma/
+│   │   ├── schema.prisma      # Database schema
+│   │   └── migrations/        # Database migrations
+│   └── package.json
+├── seeds/                      # Original CSV data files
+└── README.md
+```
+
+## Database Schema
+
+### Core Entities
+
+**Amaro**
+- Primary entity containing name, ABV, style, description
+- Relations to manufacturers, locations, flavor profiles, and tasting notes
+
+**Manufacturer**
+- Company information for amaro producers
+
+**Location**
+- Geographic data (city, region, country)
+
+**StyleCategory**
+- Amaro style classifications (aperitivo, fernet, alpine, etc.)
+- Linked to flavor intensity matrix
+
+**FlavorProfile**
+- Numeric ratings (0-4) for flavor dimensions
+- Includes: bitterness, sweetness, citrus, dark fruit, spices, mint, herbs, wood, floral, vegetal, nutty, vanilla, cocoa, smoky
+
+**TastingNote**
+- Descriptive tasting information
+- Color, nose, taste, aftertaste, opinion
+- Linked to reviewers
+
+**Reviewer**
+- People and sources who provided tasting notes
+
+**FlavorDescriptor & StyleFlavorIntensity**
+- Normalized flavor matrix from the varieties spreadsheet
+- Maps flavor descriptors to style categories with intensity levels (strong/moderate/low)
+
+## API Endpoints
+
+### Amaros
+- `GET /api/amaros` - List all amaros (with pagination, search, and filtering)
+  - Query params: `page`, `limit`, `search`, `style`, `country`, `manufacturer`
+- `GET /api/amaros/:id` - Get single amaro with all relations
+- `POST /api/amaros` - Create new amaro
+- `PUT /api/amaros/:id` - Update amaro
+- `DELETE /api/amaros/:id` - Delete amaro
+- `PUT /api/amaros/:id/flavor-profile` - Add/update flavor profile
+- `POST /api/amaros/:id/tasting-notes` - Add tasting note
+
+### Manufacturers
+- `GET /api/manufacturers` - List all manufacturers
+- `GET /api/manufacturers/:id` - Get manufacturer with amaros
+- `POST /api/manufacturers` - Create manufacturer
+- `PUT /api/manufacturers/:id` - Update manufacturer
+- `DELETE /api/manufacturers/:id` - Delete manufacturer
+
+### Locations
+- `GET /api/locations` - List all locations
+- `GET /api/locations/:id` - Get location with amaros
+- `POST /api/locations` - Create location
+- `PUT /api/locations/:id` - Update location
+- `DELETE /api/locations/:id` - Delete location
+
+### Style Categories
+- `GET /api/style-categories` - List all styles with flavor intensities
+- `GET /api/style-categories/:id` - Get style with amaros
+
+### Reviewers
+- `GET /api/reviewers` - List all reviewers
+- `GET /api/reviewers/:id` - Get reviewer with tasting notes
+
+### Health Check
+- `GET /api/health` - API health status
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**
+```bash
+cd amaro-index/backend
+```
+
+2. **Install dependencies**
+```bash
+npm install
+```
+
+3. **Start the database**
+```bash
+npx prisma dev
+```
+This starts a local Prisma Postgres instance.
+
+4. **Run migrations**
+```bash
+npx prisma migrate dev
+```
+
+5. **Seed the database**
+```bash
+npm run seed
+```
+This will parse all CSV files and populate the database with normalized data.
+
+6. **Start the development server**
+```bash
+npm run dev
+```
+
+The API will be available at `http://localhost:3001/api`
+
+### Prisma Studio
+
+To explore and edit data visually:
+```bash
+npx prisma studio
+```
+
+## Data Transformation
+
+The project includes sophisticated CSV parsers that normalize the data:
+
+### Tasting Notes Parser
+- Extracts 514 amaro entries with full details
+- Parses flavor profiles (0-4 scale ratings)
+- Extracts tasting notes and reviewer information
+- Handles location data (city, region, country)
+
+### Varieties Parser
+- Transforms the flavor matrix from wide to normalized format
+- Creates 16 style categories with descriptions and examples
+- Maps 30 flavor descriptors to styles with intensity levels
+- Handles strong/moderate/low intensity classifications
+
+### Map Alignment Parser
+- Reconciles manufacturer and location data
+- Provides fallback data for missing information
+- Maps 384 entries for data enrichment
+
+## Development Scripts
+
+```bash
+npm run dev          # Start dev server with hot reload
+npm run build        # Compile TypeScript to JavaScript
+npm start            # Run production build
+npm run seed         # Seed database from CSV files
+npm run prisma:generate  # Generate Prisma client
+npm run prisma:migrate   # Run database migrations
+npm run prisma:studio    # Open Prisma Studio
+```
+
+## Example API Usage
+
+### Get amaros with filtering
+```bash
+curl "http://localhost:3001/api/amaros?search=campari&limit=10"
+```
+
+### Get specific amaro
+```bash
+curl "http://localhost:3001/api/amaros/:id"
+```
+
+### Create new amaro
+```bash
+curl -X POST http://localhost:3001/api/amaros \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "My Custom Amaro",
+    "abv": 30,
+    "styleId": "..."
+  }'
+```
+
+### Add flavor profile
+```bash
+curl -X PUT http://localhost:3001/api/amaros/:id/flavor-profile \
+  -H "Content-Type: application/json" \
+  -d '{
+    "bitterness": 3,
+    "sweetness": 2,
+    "citrus": 4
+  }'
+```
+
+## Data Sources
+
+The application is seeded from three CSV files in the `seeds/` directory:
+- `Amaro General Flavor Profiles (from Reddit wiki) - Tasting Notes.csv`
+- `Amaro General Flavor Profiles (from Reddit wiki) - Amaro Varieties.csv`
+- `Amaro General Flavor Profiles (from Reddit wiki) - Map alignment.csv`
+
+## Frontend Application
+
+A React-based web application with user authentication and personal tasting tracking.
+
+### Features
+
+- User Registration and Authentication (JWT-based)
+- Browse all amaros in a sortable/filterable table
+- View detailed information for each amaro including:
+  - Basic details (ABV, style, origin, manufacturer)
+  - Flavor profiles with numeric ratings
+  - Tasting notes from reviewers
+- Personal Tasting History
+  - Mark amaros as tasted
+  - Add personal notes and ratings (1-5)
+  - Track your tasting journey
+- Exploration Pages
+  - View all manufacturers in a table
+  - Browse locations by country/region/city
+  - Explore style categories with descriptions and examples
+
+### Frontend Setup
+
+1. Navigate to the frontend directory:
+```bash
+cd frontend
+```
+
+2. Install dependencies (if not already installed):
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+The frontend will be available at `http://localhost:5173` (or another port if 5173 is in use).
+
+### Frontend Stack
+
+- **React 18** with TypeScript
+- **Vite** for fast development and building
+- **React Router** for client-side routing
+- **Axios** for API requests
+- **Context API** for authentication state management
+
+### Pages
+
+- `/` - Browse all amaros (table view with search)
+- `/amaros/:id` - Amaro detail page with add tasting functionality
+- `/dashboard` - Personal tasting history (requires login)
+- `/explore/manufacturers` - View all manufacturers
+- `/explore/locations` - View all locations
+- `/explore/styles` - View all style categories
+- `/login` - User login
+- `/signup` - User registration
+
+### Running the Complete Application
+
+1. Terminal 1 - Database:
+```bash
+cd backend
+npx prisma dev
+```
+
+2. Terminal 2 - Backend API:
+```bash
+cd backend
+npm run dev
+```
+
+3. Terminal 3 - Frontend:
+```bash
+cd frontend
+npm run dev
+```
+
+Then open your browser to the frontend URL (usually `http://localhost:5173`).
+
+## Next Steps
+
+Potential enhancements:
+- [ ] Image upload for amaros
+- [ ] Advanced search with flavor profile matching
+- [ ] Export functionality (CSV, JSON)
+- [ ] API rate limiting and caching
+- [ ] GraphQL API layer
+- [ ] Mobile app
+- [ ] Social features (share tastings, follow users)
+- [ ] Recommendations based on tasting history
+
+## License
+
+ISC
