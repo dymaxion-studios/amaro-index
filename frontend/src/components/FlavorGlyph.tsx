@@ -15,7 +15,7 @@ interface Props {
  * pushed outward by its strength.
  */
 const FlavorGlyph: React.FC<Props> = ({ amaro, size = 64, labels = false, className }) => {
-  const pad = labels ? 62 : 6;
+  const pad = labels ? 78 : 6;
   const box = 200 + pad * 2;
   const c = box / 2;
   const R = 96;

@@ -99,8 +99,10 @@ const BrowseAmaros: React.FC = () => {
 
   const filtered = Boolean(q || style || country || strength);
 
+  // Only land on bottles with a flavor profile: the rest make a dull pour.
   const surprise = () => {
-    const pool = results.length ? results : amaros;
+    const inView = results.filter(hasProfile);
+    const pool = inView.length ? inView : profiled;
     const pick = pool[Math.floor(Math.random() * pool.length)];
     if (pick) navigate(`/amaros/${pick.id}`);
   };
