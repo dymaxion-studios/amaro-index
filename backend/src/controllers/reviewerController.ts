@@ -16,7 +16,7 @@ export const getAllReviewers = async (req: Request, res: Response) => {
 
 export const getReviewerById = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const reviewer = await prisma.reviewer.findUnique({
       where: { id },
       include: {

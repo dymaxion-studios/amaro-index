@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { READ_ONLY } from '../services/api';
 
 const Navigation: React.FC = () => {
   const { isAuthenticated, user, logout } = useAuth();
@@ -82,7 +83,7 @@ const Navigation: React.FC = () => {
                 Logout
               </button>
             </>
-          ) : (
+          ) : READ_ONLY ? null : (
             <>
               <Link to="/login" style={{ color: 'white', textDecoration: 'none' }}>Login</Link>
               <Link to="/signup" style={{ color: 'white', textDecoration: 'none' }}>Sign Up</Link>

@@ -16,7 +16,7 @@ export const getAllManufacturers = async (req: Request, res: Response) => {
 
 export const getManufacturerById = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const manufacturer = await prisma.manufacturer.findUnique({
       where: { id },
       include: {
@@ -59,7 +59,7 @@ export const createManufacturer = async (req: Request, res: Response) => {
 
 export const updateManufacturer = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const { name, website } = req.body;
 
     const manufacturer = await prisma.manufacturer.update({
@@ -77,7 +77,7 @@ export const updateManufacturer = async (req: Request, res: Response) => {
 
 export const deleteManufacturer = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     await prisma.manufacturer.delete({ where: { id } });
     res.status(204).send();
   } catch (error: any) {

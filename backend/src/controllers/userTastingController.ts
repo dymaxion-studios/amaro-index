@@ -99,7 +99,7 @@ export const addToTastings = async (req: AuthRequest, res: Response) => {
 // Update tasting notes
 export const updateTasting = async (req: AuthRequest, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const { personalNotes, rating } = req.body;
 
     // Verify ownership
@@ -136,7 +136,7 @@ export const updateTasting = async (req: AuthRequest, res: Response) => {
 // Remove from tasting history
 export const removeTasting = async (req: AuthRequest, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
 
     // Verify ownership
     const existing = await prisma.userTastingHistory.findUnique({
@@ -165,7 +165,7 @@ export const removeTasting = async (req: AuthRequest, res: Response) => {
 // Check if user has tasted an amaro
 export const checkTasted = async (req: AuthRequest, res: Response) => {
   try {
-    const { amaroId } = req.params;
+    const amaroId = String(req.params.amaroId);
 
     const tasting = await prisma.userTastingHistory.findUnique({
       where: {

@@ -23,7 +23,7 @@ export const getAllStyleCategories = async (req: Request, res: Response) => {
 
 export const getStyleCategoryById = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const category = await prisma.styleCategory.findUnique({
       where: { id },
       include: {

@@ -16,7 +16,7 @@ export const getAllLocations = async (req: Request, res: Response) => {
 
 export const getLocationById = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const location = await prisma.location.findUnique({
       where: { id },
       include: {
@@ -59,7 +59,7 @@ export const createLocation = async (req: Request, res: Response) => {
 
 export const updateLocation = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const { city, region, country } = req.body;
 
     const location = await prisma.location.update({
@@ -77,7 +77,7 @@ export const updateLocation = async (req: Request, res: Response) => {
 
 export const deleteLocation = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     await prisma.location.delete({ where: { id } });
     res.status(204).send();
   } catch (error: any) {

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { amarosAPI } from '../services/api';
-import type { Amaro, TastingNote } from '../types/index';
+import type { TastingNote } from '../types/index';
 
 interface TastingNoteWithAmaro extends TastingNote {
   amaroName: string;

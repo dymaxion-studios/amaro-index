@@ -2,6 +2,8 @@
 
 A comprehensive web application for cataloging and managing amaro varieties, tasting notes, and flavor profiles. Built with a fully normalized database and RESTful API with complete CRUD functionality.
 
+**Live demo: [amaro-index.vercel.app](https://amaro-index.vercel.app)** (read-only: browse, search and explore the catalog; accounts and edits are available when you run it locally).
+
 ## Project Overview
 
 The Amaro Index transforms three spreadsheets containing amaro data into a normalized, queryable database with a full-featured API. The system includes:
@@ -19,7 +21,7 @@ The Amaro Index transforms three spreadsheets containing amaro data into a norma
 - **Node.js + TypeScript** - Type-safe server-side development
 - **Express** - RESTful API framework
 - **Prisma ORM** - Database modeling and migrations
-- **PostgreSQL** - Relational database (via Prisma Postgres)
+- **SQLite** - Relational database, committed at `backend/prisma/dev.db` with the seeded catalog
 - **csv-parse** - CSV data transformation
 
 ## Project Structure
@@ -133,11 +135,14 @@ cd amaro-index/backend
 npm install
 ```
 
-3. **Start the database**
+3. **Point Prisma at the database**
+
+Create `backend/.env` with:
 ```bash
-npx prisma dev
+DATABASE_URL="file:./dev.db"
+JWT_SECRET="<a long random string>"
 ```
-This starts a local Prisma Postgres instance.
+The seeded SQLite database is already in the repository at `backend/prisma/dev.db`.
 
 4. **Run migrations**
 ```bash
@@ -299,19 +304,13 @@ The frontend will be available at `http://localhost:5173` (or another port if 51
 
 ### Running the Complete Application
 
-1. Terminal 1 - Database:
-```bash
-cd backend
-npx prisma dev
-```
-
-2. Terminal 2 - Backend API:
+1. Terminal 1 - Backend API:
 ```bash
 cd backend
 npm run dev
 ```
 
-3. Terminal 3 - Frontend:
+2. Terminal 2 - Frontend:
 ```bash
 cd frontend
 npm run dev
@@ -334,3 +333,17 @@ Potential enhancements:
 ## License
 
 ISC
+
+## Deployment
+
+The project deploys to Vercel as one project from the repository root (see `vercel.json`):
+
+- The React frontend is built to `frontend/dist` and served as static files.
+- The Express API runs as a single serverless function (`api/index.ts`), with every `/api/*` request rewritten to it.
+- The seeded SQLite database is bundled with the function and copied to `/tmp` on cold start.
+
+Because that copy does not persist, the hosted API runs read-only: any request other than `GET` returns 403, and the hosted frontend hides sign up and login (`VITE_READ_ONLY=true`). To host accounts and personal tasting history, switch the Prisma datasource to a hosted database such as Postgres, set `READ_ONLY=false` and a `JWT_SECRET`, and remove `VITE_READ_ONLY` from `vercel.json`.
+
+```bash
+vercel deploy --prod
+```

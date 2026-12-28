@@ -10,7 +10,11 @@ import type {
   UserTastingHistory,
 } from '../types/index';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
+// Same-origin /api in production (Vercel); set VITE_API_URL to point elsewhere.
+const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+
+// The hosted demo has no accounts: the build sets VITE_READ_ONLY=true.
+export const READ_ONLY = import.meta.env.VITE_READ_ONLY === 'true';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

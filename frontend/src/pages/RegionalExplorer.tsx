@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { amarosAPI, locationsAPI } from '../services/api';
-import type { Amaro, Location } from '../types/index';
+import { amarosAPI } from '../services/api';
+import type { Amaro } from '../types/index';
 
 interface RegionStats {
   country: string;

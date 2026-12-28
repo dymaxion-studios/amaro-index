@@ -111,7 +111,7 @@ export const getAllAmaros = async (req: Request, res: Response) => {
 // Get a single amaro by ID
 export const getAmaroById = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
 
     const amaro = await prisma.amaro.findUnique({
       where: { id },
@@ -206,7 +206,7 @@ export const createAmaro = async (req: Request, res: Response) => {
 // Update an amaro
 export const updateAmaro = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const { name, abv, styleId, description, amarolistUrl } = req.body;
 
     const amaro = await prisma.amaro.update({
@@ -255,7 +255,7 @@ export const updateAmaro = async (req: Request, res: Response) => {
 // Delete an amaro
 export const deleteAmaro = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
 
     await prisma.amaro.delete({
       where: { id },
@@ -274,7 +274,7 @@ export const deleteAmaro = async (req: Request, res: Response) => {
 // Add/update flavor profile for an amaro
 export const upsertFlavorProfile = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const flavorData = req.body;
 
     // Verify amaro exists
@@ -302,7 +302,7 @@ export const upsertFlavorProfile = async (req: Request, res: Response) => {
 // Add a tasting note for an amaro
 export const addTastingNote = async (req: Request, res: Response) => {
   try {
-    const { id } = req.params;
+    const id = String(req.params.id);
     const { color, nose, taste, aftertaste, opinion, reviewerId } = req.body;
 
     // Verify amaro exists
