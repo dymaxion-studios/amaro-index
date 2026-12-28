@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { userTastingsAPI } from '../services/api';
 import type { UserTastingHistory } from '../types/index';
 import { useAuth } from '../context/AuthContext';
+import { Empty, Loading } from '../components/States';
 
 const Dashboard: React.FC = () => {
   const { user } = useAuth();
@@ -24,59 +25,49 @@ const Dashboard: React.FC = () => {
     }
   };
 
-  if (loading) return <div style={{ padding: '20px' }}>Loading...</div>;
+  if (loading) return <Loading />;
 
   return (
-    <div style={{ padding: '20px' }}>
-      <h1>My Tasting History</h1>
-      <p>Welcome back, {user?.name}!</p>
+    <div className="rise">
+      <header className="page-head">
+        <p className="kicker">My tastings</p>
+        <h1>{user?.name ? `${user.name}'s shelf.` : 'Your shelf.'}</h1>
+        <p className="lede">
+          {tastings.length === 0
+            ? 'Nothing logged yet.'
+            : `${tastings.length} ${tastings.length === 1 ? 'bottle' : 'bottles'} tasted so far.`}
+        </p>
+      </header>
 
       {tastings.length === 0 ? (
-        <div style={{ marginTop: '30px', padding: '20px', backgroundColor: '#f8f9fa', border: '1px solid #ddd' }}>
-          <p>You haven't tasted any amaros yet.</p>
-          <Link to="/">Browse amaros to get started</Link>
-        </div>
+        <Empty title="An empty shelf.">
+          <Link to="/" className="link">Browse the catalog to get started</Link>
+        </Empty>
       ) : (
-        <>
-          <p style={{ marginTop: '20px', marginBottom: '20px' }}>
-            You have tasted {tastings.length} amaro{tastings.length !== 1 ? 's' : ''}
-          </p>
-
-          <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+        <div className="table-scroll">
+          <table className="rank">
             <thead>
-              <tr style={{ backgroundColor: '#f0f0f0' }}>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Name</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Rating</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Personal Notes</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Tasted On</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Actions</th>
+              <tr>
+                <th>Bottle</th>
+                <th>Rating</th>
+                <th>Notes</th>
+                <th>Tasted</th>
               </tr>
             </thead>
             <tbody>
               {tastings.map((tasting) => (
                 <tr key={tasting.id}>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    <Link to={`/amaros/${tasting.amaroId}`} style={{ color: '#007bff', textDecoration: 'none' }}>
-                      {tasting.amaro.name}
-                    </Link>
+                  <td className="name">
+                    <Link to={`/amaros/${tasting.amaroId}`}>{tasting.amaro.name}</Link>
                   </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {tasting.rating ? `${tasting.rating}/5` : 'Not rated'}
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {tasting.personalNotes || 'No notes'}
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {new Date(tasting.tastedAt).toLocaleDateString()}
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    <Link to={`/amaros/${tasting.amaroId}`}>View</Link>
-                  </td>
+                  <td className="score">{tasting.rating ? `${tasting.rating}/5` : <span className="muted">–</span>}</td>
+                  <td>{tasting.personalNotes || <span className="muted">No notes</span>}</td>
+                  <td className="n" style={{ width: 'auto' }}>{new Date(tasting.tastedAt).toLocaleDateString()}</td>
                 </tr>
               ))}
             </tbody>
           </table>
-        </>
+        </div>
       )}
     </div>
   );

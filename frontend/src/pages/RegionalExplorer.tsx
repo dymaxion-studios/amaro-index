@@ -1,286 +1,126 @@
-import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
-import { amarosAPI } from '../services/api';
-import type { Amaro } from '../types/index';
-
-interface RegionStats {
-  country: string;
-  count: number;
-  styles: { [key: string]: number };
-  regions: string[];
-}
+import React, { useMemo } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { countryOf, regionOf, styleColor, useCatalog } from '../lib/catalog';
+import AmaroCard from '../components/AmaroCard';
+import { Loading } from '../components/States';
 
 const RegionalExplorer: React.FC = () => {
-  const [amaros, setAmaros] = useState<Amaro[]>([]);
-  const [regionStats, setRegionStats] = useState<RegionStats[]>([]);
-  const [selectedCountry, setSelectedCountry] = useState<string>('');
-  const [countryAmaros, setCountryAmaros] = useState<Amaro[]>([]);
-  const [loading, setLoading] = useState(true);
+  const { amaros, loading } = useCatalog();
+  const [params, setParams] = useSearchParams();
 
-  useEffect(() => {
-    fetchData();
-  }, []);
-
-  useEffect(() => {
-    if (selectedCountry) {
-      filterAmarosByCountry(selectedCountry);
-    }
-  }, [selectedCountry, amaros]);
-
-  const fetchData = async () => {
-    setLoading(true);
-    try {
-      const response = await amarosAPI.getAll({ limit: 1000 });
-      setAmaros(response.data);
-      calculateRegionStats(response.data);
-
-      if (response.data.length > 0) {
-        const firstCountry = response.data[0].locations?.[0]?.location.country;
-        if (firstCountry) {
-          setSelectedCountry(firstCountry);
-        }
-      }
-    } catch (error) {
-      console.error('Failed to fetch amaros:', error);
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  const calculateRegionStats = (amarosData: Amaro[]) => {
-    const statsMap: { [key: string]: RegionStats } = {};
-
-    amarosData.forEach(amaro => {
-      const country = amaro.locations?.[0]?.location.country;
-      const region = amaro.locations?.[0]?.location.region;
-      const style = amaro.style?.name || 'Unknown';
-
-      if (country) {
-        if (!statsMap[country]) {
-          statsMap[country] = {
-            country,
-            count: 0,
-            styles: {},
-            regions: [],
-          };
-        }
-
-        statsMap[country].count++;
-        statsMap[country].styles[style] = (statsMap[country].styles[style] || 0) + 1;
-
-        if (region && !statsMap[country].regions.includes(region)) {
-          statsMap[country].regions.push(region);
-        }
-      }
+  const countries = useMemo(() => {
+    const m = new Map<string, number>();
+    amaros.forEach((a) => {
+      const c = countryOf(a);
+      if (c) m.set(c, (m.get(c) || 0) + 1);
     });
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }, [amaros]);
 
-    const stats = Object.values(statsMap).sort((a, b) => b.count - a.count);
-    setRegionStats(stats);
-  };
+  const selected = params.get('country') || countries[0]?.[0] || '';
+  const region = params.get('region') || '';
 
-  const filterAmarosByCountry = (country: string) => {
-    const filtered = amaros.filter(
-      amaro => amaro.locations?.[0]?.location.country === country
-    );
-    setCountryAmaros(filtered);
-  };
+  const here = useMemo(() => amaros.filter((a) => countryOf(a) === selected), [amaros, selected]);
 
-  const getTopStyles = (styles: { [key: string]: number }, limit: number = 3) => {
-    return Object.entries(styles)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, limit)
-      .map(([style, count]) => `${style} (${count})`)
-      .join(', ');
-  };
+  const styles = useMemo(() => {
+    const m = new Map<string, number>();
+    here.forEach((a) => {
+      const s = a.style?.name || 'Unclassified';
+      m.set(s, (m.get(s) || 0) + 1);
+    });
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }, [here]);
 
-  if (loading) return <div style={{ padding: '20px' }}>Loading...</div>;
+  const regions = useMemo(() => {
+    const m = new Map<string, number>();
+    here.forEach((a) => {
+      const r = regionOf(a);
+      if (r) m.set(r, (m.get(r) || 0) + 1);
+    });
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }, [here]);
+
+  const bottles = useMemo(
+    () => here.filter((a) => !region || regionOf(a) === region).sort((a, b) => a.name.localeCompare(b.name)),
+    [here, region],
+  );
+
+  if (loading) return <Loading />;
+
+  const max = countries[0]?.[1] || 1;
+  const abvs = here.map((a) => a.abv).filter((v): v is number => typeof v === 'number' && v > 0);
+  const avg = abvs.length ? abvs.reduce((s, v) => s + v, 0) / abvs.length : null;
 
   return (
-    <div style={{ padding: '20px' }}>
-      <h1>Regional Explorer</h1>
-      <p>Explore amaros by their country and region of origin</p>
+    <div className="rise">
+      <header className="page-head">
+        <p className="kicker">Regions</p>
+        <h1>Bitter has a geography.</h1>
+        <p className="lede">Italy wrote the book, but {countries.length} countries now make their own. Pick one.</p>
+      </header>
 
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: '1fr 2fr',
-        gap: '20px',
-        marginTop: '20px',
-      }}>
-        <div style={{
-          backgroundColor: '#f8f9fa',
-          padding: '20px',
-          border: '1px solid #ddd',
-          borderRadius: '4px',
-          height: 'fit-content',
-        }}>
-          <h3 style={{ marginTop: 0 }}>Countries ({regionStats.length})</h3>
-          <p style={{ fontSize: '14px', color: '#666', marginBottom: '15px' }}>
-            Select a country to view details
-          </p>
+      <div className="split">
+        <nav className="country-list" aria-label="Countries">
+          {countries.map(([c, n]) => (
+            <button key={c} className={`country ${c === selected ? 'on' : ''}`} onClick={() => setParams({ country: c }, { replace: true })}>
+              <span className="country-row">
+                {c}
+                <span>{n}</span>
+              </span>
+              <i style={{ width: `${(n / max) * 100}%` }} />
+            </button>
+          ))}
+        </nav>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-            {regionStats.map(stat => (
-              <button
-                key={stat.country}
-                onClick={() => setSelectedCountry(stat.country)}
-                style={{
-                  padding: '12px',
-                  textAlign: 'left',
-                  backgroundColor: selectedCountry === stat.country ? '#007bff' : 'white',
-                  color: selectedCountry === stat.country ? 'white' : 'black',
-                  border: '1px solid #ddd',
-                  borderRadius: '3px',
-                  cursor: 'pointer',
-                  fontSize: '14px',
-                  transition: 'all 0.2s',
-                }}
-                onMouseEnter={(e) => {
-                  if (selectedCountry !== stat.country) {
-                    e.currentTarget.style.backgroundColor = '#e9ecef';
-                  }
-                }}
-                onMouseLeave={(e) => {
-                  if (selectedCountry !== stat.country) {
-                    e.currentTarget.style.backgroundColor = 'white';
-                  }
-                }}
-              >
-                <div style={{ fontWeight: 'bold', marginBottom: '4px' }}>
-                  {stat.country}
-                </div>
-                <div style={{ fontSize: '13px', opacity: 0.9 }}>
-                  {stat.count} amaro{stat.count !== 1 ? 's' : ''}
-                </div>
-              </button>
+        <section key={selected} className="rise">
+          <h2 style={{ fontSize: 'clamp(34px, 4vw, 52px)' }}>{selected}</h2>
+          <div className="stats" style={{ marginTop: 22 }}>
+            <div className="stat"><b>{here.length}</b><span>Bottles</span></div>
+            <div className="stat"><b>{styles.filter(([s]) => s !== 'Unclassified').length}</b><span>Styles</span></div>
+            <div className="stat"><b>{regions.length}</b><span>Regions</span></div>
+            {avg !== null && <div className="stat"><b>{avg.toFixed(0)}%</b><span>Average ABV</span></div>}
+          </div>
+
+          <div className="mix" title="Style mix">
+            {styles.map(([s, n]) => (
+              <i key={s} style={{ flex: n, background: styleColor(s === 'Unclassified' ? null : s) }} title={`${s}: ${n}`} />
             ))}
           </div>
-        </div>
+          <div className="legend">
+            {styles.slice(0, 8).map(([s, n]) => (
+              <span key={s} className="tag" style={{ ['--tag' as string]: styleColor(s === 'Unclassified' ? null : s) }}>
+                {s} {n}
+              </span>
+            ))}
+          </div>
 
-        <div>
-          {selectedCountry && (
-            <>
-              <div style={{
-                backgroundColor: 'white',
-                padding: '25px',
-                marginBottom: '20px',
-                border: '1px solid #ddd',
-                borderRadius: '4px',
-              }}>
-                <h2 style={{ marginTop: 0 }}>{selectedCountry}</h2>
-
-                {(() => {
-                  const stats = regionStats.find(s => s.country === selectedCountry);
-                  return stats ? (
-                    <>
-                      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginTop: '20px' }}>
-                        <div>
-                          <div style={{
-                            fontSize: '36px',
-                            fontWeight: 'bold',
-                            color: '#007bff',
-                          }}>
-                            {stats.count}
-                          </div>
-                          <div style={{ color: '#666', marginTop: '5px' }}>
-                            Total Amaros
-                          </div>
-                        </div>
-
-                        <div>
-                          <div style={{
-                            fontSize: '36px',
-                            fontWeight: 'bold',
-                            color: '#28a745',
-                          }}>
-                            {Object.keys(stats.styles).length}
-                          </div>
-                          <div style={{ color: '#666', marginTop: '5px' }}>
-                            Different Styles
-                          </div>
-                        </div>
-                      </div>
-
-                      {stats.regions.length > 0 && (
-                        <div style={{ marginTop: '20px' }}>
-                          <strong>Regions:</strong>
-                          <div style={{ marginTop: '8px', display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                            {stats.regions.map(region => (
-                              <span
-                                key={region}
-                                style={{
-                                  padding: '6px 12px',
-                                  backgroundColor: '#e7f5ff',
-                                  border: '1px solid #007bff',
-                                  borderRadius: '12px',
-                                  fontSize: '14px',
-                                }}
-                              >
-                                {region}
-                              </span>
-                            ))}
-                          </div>
-                        </div>
-                      )}
-
-                      <div style={{ marginTop: '20px' }}>
-                        <strong>Top Styles:</strong>
-                        <p style={{ marginTop: '8px' }}>{getTopStyles(stats.styles, 5)}</p>
-                      </div>
-                    </>
-                  ) : null;
-                })()}
-              </div>
-
-              <div style={{
-                backgroundColor: 'white',
-                padding: '25px',
-                border: '1px solid #ddd',
-                borderRadius: '4px',
-              }}>
-                <h3 style={{ marginTop: 0 }}>
-                  Amaros from {selectedCountry} ({countryAmaros.length})
-                </h3>
-
-                {countryAmaros.length === 0 ? (
-                  <p>No amaros found from this country.</p>
-                ) : (
-                  <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '15px' }}>
-                    <thead>
-                      <tr style={{ backgroundColor: '#f0f0f0' }}>
-                        <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Name</th>
-                        <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Style</th>
-                        <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Region</th>
-                        <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>ABV</th>
-                        <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Manufacturer</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {countryAmaros.map(amaro => (
-                        <tr key={amaro.id}>
-                          <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                            <Link to={`/amaros/${amaro.id}`}>{amaro.name}</Link>
-                          </td>
-                          <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                            {amaro.style?.name || '-'}
-                          </td>
-                          <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                            {amaro.locations?.[0]?.location.region || '-'}
-                          </td>
-                          <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                            {amaro.abv ? `${amaro.abv}%` : '-'}
-                          </td>
-                          <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                            {amaro.manufacturers?.[0]?.manufacturer.name || '-'}
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                )}
-              </div>
-            </>
+          {regions.length > 0 && (
+            <div className="chips" style={{ marginTop: 28 }}>
+              <button className={`chip plain ${!region ? 'on' : ''}`} onClick={() => setParams({ country: selected }, { replace: true })}>
+                All regions
+              </button>
+              {regions.map(([r, n]) => (
+                <button
+                  key={r}
+                  className={`chip plain ${region === r ? 'on' : ''}`}
+                  onClick={() => setParams({ country: selected, region: r }, { replace: true })}
+                >
+                  {r} <small>{n}</small>
+                </button>
+              ))}
+            </div>
           )}
-        </div>
+
+          <div className="section-head" style={{ marginTop: 36 }}>
+            <h2>{region || 'Everything'} on the shelf</h2>
+            <span className="count"><b>{bottles.length}</b> bottles</span>
+          </div>
+          <div className="grid">
+            {bottles.map((a) => (
+              <AmaroCard key={a.id} amaro={a} />
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );

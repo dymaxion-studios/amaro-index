@@ -293,12 +293,14 @@ The frontend will be available at `http://localhost:5173` (or another port if 51
 
 ### Pages
 
-- `/` - Browse all amaros (table view with search)
-- `/amaros/:id` - Amaro detail page with add tasting functionality
+- `/` - Catalog: search, filter by style, country and strength, sort, and a random pick
+- `/amaros/:id` - Bottle page: flavor wheel, flavor bars, tasting notes, similar bottles, and your tasting log
+- `/explore/flavors` - Rank the catalog by any mix of flavors
+- `/explore/styles` - Each style, its typical flavors and its bottles
+- `/explore/regions` - Countries and regions, with each one's style mix
+- `/explore/tasting-notes` - Search every tasting note
+- `/explore/producers` - Producers and what each one bottles
 - `/dashboard` - Personal tasting history (requires login)
-- `/explore/manufacturers` - View all manufacturers
-- `/explore/locations` - View all locations
-- `/explore/styles` - View all style categories
 - `/login` - User login
 - `/signup` - User registration
 

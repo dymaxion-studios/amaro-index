@@ -1,199 +1,114 @@
-import React, { useState, useEffect } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { amarosAPI } from '../services/api';
 import type { Amaro } from '../types/index';
+import { FLAVORS, FLAVOR_BY_KEY, countryOf, flavorValue, useCatalog } from '../lib/catalog';
+import type { FlavorKey } from '../lib/catalog';
+import FlavorGlyph from '../components/FlavorGlyph';
+import { Empty, Loading } from '../components/States';
 
-type FlavorKey = keyof Omit<Required<Amaro>['flavorProfile'], 'id' | 'amaroId' | 'body' | 'balance' | 'linger'>;
+const PAGE = 40;
 
 const FlavorExplorer: React.FC = () => {
-  const [amaros, setAmaros] = useState<Amaro[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [selectedFlavors, setSelectedFlavors] = useState<FlavorKey[]>(['bitterness']);
+  const { amaros, loading } = useCatalog();
+  const [selected, setSelected] = useState<FlavorKey[]>(['bitterness', 'citrus']);
+  const [shown, setShown] = useState(PAGE);
 
-  const flavorOptions = [
-    { value: 'bitterness', label: 'Bitterness' },
-    { value: 'sweetness', label: 'Sweetness' },
-    { value: 'citrus', label: 'Citrus' },
-    { value: 'darkFruit', label: 'Dark Fruit' },
-    { value: 'warmSpices', label: 'Warm Spices' },
-    { value: 'mint', label: 'Mint' },
-    { value: 'menthol', label: 'Menthol' },
-    { value: 'herbalGrassy', label: 'Herbal/Grassy' },
-    { value: 'woodResin', label: 'Wood/Resin' },
-    { value: 'floral', label: 'Floral' },
-    { value: 'vegetal', label: 'Vegetal' },
-    { value: 'nutty', label: 'Nutty' },
-    { value: 'vanilla', label: 'Vanilla' },
-    { value: 'cocoa', label: 'Cocoa' },
-    { value: 'smokyRoasty', label: 'Smoky/Roasty' },
-  ];
-
-  useEffect(() => {
-    fetchAmaros();
-  }, []);
-
-  const fetchAmaros = async () => {
-    setLoading(true);
-    try {
-      const response = await amarosAPI.getAll({ limit: 1000 });
-      setAmaros(response.data);
-    } catch (error) {
-      console.error('Failed to fetch amaros:', error);
-    } finally {
-      setLoading(false);
-    }
+  const toggle = (key: FlavorKey) => {
+    setShown(PAGE);
+    setSelected((s) => (s.includes(key) ? (s.length === 1 ? s : s.filter((k) => k !== key)) : [...s, key]));
   };
 
-  const toggleFlavor = (flavor: FlavorKey) => {
-    if (selectedFlavors.includes(flavor)) {
-      // Don't allow deselecting if it's the only one selected
-      if (selectedFlavors.length === 1) return;
-      setSelectedFlavors(selectedFlavors.filter(f => f !== flavor));
-    } else {
-      setSelectedFlavors([...selectedFlavors, flavor]);
-    }
-  };
+  const ranked = useMemo(() => {
+    const score = (a: Amaro) => selected.reduce((s, k) => s + (flavorValue(a.flavorProfile, k) ?? 0), 0) / selected.length;
+    return amaros
+      .filter((a) => selected.every((k) => flavorValue(a.flavorProfile, k) !== null))
+      .map((a) => ({ amaro: a, score: score(a) }))
+      .filter((r) => r.score > 0)
+      .sort((x, y) => y.score - x.score || x.amaro.name.localeCompare(y.amaro.name));
+  }, [amaros, selected]);
 
-  const calculateAverageScore = (amaro: Amaro): number => {
-    const scores = selectedFlavors
-      .map(flavor => amaro.flavorProfile?.[flavor] as number || 0)
-      .filter(score => score > 0);
-
-    if (scores.length === 0) return 0;
-    return scores.reduce((sum, score) => sum + score, 0) / scores.length;
-  };
-
-  const sortedAmaros = [...amaros]
-    .filter(a => a.flavorProfile && selectedFlavors.some(flavor =>
-      a.flavorProfile?.[flavor] !== null && a.flavorProfile?.[flavor] !== undefined && a.flavorProfile?.[flavor] > 0
-    ))
-    .sort((a, b) => {
-      return calculateAverageScore(b) - calculateAverageScore(a);
-    });
-
-  const getFlavorBar = (value: number | undefined) => {
-    if (!value) return null;
-    const percentage = (value / 10) * 100;
-    return (
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <div style={{
-          width: '200px',
-          height: '20px',
-          backgroundColor: '#e0e0e0',
-          borderRadius: '3px',
-          overflow: 'hidden',
-        }}>
-          <div style={{
-            width: `${percentage}%`,
-            height: '100%',
-            backgroundColor: value >= 7 ? '#28a745' : value >= 4 ? '#ffc107' : '#6c757d',
-            transition: 'width 0.3s ease',
-          }} />
-        </div>
-        <span style={{ fontWeight: 'bold', minWidth: '30px' }}>{value}/10</span>
-      </div>
-    );
-  };
-
-  if (loading) return <div style={{ padding: '20px' }}>Loading...</div>;
+  if (loading) return <Loading />;
 
   return (
-    <div style={{ padding: '20px' }}>
-      <h1>Flavor Profile Explorer</h1>
-      <p>Explore amaros by their dominant flavor characteristics</p>
+    <div className="rise">
+      <header className="page-head">
+        <p className="kicker">Flavors</p>
+        <h1>What are you in the mood for?</h1>
+        <p className="lede">Pick one flavor or stack a few. The catalog re-ranks by how loudly each bottle hits them.</p>
+      </header>
 
-      <div style={{
-        backgroundColor: '#f8f9fa',
-        padding: '20px',
-        marginBottom: '20px',
-        marginTop: '20px',
-        border: '1px solid #ddd'
-      }}>
-        <label style={{ display: 'block', marginBottom: '15px', fontWeight: 'bold' }}>
-          Select Flavor Characteristics (multi-select):
-        </label>
-        <div style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))',
-          gap: '10px'
-        }}>
-          {flavorOptions.map(option => (
-            <label
-              key={option.value}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                cursor: 'pointer',
-                padding: '5px',
-                backgroundColor: selectedFlavors.includes(option.value as FlavorKey) ? '#e3f2fd' : 'transparent',
-                borderRadius: '4px',
-              }}
-            >
-              <input
-                type="checkbox"
-                checked={selectedFlavors.includes(option.value as FlavorKey)}
-                onChange={() => toggleFlavor(option.value as FlavorKey)}
-                style={{ marginRight: '8px', cursor: 'pointer' }}
-              />
-              <span>{option.label}</span>
-            </label>
-          ))}
-        </div>
+      <div className="chips">
+        {FLAVORS.map((f) => (
+          <button
+            key={f.key}
+            className={`chip ${selected.includes(f.key) ? 'on' : ''}`}
+            style={{ ['--dot' as string]: f.color }}
+            onClick={() => toggle(f.key)}
+            aria-pressed={selected.includes(f.key)}
+          >
+            {f.label}
+          </button>
+        ))}
       </div>
 
-      <p style={{ marginBottom: '20px' }}>
-        Showing {sortedAmaros.length} amaros ranked by average score across{' '}
-        <strong>{selectedFlavors.length} selected flavor{selectedFlavors.length !== 1 ? 's' : ''}</strong>
-        {selectedFlavors.length > 1 && (
-          <span> ({selectedFlavors.map(f => flavorOptions.find(o => o.value === f)?.label).join(', ')})</span>
-        )}
-      </p>
+      <div className="section-head">
+        <h2>{selected.map((k) => FLAVOR_BY_KEY[k].label).join(' + ')}</h2>
+        <span className="count"><b>{ranked.length}</b> bottles ranked</span>
+      </div>
 
-      {sortedAmaros.length === 0 ? (
-        <p>No amaros found with flavor profile data for this characteristic.</p>
+      {ranked.length === 0 ? (
+        <Empty title="No bottle scores on all of those.">Drop a flavor to widen the net.</Empty>
       ) : (
-        <table style={{ width: '100%', borderCollapse: 'collapse' }}>
-          <thead>
-            <tr style={{ backgroundColor: '#f0f0f0' }}>
-              <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Rank</th>
-              <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Name</th>
-              <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Style</th>
-              <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Country</th>
-              <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Avg Score</th>
-              {selectedFlavors.map(flavor => (
-                <th key={flavor} style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>
-                  {flavorOptions.find(f => f.value === flavor)?.label}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {sortedAmaros.map((amaro, index) => (
-              <tr key={amaro.id}>
-                <td style={{ padding: '10px', border: '1px solid #ddd', textAlign: 'center' }}>
-                  {index + 1}
-                </td>
-                <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                  <Link to={`/amaros/${amaro.id}`}>{amaro.name}</Link>
-                </td>
-                <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                  {amaro.style?.name || '-'}
-                </td>
-                <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                  {amaro.locations?.[0]?.location.country || '-'}
-                </td>
-                <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                  <strong>{calculateAverageScore(amaro).toFixed(1)}/10</strong>
-                </td>
-                {selectedFlavors.map(flavor => (
-                  <td key={flavor} style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {getFlavorBar(amaro.flavorProfile?.[flavor] as number)}
-                  </td>
+        <>
+          <div className="table-scroll">
+            <table className="rank">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th></th>
+                  <th>Bottle</th>
+                  <th>Score</th>
+                  {selected.map((k) => (
+                    <th key={k}>{FLAVOR_BY_KEY[k].short}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {ranked.slice(0, shown).map(({ amaro, score }, i) => (
+                  <tr key={amaro.id}>
+                    <td className="n">{String(i + 1).padStart(2, '0')}</td>
+                    <td style={{ width: 52, padding: '6px 0' }}>
+                      <FlavorGlyph amaro={amaro} size={44} />
+                    </td>
+                    <td className="name">
+                      <Link to={`/amaros/${amaro.id}`}>{amaro.name}</Link>
+                      <small>{[amaro.style?.name, countryOf(amaro)].filter(Boolean).join(' · ')}</small>
+                    </td>
+                    <td className="score">{score.toFixed(1)}</td>
+                    {selected.map((k) => {
+                      const v = flavorValue(amaro.flavorProfile, k) ?? 0;
+                      return (
+                        <td key={k}>
+                          <div className="mini">
+                            <span className="bar-track">
+                              <span className="bar-fill" style={{ display: 'block', width: `${v * 10}%`, ['--c' as string]: FLAVOR_BY_KEY[k].color }} />
+                            </span>
+                            <span>{v.toFixed(1)}</span>
+                          </div>
+                        </td>
+                      );
+                    })}
+                  </tr>
                 ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
+              </tbody>
+            </table>
+          </div>
+          {shown < ranked.length && (
+            <div className="center">
+              <button className="btn ghost" onClick={() => setShown((s) => s + PAGE)}>Show more</button>
+            </div>
+          )}
+        </>
       )}
     </div>
   );

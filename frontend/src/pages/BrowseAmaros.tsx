@@ -1,121 +1,232 @@
-import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
-import { amarosAPI } from '../services/api';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import type { Amaro } from '../types/index';
+import { countryOf, flavorValue, hasProfile, makerOf, styleColor, topFlavors, useCatalog } from '../lib/catalog';
+import AmaroCard from '../components/AmaroCard';
+import FlavorGlyph from '../components/FlavorGlyph';
+import { Empty, Loading, SearchIcon } from '../components/States';
+
+const PAGE = 48;
+
+const SORTS: Record<string, { label: string; fn: (a: Amaro, b: Amaro) => number }> = {
+  name: { label: 'A to Z', fn: (a, b) => a.name.localeCompare(b.name) },
+  strong: { label: 'Strongest first', fn: (a, b) => (b.abv ?? -1) - (a.abv ?? -1) },
+  light: { label: 'Lightest first', fn: (a, b) => (a.abv ?? 999) - (b.abv ?? 999) },
+  bitter: {
+    label: 'Most bitter',
+    fn: (a, b) => (flavorValue(b.flavorProfile, 'bitterness') ?? -1) - (flavorValue(a.flavorProfile, 'bitterness') ?? -1),
+  },
+  sweet: {
+    label: 'Sweetest',
+    fn: (a, b) => (flavorValue(b.flavorProfile, 'sweetness') ?? -1) - (flavorValue(a.flavorProfile, 'sweetness') ?? -1),
+  },
+};
+
+const STRENGTHS: Record<string, { label: string; test: (abv: number) => boolean }> = {
+  low: { label: 'Under 20%', test: (v) => v < 20 },
+  mid: { label: '20 to 30%', test: (v) => v >= 20 && v < 30 },
+  high: { label: '30 to 40%', test: (v) => v >= 30 && v < 40 },
+  max: { label: '40% and up', test: (v) => v >= 40 },
+};
 
 const BrowseAmaros: React.FC = () => {
-  const [amaros, setAmaros] = useState<Amaro[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [search, setSearch] = useState('');
-  const [page, setPage] = useState(1);
-  const [totalPages, setTotalPages] = useState(1);
-  const limit = 50;
+  const { amaros, loading, error } = useCatalog();
+  const [params, setParams] = useSearchParams();
+  const navigate = useNavigate();
+  const [shown, setShown] = useState(PAGE);
+  const [featuredIdx, setFeaturedIdx] = useState(0);
+
+  const q = params.get('q') || '';
+  const style = params.get('style') || '';
+  const country = params.get('country') || '';
+  const strength = params.get('abv') || '';
+  const sort = params.get('sort') || 'name';
+
+  const set = (key: string, value: string) => {
+    const next = new URLSearchParams(params);
+    if (value) next.set(key, value);
+    else next.delete(key);
+    setParams(next, { replace: true });
+    setShown(PAGE);
+  };
+
+  const profiled = useMemo(() => amaros.filter(hasProfile), [amaros]);
 
   useEffect(() => {
-    fetchAmaros();
-  }, [page, search]);
+    if (profiled.length) setFeaturedIdx(Math.floor(Math.random() * profiled.length));
+  }, [profiled.length]);
 
-  const fetchAmaros = async () => {
-    setLoading(true);
-    try {
-      const response = await amarosAPI.getAll({
-        page,
-        limit,
-        search: search || undefined,
-      });
-      setAmaros(response.data);
-      setTotalPages(response.pagination.totalPages);
-    } catch (error) {
-      console.error('Failed to fetch amaros:', error);
-    } finally {
-      setLoading(false);
-    }
+  // The featured wheel quietly moves on to another bottle every few seconds.
+  useEffect(() => {
+    if (!profiled.length) return;
+    const t = setInterval(() => setFeaturedIdx((i) => (i + 1 + Math.floor(Math.random() * 40)) % profiled.length), 6000);
+    return () => clearInterval(t);
+  }, [profiled.length]);
+
+  const featured = profiled[featuredIdx];
+
+  const styles = useMemo(() => {
+    const m = new Map<string, number>();
+    amaros.forEach((a) => a.style?.name && m.set(a.style.name, (m.get(a.style.name) || 0) + 1));
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }, [amaros]);
+
+  const countries = useMemo(() => {
+    const m = new Map<string, number>();
+    amaros.forEach((a) => {
+      const c = countryOf(a);
+      if (c) m.set(c, (m.get(c) || 0) + 1);
+    });
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }, [amaros]);
+
+  const noteCount = useMemo(() => amaros.reduce((s, a) => s + (a.tastingNotes?.length || 0), 0), [amaros]);
+
+  const results = useMemo(() => {
+    const term = q.trim().toLowerCase();
+    return amaros
+      .filter((a) => {
+        if (style && a.style?.name !== style) return false;
+        if (country && countryOf(a) !== country) return false;
+        if (strength && !(a.abv && STRENGTHS[strength]?.test(a.abv))) return false;
+        if (!term) return true;
+        return [a.name, a.style?.name, countryOf(a), makerOf(a), a.locations?.[0]?.location.region]
+          .filter(Boolean)
+          .some((s) => (s as string).toLowerCase().includes(term));
+      })
+      .sort((SORTS[sort] || SORTS.name).fn);
+  }, [amaros, q, style, country, strength, sort]);
+
+  const filtered = Boolean(q || style || country || strength);
+
+  const surprise = () => {
+    const pool = results.length ? results : amaros;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    if (pick) navigate(`/amaros/${pick.id}`);
   };
 
-  const handleSearch = (e: React.FormEvent) => {
-    e.preventDefault();
-    setPage(1);
-    fetchAmaros();
-  };
+  if (loading) return <Loading />;
+  if (error) return <Empty title="The bar is closed.">The catalog could not be loaded. Try again in a moment.</Empty>;
 
   return (
-    <div style={{ padding: '20px' }}>
-      <h1>Browse Amaros</h1>
-
-      <form onSubmit={handleSearch} style={{ marginBottom: '20px' }}>
-        <input
-          type="text"
-          placeholder="Search by name..."
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-          style={{ padding: '8px', width: '300px', marginRight: '10px' }}
-        />
-        <button type="submit" style={{ padding: '8px 20px' }}>Search</button>
-      </form>
-
-      {loading ? (
-        <p>Loading...</p>
-      ) : (
-        <>
-          <table style={{ width: '100%', borderCollapse: 'collapse' }}>
-            <thead>
-              <tr style={{ backgroundColor: '#f0f0f0' }}>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Name</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>ABV</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Style</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Country</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Manufacturer</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Actions</th>
-              </tr>
-            </thead>
-            <tbody>
-              {amaros.map((amaro) => (
-                <tr key={amaro.id}>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    <Link to={`/amaros/${amaro.id}`} style={{ color: '#007bff', textDecoration: 'none' }}>
-                      {amaro.name}
-                    </Link>
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {amaro.abv ? `${amaro.abv}%` : '-'}
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {amaro.style?.name || '-'}
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {amaro.locations?.[0]?.location.country || '-'}
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    {amaro.manufacturers?.[0]?.manufacturer.name || '-'}
-                  </td>
-                  <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                    <Link to={`/amaros/${amaro.id}`}>View Details</Link>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-
-          <div style={{ marginTop: '20px', display: 'flex', gap: '10px', alignItems: 'center' }}>
-            <button
-              onClick={() => setPage(p => Math.max(1, p - 1))}
-              disabled={page === 1}
-              style={{ padding: '8px 16px' }}
-            >
-              Previous
+    <>
+      <section className="hero rise">
+        <div>
+          <p className="kicker">A field guide to bitter</p>
+          <h1>
+            {amaros.length} ways to be <em>bitter.</em>
+          </h1>
+          <p className="lede">
+            Every amaro in the community spreadsheets, sorted out: what it tastes like, where it is from, who makes it
+            and what to pour next.
+          </p>
+          <div className="hero-actions">
+            <button className="btn" onClick={surprise}>
+              <span className="dice">✦</span> Pour me something
             </button>
-            <span>Page {page} of {totalPages}</span>
-            <button
-              onClick={() => setPage(p => Math.min(totalPages, p + 1))}
-              disabled={page === totalPages}
-              style={{ padding: '8px 16px' }}
-            >
-              Next
-            </button>
+            <Link to="/explore/flavors" className="btn ghost">
+              Find by flavor
+            </Link>
           </div>
-        </>
-      )}
-    </div>
+          <div className="stats">
+            <div className="stat"><b>{amaros.length}</b><span>Bottles</span></div>
+            <div className="stat"><b>{countries.length}</b><span>Countries</span></div>
+            <div className="stat"><b>{styles.length}</b><span>Styles</span></div>
+            <div className="stat"><b>{noteCount}</b><span>Tasting notes</span></div>
+          </div>
+        </div>
+        {featured && (
+          <div className="feature">
+            <FlavorGlyph amaro={featured} size={420} labels />
+            <div className="feature-cap">
+              <span className="mono">
+                Now showing · {topFlavors(featured, 3).map((f) => f.short).join(' / ')}
+              </span>
+              <Link to={`/amaros/${featured.id}`}>{featured.name}</Link>
+            </div>
+          </div>
+        )}
+      </section>
+
+      <section className="stack" id="catalog">
+        <div className="toolbar">
+          <label className="search">
+            <SearchIcon />
+            <input
+              type="search"
+              value={q}
+              onChange={(e) => set('q', e.target.value)}
+              placeholder="Search bottles, producers, places…"
+              aria-label="Search the catalog"
+            />
+          </label>
+          <select value={country} onChange={(e) => set('country', e.target.value)} aria-label="Country">
+            <option value="">Any country</option>
+            {countries.map(([c, n]) => (
+              <option key={c} value={c}>{`${c} (${n})`}</option>
+            ))}
+          </select>
+          <select value={strength} onChange={(e) => set('abv', e.target.value)} aria-label="Strength">
+            <option value="">Any strength</option>
+            {Object.entries(STRENGTHS).map(([k, s]) => (
+              <option key={k} value={k}>{s.label}</option>
+            ))}
+          </select>
+          <select value={sort} onChange={(e) => set('sort', e.target.value === 'name' ? '' : e.target.value)} aria-label="Sort">
+            {Object.entries(SORTS).map(([k, s]) => (
+              <option key={k} value={k}>{s.label}</option>
+            ))}
+          </select>
+        </div>
+
+        <div className="chips">
+          <button className={`chip plain ${!style ? 'on' : ''}`} onClick={() => set('style', '')}>
+            All styles
+          </button>
+          {styles.map(([name, n]) => (
+            <button
+              key={name}
+              className={`chip ${style === name ? 'on' : ''}`}
+              style={{ ['--dot' as string]: styleColor(name) }}
+              onClick={() => set('style', style === name ? '' : name)}
+            >
+              {name} <small>{n}</small>
+            </button>
+          ))}
+        </div>
+
+        <p className="count">
+          <b>{results.length}</b> {results.length === 1 ? 'bottle' : 'bottles'}
+          {filtered && (
+            <>
+              {' · '}
+              <button className="more" style={{ margin: 0 }} onClick={() => { setParams({}, { replace: true }); setShown(PAGE); }}>
+                Clear filters
+              </button>
+            </>
+          )}
+        </p>
+
+        {results.length === 0 ? (
+          <Empty title="Nothing on that shelf.">Try a different search, or clear the filters.</Empty>
+        ) : (
+          <>
+            <div className="grid">
+              {results.slice(0, shown).map((a) => (
+                <AmaroCard key={a.id} amaro={a} />
+              ))}
+            </div>
+            {shown < results.length && (
+              <div className="center">
+                <button className="btn ghost" onClick={() => setShown((s) => s + PAGE)}>
+                  Show {Math.min(PAGE, results.length - shown)} more
+                </button>
+              </div>
+            )}
+          </>
+        )}
+      </section>
+    </>
   );
 };
 

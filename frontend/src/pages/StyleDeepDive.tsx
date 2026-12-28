@@ -1,272 +1,135 @@
-import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
-import { styleCategoriesAPI, amarosAPI } from '../services/api';
-import type { StyleCategory, Amaro } from '../types/index';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { styleCategoriesAPI } from '../services/api';
+import type { StyleCategory } from '../types/index';
+import { styleColor, useCatalog } from '../lib/catalog';
+import AmaroCard from '../components/AmaroCard';
+import { Empty, Loading } from '../components/States';
+
+const LEVELS = ['Strong', 'Moderate', 'Low'];
 
 const StyleDeepDive: React.FC = () => {
+  const { amaros, loading: catalogLoading } = useCatalog();
   const [styles, setStyles] = useState<StyleCategory[]>([]);
-  const [selectedStyle, setSelectedStyle] = useState<StyleCategory | null>(null);
-  const [styleAmaros, setStyleAmaros] = useState<Amaro[]>([]);
   const [loading, setLoading] = useState(true);
+  const [params, setParams] = useSearchParams();
 
   useEffect(() => {
-    fetchStyles();
+    styleCategoriesAPI
+      .getAll()
+      .then(setStyles)
+      .catch((e) => console.error('Failed to fetch styles:', e))
+      .finally(() => setLoading(false));
   }, []);
 
-  useEffect(() => {
-    if (selectedStyle) {
-      fetchStyleAmaros(selectedStyle.name);
-    }
-  }, [selectedStyle]);
+  const counts = useMemo(() => {
+    const m: Record<string, number> = {};
+    amaros.forEach((a) => a.style?.name && (m[a.style.name] = (m[a.style.name] || 0) + 1));
+    return m;
+  }, [amaros]);
 
-  const fetchStyles = async () => {
-    setLoading(true);
-    try {
-      const data = await styleCategoriesAPI.getAll();
-      setStyles(data);
-      if (data.length > 0) {
-        setSelectedStyle(data[0]);
-      }
-    } catch (error) {
-      console.error('Failed to fetch styles:', error);
-    } finally {
-      setLoading(false);
-    }
-  };
+  const ordered = useMemo(
+    () => styles.filter((s) => !/^\d+$/.test(s.name)).sort((a, b) => (counts[b.name] || 0) - (counts[a.name] || 0) || a.name.localeCompare(b.name)),
+    [styles, counts],
+  );
 
-  const fetchStyleAmaros = async (styleName: string) => {
-    try {
-      const response = await amarosAPI.getAll({
-        style: styleName,
-        limit: 100,
-      });
-      setStyleAmaros(response.data);
-    } catch (error) {
-      console.error('Failed to fetch amaros for style:', error);
-    }
-  };
+  const selected = ordered.find((s) => s.name === params.get('style')) || ordered[0];
 
-  const getIntensityColor = (intensity: string) => {
-    switch (intensity.toLowerCase()) {
-      case 'strong':
-        return '#28a745';
-      case 'moderate':
-        return '#ffc107';
-      case 'low':
-        return '#6c757d';
-      default:
-        return '#e0e0e0';
-    }
-  };
+  const bottles = useMemo(
+    () => (selected ? amaros.filter((a) => a.style?.name === selected.name).sort((a, b) => a.name.localeCompare(b.name)) : []),
+    [amaros, selected],
+  );
 
-  const getIntensityBadge = (intensity: string) => {
-    return (
-      <span style={{
-        padding: '4px 12px',
-        borderRadius: '12px',
-        backgroundColor: getIntensityColor(intensity),
-        color: 'white',
-        fontWeight: 'bold',
-        fontSize: '12px',
-        textTransform: 'uppercase',
-      }}>
-        {intensity}
-      </span>
-    );
-  };
+  if (loading || catalogLoading) return <Loading />;
 
-  const groupedIntensities = selectedStyle?.flavorIntensities?.reduce((acc, fi) => {
-    if (!acc[fi.intensity]) {
-      acc[fi.intensity] = [];
-    }
-    acc[fi.intensity].push(fi.flavorDescriptor.name);
-    return acc;
-  }, {} as Record<string, string[]>);
-
-  if (loading) return <div style={{ padding: '20px' }}>Loading...</div>;
+  const grouped: Record<string, string[]> = {};
+  selected?.flavorIntensities?.forEach((fi) => {
+    const level = fi.intensity.charAt(0).toUpperCase() + fi.intensity.slice(1).toLowerCase();
+    (grouped[level] = grouped[level] || []).push(fi.flavorDescriptor.name);
+  });
+  const tint = styleColor(selected?.name);
 
   return (
-    <div style={{ padding: '20px' }}>
-      <h1>Style Category Deep Dive</h1>
-      <p>Explore amaro styles and their characteristic flavor profiles</p>
+    <div className="rise">
+      <header className="page-head">
+        <p className="kicker">Styles</p>
+        <h1>The dialects of bitter.</h1>
+        <p className="lede">Amaro is a family, not a recipe. Pick a branch to see what defines it and which bottles belong.</p>
+      </header>
 
-      <div style={{
-        backgroundColor: '#f8f9fa',
-        padding: '20px',
-        marginBottom: '20px',
-        marginTop: '20px',
-        border: '1px solid #ddd'
-      }}>
-        <label style={{ display: 'block', marginBottom: '10px', fontWeight: 'bold' }}>
-          Select Style Category:
-        </label>
-        <select
-          value={selectedStyle?.id || ''}
-          onChange={(e) => {
-            const style = styles.find(s => s.id === e.target.value);
-            setSelectedStyle(style || null);
-          }}
-          style={{ padding: '10px', fontSize: '16px', width: '100%', maxWidth: '400px' }}
-        >
-          {styles.map(style => (
-            <option key={style.id} value={style.id}>
-              {style.name}
-            </option>
-          ))}
-        </select>
+      <div className="style-grid">
+        {ordered.map((s) => (
+          <button
+            key={s.id}
+            className={`style-tile ${selected?.id === s.id ? 'on' : ''}`}
+            style={{ ['--c' as string]: styleColor(s.name) }}
+            onClick={() => setParams({ style: s.name }, { replace: true })}
+          >
+            <b>{s.name}</b>
+            <span>{counts[s.name] || 0} bottles</span>
+          </button>
+        ))}
       </div>
 
-      {selectedStyle && (
-        <div>
-          <div style={{
-            backgroundColor: 'white',
-            padding: '25px',
-            marginBottom: '25px',
-            border: '1px solid #ddd',
-            borderRadius: '4px'
-          }}>
-            <h2 style={{ marginTop: 0 }}>{selectedStyle.name}</h2>
-
-            {selectedStyle.description && (
-              <p style={{ fontSize: '16px', lineHeight: '1.6' }}>
-                {selectedStyle.description}
-              </p>
-            )}
-
-            {selectedStyle.colorDescription && (
-              <p style={{ marginTop: '15px' }}>
-                <strong>Color:</strong> {selectedStyle.colorDescription}
-              </p>
-            )}
-
-            {selectedStyle.examples && (
-              <p style={{ marginTop: '10px' }}>
-                <strong>Classic Examples:</strong> {selectedStyle.examples}
-              </p>
-            )}
+      {selected && (
+        <section key={selected.id} className="rise">
+          <div className="section-head">
+            <h2>{selected.name}</h2>
+            <span className="count"><b>{bottles.length}</b> in the catalog</span>
           </div>
+          <div className="swatch" style={{ ['--c' as string]: tint }} />
 
-          {selectedStyle.flavorIntensities && selectedStyle.flavorIntensities.length > 0 && (
-            <div style={{
-              backgroundColor: 'white',
-              padding: '25px',
-              marginBottom: '25px',
-              border: '1px solid #ddd',
-              borderRadius: '4px'
-            }}>
-              <h3 style={{ marginTop: 0 }}>Flavor Profile Matrix</h3>
-              <p style={{ color: '#666', marginBottom: '20px' }}>
-                Characteristic flavor intensities for this style category
-              </p>
+          {selected.description && <p className="lede" style={{ marginBottom: 28 }}>{selected.description}</p>}
 
-              {groupedIntensities && (
-                <div>
-                  {groupedIntensities['Strong'] && groupedIntensities['Strong'].length > 0 && (
-                    <div style={{ marginBottom: '20px' }}>
-                      <div style={{ marginBottom: '10px' }}>
-                        {getIntensityBadge('Strong')}
-                      </div>
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-                        {groupedIntensities['Strong'].map(flavor => (
-                          <span key={flavor} style={{
-                            padding: '8px 16px',
-                            backgroundColor: '#e7f5e7',
-                            border: '1px solid #28a745',
-                            borderRadius: '4px',
-                          }}>
-                            {flavor}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
+          <dl className="facts" style={{ marginBottom: 36 }}>
+            {selected.colorDescription && (
+              <div>
+                <dt>In the glass</dt>
+                <dd>{selected.colorDescription}</dd>
+              </div>
+            )}
+            {selected.examples && (
+              <div>
+                <dt>Classic examples</dt>
+                <dd>{selected.examples}</dd>
+              </div>
+            )}
+          </dl>
 
-                  {groupedIntensities['Moderate'] && groupedIntensities['Moderate'].length > 0 && (
-                    <div style={{ marginBottom: '20px' }}>
-                      <div style={{ marginBottom: '10px' }}>
-                        {getIntensityBadge('Moderate')}
-                      </div>
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-                        {groupedIntensities['Moderate'].map(flavor => (
-                          <span key={flavor} style={{
-                            padding: '8px 16px',
-                            backgroundColor: '#fff9e6',
-                            border: '1px solid #ffc107',
-                            borderRadius: '4px',
-                          }}>
-                            {flavor}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {groupedIntensities['Low'] && groupedIntensities['Low'].length > 0 && (
-                    <div style={{ marginBottom: '20px' }}>
-                      <div style={{ marginBottom: '10px' }}>
-                        {getIntensityBadge('Low')}
-                      </div>
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-                        {groupedIntensities['Low'].map(flavor => (
-                          <span key={flavor} style={{
-                            padding: '8px 16px',
-                            backgroundColor: '#f0f0f0',
-                            border: '1px solid #6c757d',
-                            borderRadius: '4px',
-                          }}>
-                            {flavor}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              )}
-            </div>
+          {Object.keys(grouped).length > 0 && (
+            <dl className="intensity">
+              {LEVELS.filter((l) => grouped[l]?.length).map((level, i) => (
+                <React.Fragment key={level}>
+                  <dt>{level}</dt>
+                  <dd className="chips">
+                    {grouped[level].map((flavor) => (
+                      <span
+                        key={flavor}
+                        className={`chip ${i === 0 ? 'on plain' : ''} ${i === 2 ? 'plain' : ''}`}
+                        style={{ ['--dot' as string]: tint, ...(i === 0 ? { background: tint, borderColor: tint } : {}) }}
+                      >
+                        {flavor}
+                      </span>
+                    ))}
+                  </dd>
+                </React.Fragment>
+              ))}
+            </dl>
           )}
 
-          <div style={{
-            backgroundColor: 'white',
-            padding: '25px',
-            border: '1px solid #ddd',
-            borderRadius: '4px'
-          }}>
-            <h3 style={{ marginTop: 0 }}>Amaros in this Category ({styleAmaros.length})</h3>
-
-            {styleAmaros.length === 0 ? (
-              <p>No amaros found in this category.</p>
-            ) : (
-              <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '15px' }}>
-                <thead>
-                  <tr style={{ backgroundColor: '#f0f0f0' }}>
-                    <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Name</th>
-                    <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>ABV</th>
-                    <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Country</th>
-                    <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Manufacturer</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {styleAmaros.map(amaro => (
-                    <tr key={amaro.id}>
-                      <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                        <Link to={`/amaros/${amaro.id}`}>{amaro.name}</Link>
-                      </td>
-                      <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                        {amaro.abv ? `${amaro.abv}%` : '-'}
-                      </td>
-                      <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                        {amaro.locations?.[0]?.location.country || '-'}
-                      </td>
-                      <td style={{ padding: '10px', border: '1px solid #ddd' }}>
-                        {amaro.manufacturers?.[0]?.manufacturer.name || '-'}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            )}
+          <div className="section-head">
+            <h2>The bottles</h2>
           </div>
-        </div>
+          {bottles.length === 0 ? (
+            <Empty title="An empty shelf.">No bottles in the catalog carry this style yet.</Empty>
+          ) : (
+            <div className="grid">
+              {bottles.map((a) => (
+                <AmaroCard key={a.id} amaro={a} />
+              ))}
+            </div>
+          )}
+        </section>
       )}
     </div>
   );

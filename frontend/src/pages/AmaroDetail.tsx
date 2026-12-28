@@ -1,6 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { amarosAPI, userTastingsAPI } from '../services/api';
+import { FLAVORS, cleanName, describe, flavorValue, hasProfile, similarTo, styleColor, urlOf, useCatalog } from '../lib/catalog';
+import AmaroCard from '../components/AmaroCard';
+import FlavorGlyph from '../components/FlavorGlyph';
+import { Empty, Loading } from '../components/States';
 import type { Amaro, UserTastingHistory } from '../types/index';
 import { useAuth } from '../context/AuthContext';
 
@@ -9,6 +13,7 @@ const AmaroDetail: React.FC = () => {
   const { isAuthenticated } = useAuth();
   const [amaro, setAmaro] = useState<Amaro | null>(null);
   const [loading, setLoading] = useState(true);
+  const { amaros: catalog } = useCatalog();
   const [tasting, setTasting] = useState<UserTastingHistory | null>(null);
   const [showAddNote, setShowAddNote] = useState(false);
   const [personalNotes, setPersonalNotes] = useState('');
@@ -16,6 +21,10 @@ const AmaroDetail: React.FC = () => {
 
   useEffect(() => {
     if (id) {
+      setLoading(true);
+      setTasting(null);
+      setShowAddNote(false);
+      window.scrollTo(0, 0);
       fetchAmaro();
       if (isAuthenticated) {
         checkTasted();
@@ -80,176 +89,227 @@ const AmaroDetail: React.FC = () => {
     }
   };
 
-  if (loading) return <div style={{ padding: '20px' }}>Loading...</div>;
-  if (!amaro) return <div style={{ padding: '20px' }}>Amaro not found</div>;
+  const similar = useMemo(() => (amaro ? similarTo(amaro, catalog, 6) : []), [amaro, catalog]);
+
+  if (loading) return <Loading />;
+  if (!amaro)
+    return (
+      <Empty title="That bottle is not on the shelf.">
+        <Link to="/" className="link">Back to the catalog</Link>
+      </Empty>
+    );
+
+  const tint = styleColor(amaro.style?.name);
+  const profiled = hasProfile(amaro);
+  const says = describe(amaro);
+  const bars = FLAVORS.map((f) => ({ ...f, value: flavorValue(amaro.flavorProfile, f.key) }))
+    .filter((f) => f.value !== null)
+    .sort((a, b) => (b.value as number) - (a.value as number));
+  const places = (amaro.locations || [])
+    .map((l) => [l.location.city, l.location.region, l.location.country].filter(Boolean).join(', '))
+    .filter(Boolean);
+  const makers = amaro.manufacturers || [];
+  const extras = [
+    ['Body', amaro.flavorProfile?.body],
+    ['Balance', amaro.flavorProfile?.balance],
+    ['Linger', amaro.flavorProfile?.linger],
+  ].filter(([, v]) => v) as [string, string][];
+
+  const tastingForm = (onSave: () => void) => (
+    <div className="stack">
+      <label className="field">
+        Rating, 1 to 5
+        <input
+          type="number"
+          min="1"
+          max="5"
+          value={rating || ''}
+          onChange={(e) => setRating(parseInt(e.target.value) || 0)}
+          style={{ width: 110 }}
+        />
+      </label>
+      <label className="field">
+        Personal notes
+        <textarea value={personalNotes} onChange={(e) => setPersonalNotes(e.target.value)} rows={4} />
+      </label>
+      <div className="toolbar">
+        <button className="btn" onClick={onSave}>Save</button>
+        <button className="btn ghost" onClick={() => setShowAddNote(false)}>Cancel</button>
+      </div>
+    </div>
+  );
 
   return (
-    <div style={{ padding: '20px', maxWidth: '1200px', margin: '0 auto' }}>
-      <Link to="/" style={{ marginBottom: '20px', display: 'inline-block' }}>Back to Browse</Link>
+    <article className="rise" key={amaro.id}>
+      <section className="detail">
+        <div>
+          <p className="kicker">
+            <Link to="/">Catalog</Link>
+            {amaro.style?.name && (
+              <>
+                <span>/</span>
+                <Link to={`/explore/styles?style=${encodeURIComponent(amaro.style.name)}`}>{amaro.style.name}</Link>
+              </>
+            )}
+          </p>
+          <h1>{amaro.name}</h1>
+          {says && <p className="says">{says}</p>}
+          {amaro.description && <p className="lede">{amaro.description}</p>}
 
-      <h1>{amaro.name}</h1>
+          <dl className="facts">
+            <div>
+              <dt>Style</dt>
+              <dd>
+                {amaro.style?.name ? (
+                  <span className="tag" style={{ ['--tag' as string]: tint }}>{amaro.style.name}</span>
+                ) : (
+                  <span className="muted">Unclassified</span>
+                )}
+              </dd>
+            </div>
+            <div>
+              <dt>Strength</dt>
+              <dd>{amaro.abv ? `${amaro.abv}% ABV` : <span className="muted">Unknown</span>}</dd>
+            </div>
+            <div>
+              <dt>From</dt>
+              <dd>{places.length ? places.join(' · ') : <span className="muted">Unknown</span>}</dd>
+            </div>
+            <div>
+              <dt>Producer</dt>
+              <dd>
+                {makers.length ? (
+                  makers.map((m, i) => {
+                    const href = urlOf(m.manufacturer.website, m.manufacturer.name);
+                    const name = cleanName(m.manufacturer.name);
+                    return (
+                      <React.Fragment key={m.id}>
+                        {i > 0 && ', '}
+                        {href ? <a href={href} target="_blank" rel="noopener noreferrer">{name} ↗</a> : name}
+                      </React.Fragment>
+                    );
+                  })
+                ) : (
+                  <span className="muted">Unknown</span>
+                )}
+              </dd>
+            </div>
+            {extras.map(([k, v]) => (
+              <div key={k}>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <div>
+          <FlavorGlyph amaro={amaro} size={480} labels />
+          {!profiled && <p className="count" style={{ textAlign: 'center' }}>No flavor profile recorded yet</p>}
+        </div>
+      </section>
 
       {isAuthenticated && (
-        <div style={{ marginBottom: '20px', padding: '15px', backgroundColor: '#f8f9fa', border: '1px solid #ddd' }}>
+        <section className="panel" style={{ marginTop: 40 }}>
           {!tasting ? (
             !showAddNote ? (
-              <button onClick={() => setShowAddNote(true)} style={{ padding: '10px 20px' }}>
-                Mark as Tasted
-              </button>
+              <button className="btn" onClick={() => setShowAddNote(true)}>Mark as tasted</button>
             ) : (
-              <div>
-                <h3>Add to Your Tasting History</h3>
-                <div style={{ marginBottom: '10px' }}>
-                  <label style={{ display: 'block', marginBottom: '5px' }}>Rating (1-5)</label>
-                  <input
-                    type="number"
-                    min="1"
-                    max="5"
-                    value={rating || ''}
-                    onChange={(e) => setRating(parseInt(e.target.value) || 0)}
-                    style={{ padding: '5px', width: '100px' }}
-                  />
-                </div>
-                <div style={{ marginBottom: '10px' }}>
-                  <label style={{ display: 'block', marginBottom: '5px' }}>Personal Notes</label>
-                  <textarea
-                    value={personalNotes}
-                    onChange={(e) => setPersonalNotes(e.target.value)}
-                    rows={4}
-                    style={{ width: '100%', padding: '8px' }}
-                  />
-                </div>
-                <button onClick={handleAddTasting} style={{ padding: '10px 20px', marginRight: '10px' }}>
-                  Save
-                </button>
-                <button onClick={() => setShowAddNote(false)} style={{ padding: '10px 20px' }}>
-                  Cancel
-                </button>
-              </div>
+              <>
+                <h3 style={{ marginBottom: 16 }}>Add to your tasting history</h3>
+                {tastingForm(handleAddTasting)}
+              </>
             )
           ) : (
-            <div>
-              <h3>Your Tasting</h3>
+            <>
+              <h3 style={{ marginBottom: 12 }}>Your tasting</h3>
               {!showAddNote ? (
                 <>
-                  <p>Rating: {tasting.rating || 'Not rated'}</p>
-                  <p>Notes: {tasting.personalNotes || 'No notes'}</p>
-                  <button onClick={() => setShowAddNote(true)} style={{ padding: '8px 16px', marginRight: '10px' }}>
-                    Edit
-                  </button>
-                  <button onClick={handleRemoveTasting} style={{ padding: '8px 16px', backgroundColor: '#dc3545', color: 'white', border: 'none' }}>
-                    Remove
-                  </button>
+                  <p>Rating: {tasting.rating ? `${tasting.rating} / 5` : 'Not rated'}</p>
+                  <p>{tasting.personalNotes || 'No notes'}</p>
+                  <div className="toolbar">
+                    <button className="btn ghost small" onClick={() => setShowAddNote(true)}>Edit</button>
+                    <button className="btn ghost small danger" onClick={handleRemoveTasting}>Remove</button>
+                  </div>
                 </>
               ) : (
-                <div>
-                  <div style={{ marginBottom: '10px' }}>
-                    <label style={{ display: 'block', marginBottom: '5px' }}>Rating (1-5)</label>
-                    <input
-                      type="number"
-                      min="1"
-                      max="5"
-                      value={rating || ''}
-                      onChange={(e) => setRating(parseInt(e.target.value) || 0)}
-                      style={{ padding: '5px', width: '100px' }}
-                    />
-                  </div>
-                  <div style={{ marginBottom: '10px' }}>
-                    <label style={{ display: 'block', marginBottom: '5px' }}>Personal Notes</label>
-                    <textarea
-                      value={personalNotes}
-                      onChange={(e) => setPersonalNotes(e.target.value)}
-                      rows={4}
-                      style={{ width: '100%', padding: '8px' }}
-                    />
-                  </div>
-                  <button onClick={handleUpdateTasting} style={{ padding: '10px 20px', marginRight: '10px' }}>
-                    Save
-                  </button>
-                  <button onClick={() => setShowAddNote(false)} style={{ padding: '10px 20px' }}>
-                    Cancel
-                  </button>
-                </div>
+                tastingForm(handleUpdateTasting)
               )}
-            </div>
+            </>
           )}
-        </div>
+        </section>
       )}
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
-        <div>
-          <h2>Details</h2>
-          <table style={{ width: '100%', borderCollapse: 'collapse' }}>
-            <tbody>
-              <tr>
-                <td style={{ padding: '8px', border: '1px solid #ddd', fontWeight: 'bold' }}>ABV</td>
-                <td style={{ padding: '8px', border: '1px solid #ddd' }}>{amaro.abv ? `${amaro.abv}%` : 'N/A'}</td>
-              </tr>
-              <tr>
-                <td style={{ padding: '8px', border: '1px solid #ddd', fontWeight: 'bold' }}>Style</td>
-                <td style={{ padding: '8px', border: '1px solid #ddd' }}>{amaro.style?.name || 'N/A'}</td>
-              </tr>
-              <tr>
-                <td style={{ padding: '8px', border: '1px solid #ddd', fontWeight: 'bold' }}>Country</td>
-                <td style={{ padding: '8px', border: '1px solid #ddd' }}>
-                  {amaro.locations?.map(l => l.location.country).join(', ') || 'N/A'}
-                </td>
-              </tr>
-              <tr>
-                <td style={{ padding: '8px', border: '1px solid #ddd', fontWeight: 'bold' }}>Manufacturer</td>
-                <td style={{ padding: '8px', border: '1px solid #ddd' }}>
-                  {amaro.manufacturers?.map(m => m.manufacturer.name).join(', ') || 'N/A'}
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        {amaro.flavorProfile && (
-          <div>
-            <h2>Flavor Profile</h2>
-            <table style={{ width: '100%', borderCollapse: 'collapse' }}>
-              <tbody>
-                {amaro.flavorProfile.bitterness !== null && amaro.flavorProfile.bitterness !== undefined && (
-                  <tr>
-                    <td style={{ padding: '8px', border: '1px solid #ddd' }}>Bitterness</td>
-                    <td style={{ padding: '8px', border: '1px solid #ddd' }}>{amaro.flavorProfile.bitterness}/4</td>
-                  </tr>
-                )}
-                {amaro.flavorProfile.sweetness !== null && amaro.flavorProfile.sweetness !== undefined && (
-                  <tr>
-                    <td style={{ padding: '8px', border: '1px solid #ddd' }}>Sweetness</td>
-                    <td style={{ padding: '8px', border: '1px solid #ddd' }}>{amaro.flavorProfile.sweetness}/4</td>
-                  </tr>
-                )}
-                {amaro.flavorProfile.citrus !== null && amaro.flavorProfile.citrus !== undefined && (
-                  <tr>
-                    <td style={{ padding: '8px', border: '1px solid #ddd' }}>Citrus</td>
-                    <td style={{ padding: '8px', border: '1px solid #ddd' }}>{amaro.flavorProfile.citrus}/4</td>
-                  </tr>
-                )}
-              </tbody>
-            </table>
+      {profiled && (
+        <>
+          <div className="section-head">
+            <h2>Flavor, loudest first</h2>
+            <span className="count">Scored 0 to 10</span>
           </div>
-        )}
-      </div>
+          <div className="bars">
+            {bars.map((f, i) => (
+              <div className="bar" key={f.key}>
+                <span>{f.label}</span>
+                <span className="bar-track">
+                  <span
+                    className="bar-fill"
+                    style={{ width: `${(f.value as number) * 10}%`, ['--c' as string]: f.color, animationDelay: `${i * 35}ms`, display: 'block' }}
+                  />
+                </span>
+                <span className="bar-num">{(f.value as number).toFixed(1)}</span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
 
       {amaro.tastingNotes && amaro.tastingNotes.length > 0 && (
-        <div style={{ marginTop: '30px' }}>
-          <h2>Tasting Notes</h2>
-          {amaro.tastingNotes.map(note => (
-            <div key={note.id} style={{ marginBottom: '15px', padding: '15px', backgroundColor: '#f8f9fa', border: '1px solid #ddd' }}>
-              {note.color && <p><strong>Color:</strong> {note.color}</p>}
-              {note.nose && <p><strong>Nose:</strong> {note.nose}</p>}
-              {note.taste && <p><strong>Taste:</strong> {note.taste}</p>}
-              {note.aftertaste && <p><strong>Aftertaste:</strong> {note.aftertaste}</p>}
-              {note.opinion && <p><strong>Opinion:</strong> {note.opinion}</p>}
-              {note.reviewer && <p><em>- {note.reviewer.name}</em></p>}
-            </div>
-          ))}
-        </div>
+        <>
+          <div className="section-head">
+            <h2>Tasting notes</h2>
+            <span className="count"><b>{amaro.tastingNotes.length}</b> on file</span>
+          </div>
+          <div className="notes">
+            {amaro.tastingNotes.map((note) => {
+              const src = urlOf(note.reviewer?.source, note.reviewer?.name);
+              const by = cleanName(note.reviewer?.name);
+              return (
+                <div key={note.id} className="note">
+                  {by && (
+                    <p className="note-by">
+                      {src ? <a href={src} target="_blank" rel="noopener noreferrer">{by} ↗</a> : by}
+                    </p>
+                  )}
+                  <dl>
+                    {([['Color', note.color], ['Nose', note.nose], ['Taste', note.taste], ['Aftertaste', note.aftertaste], ['Verdict', note.opinion]] as const)
+                      .filter(([, v]) => v)
+                      .map(([k, v]) => (
+                        <React.Fragment key={k}>
+                          <dt>{k}</dt>
+                          <dd>{v}</dd>
+                        </React.Fragment>
+                      ))}
+                  </dl>
+                </div>
+              );
+            })}
+          </div>
+        </>
       )}
-    </div>
+
+      {similar.length > 0 && (
+        <>
+          <div className="section-head">
+            <h2>If you like this, pour these</h2>
+            <span className="count">Closest flavor profiles</span>
+          </div>
+          <div className="grid">
+            {similar.map(({ amaro: b, score }) => (
+              <AmaroCard key={b.id} amaro={b} note={`${Math.round(score * 100)}% match`} />
+            ))}
+          </div>
+        </>
+      )}
+    </article>
   );
 };
 
