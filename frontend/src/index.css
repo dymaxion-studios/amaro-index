@@ -409,3 +409,11 @@ main.wrap { padding-top: 28px; }
 .seg button { background: none; border: 0; padding: 6px 12px; font-family: var(--sans); font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
 .seg button + button { border-left: 1px solid var(--line-2); }
 .seg button.on { background: var(--ink); color: #fff; }
+.map-crumb { display: flex; align-items: center; gap: 8px; font-family: var(--sans); font-size: 13px; }
+.map-crumb button { background: none; border: 0; padding: 0; font: inherit; color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.map-crumb b { font-weight: 700; }
+.map-crumb span { color: var(--ink-3); }
+.map-bar .legend { margin-left: auto; }
+.map-svg { animation: rise 0.35s ease both; }
+.map-note { font-family: var(--sans); font-size: 12px; color: var(--ink-3); margin: 8px 0 0; }
+.map-tip em { font-style: normal; opacity: 0.75; }

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { amarosAPI } from '../services/api';
 import type { Amaro, FlavorProfile } from '../types/index';
+import { resolveRegion } from './regions';
 
 export type FlavorKey =
   | 'bitterness' | 'sweetness' | 'citrus' | 'darkFruit' | 'warmSpices'
@@ -69,7 +70,7 @@ export const countryOf = (a: Amaro): string | undefined => {
   const c = a.locations?.[0]?.location.country;
   return c ? COUNTRY_FIXES[c] || c : undefined;
 };
-export const regionOf = (a: Amaro): string | undefined => a.locations?.[0]?.location.region || undefined;
+export const regionOf = (a: Amaro): string | undefined => resolveRegion(a);
 
 const isUrl = (s: string) => /^https?:\/\//i.test(s.trim());
 

@@ -23,14 +23,17 @@ const RegionalExplorer: React.FC = () => {
 
   const here = useMemo(() => amaros.filter((a) => countryOf(a) === selected), [amaros, selected]);
 
+  // The country, or the one region of it that is selected.
+  const scope = useMemo(() => here.filter((a) => !region || regionOf(a) === region), [here, region]);
+
   const styles = useMemo(() => {
     const m = new Map<string, number>();
-    here.forEach((a) => {
+    scope.forEach((a) => {
       const s = a.style?.name || 'Unclassified';
       m.set(s, (m.get(s) || 0) + 1);
     });
     return [...m.entries()].sort((a, b) => b[1] - a[1]);
-  }, [here]);
+  }, [scope]);
 
   const regions = useMemo(() => {
     const m = new Map<string, number>();
@@ -42,14 +45,14 @@ const RegionalExplorer: React.FC = () => {
   }, [here]);
 
   const bottles = useMemo(
-    () => here.filter((a) => !region || regionOf(a) === region).sort((a, b) => a.name.localeCompare(b.name)),
-    [here, region],
+    () => [...scope].sort((a, b) => a.name.localeCompare(b.name)),
+    [scope],
   );
 
   if (loading) return <Loading />;
 
   const max = countries[0]?.[1] || 1;
-  const abvs = here.map((a) => a.abv).filter((v): v is number => typeof v === 'number' && v > 0);
+  const abvs = scope.map((a) => a.abv).filter((v): v is number => typeof v === 'number' && v > 0);
   const avg = abvs.length ? abvs.reduce((s, v) => s + v, 0) / abvs.length : null;
 
   return (
@@ -57,10 +60,18 @@ const RegionalExplorer: React.FC = () => {
       <header className="page-head">
         <p className="kicker">Regions</p>
         <h1>Regions</h1>
-        <p className="lede">{countries.length} countries. Select one on the map or in the list.</p>
+        <p className="lede">{countries.length} countries. Select one on the map or in the list. Italy and the USA break down by region and state.</p>
       </header>
 
-      <WorldMap counts={new Map(countries)} selected={selected} onSelect={(c) => setParams({ country: c }, { replace: true })} />
+      <WorldMap
+        counts={new Map(countries)}
+        selected={selected}
+        onSelect={(c) => setParams({ country: c }, { replace: true })}
+        regionCounts={new Map(regions)}
+        region={region}
+        explicit={params.has('country')}
+        onRegion={(r) => setParams(r ? { country: selected, region: r } : { country: selected }, { replace: true })}
+      />
 
       <div className="split">
         <nav className="country-list" aria-label="Countries">
@@ -75,12 +86,12 @@ const RegionalExplorer: React.FC = () => {
           ))}
         </nav>
 
-        <section key={selected} className="rise">
-          <h2 style={{ fontSize: 'clamp(34px, 4vw, 52px)' }}>{selected}</h2>
+        <section key={selected + region} className="rise">
+          <h2 style={{ fontSize: 'clamp(34px, 4vw, 52px)' }}>{region ? `${region}, ${selected}` : selected}</h2>
           <div className="stats" style={{ marginTop: 22 }}>
-            <div className="stat"><b>{here.length}</b><span>Bottles</span></div>
+            <div className="stat"><b>{scope.length}</b><span>Bottles</span></div>
             <div className="stat"><b>{styles.filter(([s]) => s !== 'Unclassified').length}</b><span>Styles</span></div>
-            <div className="stat"><b>{regions.length}</b><span>Regions</span></div>
+            {!region && <div className="stat"><b>{regions.length}</b><span>Regions</span></div>}
             {avg !== null && <div className="stat"><b>{avg.toFixed(0)}%</b><span>Average ABV</span></div>}
           </div>
 

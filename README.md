@@ -243,6 +243,8 @@ The application is seeded from three CSV files in the `seeds/` directory:
 - `Amaro General Flavor Profiles (from Reddit wiki) - Amaro Varieties.csv`
 - `Amaro General Flavor Profiles (from Reddit wiki) - Map alignment.csv`
 
+Map boundaries: countries from Natural Earth (`world-atlas`), US states from the Census Bureau (`us-atlas`), and Italian regions from ISTAT via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy), CC-BY 4.0.
+
 ## Frontend Application
 
 A React-based web application with user authentication and personal tasting tracking.

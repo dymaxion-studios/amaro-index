@@ -61,7 +61,7 @@ function AppRoutes() {
       </main>
       <footer className="foot">
         <div className="wrap">
-          <span>Amaro Index · built from the Reddit amaro wiki spreadsheets</span>
+          <span>Amaro Index · built from the Reddit amaro wiki spreadsheets · Italian boundaries: ISTAT via openpolis, CC-BY</span>
           <a href="https://github.com/dymaxion-studios/amaro-index" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
         </div>
       </footer>
