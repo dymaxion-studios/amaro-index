@@ -10,7 +10,7 @@ const FIELDS = [
   ['Nose', 'nose'],
   ['Taste', 'taste'],
   ['Aftertaste', 'aftertaste'],
-  ['Verdict', 'opinion'],
+  ['Opinion', 'opinion'],
 ] as const;
 
 const length = (n: TastingNote) => FIELDS.reduce((s, [, k]) => s + (n[k]?.length || 0), 0);
@@ -60,10 +60,9 @@ const TastingNotesBrowser: React.FC = () => {
     <div className="rise">
       <header className="page-head">
         <p className="kicker">Tasting notes</p>
-        <h1>In their own words.</h1>
+        <h1>Tasting notes</h1>
         <p className="lede">
-          {notes.length} notes from people who actually drank the stuff. Search for a word like <em>smoke</em>,{' '}
-          <em>orange</em> or <em>medicinal</em>.
+          {notes.length} notes from reviewers and producer sites. Search the text or filter by reviewer.
         </p>
       </header>
 
@@ -91,7 +90,7 @@ const TastingNotesBrowser: React.FC = () => {
       </p>
 
       {filtered.length === 0 ? (
-        <Empty title="Nobody said that.">Try another word.</Empty>
+        <Empty title="No notes match.">Try another search.</Empty>
       ) : (
         <>
           <div className="notes">
@@ -122,7 +121,7 @@ const TastingNotesBrowser: React.FC = () => {
                   </dl>
                   {long && (
                     <button className="more" onClick={() => toggle(note.id)}>
-                      {open.has(note.id) ? 'Less' : 'Read it all'}
+                      {open.has(note.id) ? 'Show less' : 'Show more'}
                     </button>
                   )}
                 </div>

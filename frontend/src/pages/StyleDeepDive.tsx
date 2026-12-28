@@ -53,8 +53,8 @@ const StyleDeepDive: React.FC = () => {
     <div className="rise">
       <header className="page-head">
         <p className="kicker">Styles</p>
-        <h1>The dialects of bitter.</h1>
-        <p className="lede">Amaro is a family, not a recipe. Pick a branch to see what defines it and which bottles belong.</p>
+        <h1>Styles</h1>
+        <p className="lede">Each style, its typical flavors and the bottles in it.</p>
       </header>
 
       <div className="style-grid">
@@ -84,7 +84,7 @@ const StyleDeepDive: React.FC = () => {
           <dl className="facts" style={{ marginBottom: 36 }}>
             {selected.colorDescription && (
               <div>
-                <dt>In the glass</dt>
+                <dt>Color</dt>
                 <dd>{selected.colorDescription}</dd>
               </div>
             )}
@@ -118,10 +118,10 @@ const StyleDeepDive: React.FC = () => {
           )}
 
           <div className="section-head">
-            <h2>The bottles</h2>
+            <h2>Bottles</h2>
           </div>
           {bottles.length === 0 ? (
-            <Empty title="An empty shelf.">No bottles in the catalog carry this style yet.</Empty>
+            <Empty title="No bottles in this style." />
           ) : (
             <div className="grid">
               {bottles.map((a) => (

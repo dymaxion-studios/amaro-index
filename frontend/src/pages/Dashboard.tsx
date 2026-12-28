@@ -30,17 +30,17 @@ const Dashboard: React.FC = () => {
   return (
     <div className="rise">
       <header className="page-head">
-        <p className="kicker">My tastings</p>
-        <h1>{user?.name ? `${user.name}'s shelf.` : 'Your shelf.'}</h1>
+        <p className="kicker">{user?.name || 'Account'}</p>
+        <h1>My tastings</h1>
         <p className="lede">
           {tastings.length === 0
-            ? 'Nothing logged yet.'
+            ? 'Mark a bottle as tasted to start a log.'
             : `${tastings.length} ${tastings.length === 1 ? 'bottle' : 'bottles'} tasted so far.`}
         </p>
       </header>
 
       {tastings.length === 0 ? (
-        <Empty title="An empty shelf.">
+        <Empty title="No tastings yet.">
           <Link to="/" className="link">Browse the catalog to get started</Link>
         </Empty>
       ) : (

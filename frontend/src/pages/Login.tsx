@@ -27,7 +27,6 @@ const Login: React.FC = () => {
 
   return (
     <div className="form rise">
-      <p className="kicker">Welcome back</p>
       <h2>Log in</h2>
       <form onSubmit={handleSubmit}>
         {error && <div className="error">{error}</div>}

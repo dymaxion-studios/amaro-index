@@ -94,7 +94,7 @@ const AmaroDetail: React.FC = () => {
   if (loading) return <Loading />;
   if (!amaro)
     return (
-      <Empty title="That bottle is not on the shelf.">
+      <Empty title="Bottle not found.">
         <Link to="/" className="link">Back to the catalog</Link>
       </Empty>
     );
@@ -242,7 +242,7 @@ const AmaroDetail: React.FC = () => {
       {profiled && (
         <>
           <div className="section-head">
-            <h2>Flavor, loudest first</h2>
+            <h2>Flavor profile</h2>
             <span className="count">Scored 0 to 10</span>
           </div>
           <div className="bars">
@@ -280,7 +280,7 @@ const AmaroDetail: React.FC = () => {
                     </p>
                   )}
                   <dl>
-                    {([['Color', note.color], ['Nose', note.nose], ['Taste', note.taste], ['Aftertaste', note.aftertaste], ['Verdict', note.opinion]] as const)
+                    {([['Color', note.color], ['Nose', note.nose], ['Taste', note.taste], ['Aftertaste', note.aftertaste], ['Opinion', note.opinion]] as const)
                       .filter(([, v]) => v)
                       .map(([k, v]) => (
                         <React.Fragment key={k}>
@@ -299,8 +299,8 @@ const AmaroDetail: React.FC = () => {
       {similar.length > 0 && (
         <>
           <div className="section-head">
-            <h2>If you like this, pour these</h2>
-            <span className="count">Closest flavor profiles</span>
+            <h2>Similar bottles</h2>
+            <span className="count">By flavor profile</span>
           </div>
           <div className="grid">
             {similar.map(({ amaro: b, score }) => (

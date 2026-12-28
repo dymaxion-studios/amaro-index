@@ -22,7 +22,7 @@ const Navigation: React.FC = () => {
       <div className="wrap mast">
         <div className="mast-date">
           <b>{today.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })}</b>
-          All the bitter that's fit to pour
+          A catalog of amari
         </div>
         <Link to="/" className="brand">
           <Mark className="brand-mark" />

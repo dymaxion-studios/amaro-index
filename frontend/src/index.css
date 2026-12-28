@@ -392,3 +392,20 @@ main.wrap { padding-top: 40px; }
 h1, h2, h3, .stat b, .card-name, .rank .score, .feature-cap a, .letter { font-variant-numeric: lining-nums; }
 main.wrap { padding-top: 28px; }
 .toolbar select { max-width: 260px; text-overflow: ellipsis; }
+
+/* ---------- map ---------- */
+.map { position: relative; margin-bottom: 36px; }
+.map-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+.map svg { display: block; width: 100%; height: auto; background: #fff; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); overflow: hidden; }
+.map path { stroke: #fff; stroke-width: 0.6; vector-effect: non-scaling-stroke; outline: none; }
+.map path.has { cursor: pointer; }
+.map path.has:hover, .map path.has:focus-visible { stroke: var(--ink); stroke-width: 1.2; }
+.map path.sel { stroke: var(--ink); stroke-width: 2; }
+.map-key { display: inline-flex; align-items: center; gap: 6px; }
+.map-key i { width: 14px; height: 10px; display: block; }
+.map-tip { position: absolute; transform: translate(12px, -110%); pointer-events: none; background: var(--ink); color: #fff; font-family: var(--sans); font-size: 12px; padding: 5px 8px; border-radius: 3px; white-space: nowrap; z-index: 5; }
+.map-tip b { font-weight: 700; margin-right: 4px; }
+.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: 3px; overflow: hidden; }
+.seg button { background: none; border: 0; padding: 6px 12px; font-family: var(--sans); font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+.seg button + button { border-left: 1px solid var(--line-2); }
+.seg button.on { background: var(--ink); color: #fff; }

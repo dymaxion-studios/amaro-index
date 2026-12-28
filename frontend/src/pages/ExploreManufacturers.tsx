@@ -50,8 +50,8 @@ const ExploreManufacturers: React.FC = () => {
     <div className="rise">
       <header className="page-head">
         <p className="kicker">Producers</p>
-        <h1>Who makes this stuff?</h1>
-        <p className="lede">{producers.length} distilleries, monasteries and family firms, and what each one bottles.</p>
+        <h1>Producers</h1>
+        <p className="lede">{producers.length} producers and the bottles each one makes.</p>
       </header>
 
       <div className="toolbar">
@@ -65,7 +65,7 @@ const ExploreManufacturers: React.FC = () => {
       </p>
 
       {filtered.length === 0 ? (
-        <Empty title="No one by that name.">Try another search.</Empty>
+        <Empty title="No producers match.">Try another search.</Empty>
       ) : (
         <div className="producers">
           {filtered.map((p) => {

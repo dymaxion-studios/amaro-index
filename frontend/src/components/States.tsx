@@ -1,7 +1,7 @@
 import React from 'react';
 import Mark from './Mark';
 
-export const Loading: React.FC<{ label?: string }> = ({ label = 'Pouring' }) => (
+export const Loading: React.FC<{ label?: string }> = ({ label = 'Loading' }) => (
   <div className="loading">
     <Mark />
     {label}

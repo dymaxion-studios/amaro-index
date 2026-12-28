@@ -99,7 +99,7 @@ const BrowseAmaros: React.FC = () => {
 
   const filtered = Boolean(q || style || country || strength);
 
-  // Only land on bottles with a flavor profile: the rest make a dull pour.
+  // Only pick bottles that have a flavor profile.
   const surprise = () => {
     const inView = results.filter(hasProfile);
     const pool = inView.length ? inView : profiled;
@@ -108,26 +108,24 @@ const BrowseAmaros: React.FC = () => {
   };
 
   if (loading) return <Loading />;
-  if (error) return <Empty title="The bar is closed.">The catalog could not be loaded. Try again in a moment.</Empty>;
+  if (error) return <Empty title="The catalog could not be loaded.">Try again in a moment.</Empty>;
 
   return (
     <>
       <section className="hero rise">
         <div>
-          <p className="kicker">A field guide to bitter</p>
-          <h1>
-            {amaros.length} ways to be <em>bitter.</em>
-          </h1>
+          <p className="kicker">Catalog</p>
+          <h1>A catalog of {amaros.length} amari</h1>
           <p className="lede">
-            Every amaro in the community spreadsheets, sorted out: what it tastes like, where it is from, who makes it
-            and what to pour next.
+            Search by name, style, country or strength. Each bottle lists its origin and producer, with a flavor
+            profile and tasting notes where the source data has them.
           </p>
           <div className="hero-actions">
             <button className="btn" onClick={surprise}>
-              <span className="dice">✦</span> Pour me something
+              Random bottle
             </button>
             <Link to="/explore/flavors" className="btn ghost">
-              Find by flavor
+              Browse by flavor
             </Link>
           </div>
           <div className="stats">
@@ -142,7 +140,7 @@ const BrowseAmaros: React.FC = () => {
             <FlavorGlyph amaro={featured} size={420} labels />
             <div className="feature-cap">
               <span className="mono">
-                Now showing · {topFlavors(featured, 3).map((f) => f.short).join(' / ')}
+                Featured · {topFlavors(featured, 3).map((f) => f.short).join(' / ')}
               </span>
               <Link to={`/amaros/${featured.id}`}>{featured.name}</Link>
             </div>
@@ -210,7 +208,7 @@ const BrowseAmaros: React.FC = () => {
         </p>
 
         {results.length === 0 ? (
-          <Empty title="Nothing on that shelf.">Try a different search, or clear the filters.</Empty>
+          <Empty title="No bottles match.">Try a different search, or clear the filters.</Empty>
         ) : (
           <>
             <div className="grid">

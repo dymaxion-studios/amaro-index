@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { countryOf, regionOf, styleColor, useCatalog } from '../lib/catalog';
 import AmaroCard from '../components/AmaroCard';
 import { Loading } from '../components/States';
+import WorldMap from '../components/WorldMap';
 
 const RegionalExplorer: React.FC = () => {
   const { amaros, loading } = useCatalog();
@@ -55,9 +56,11 @@ const RegionalExplorer: React.FC = () => {
     <div className="rise">
       <header className="page-head">
         <p className="kicker">Regions</p>
-        <h1>Bitter has a geography.</h1>
-        <p className="lede">Italy wrote the book, but {countries.length} countries now make their own. Pick one.</p>
+        <h1>Regions</h1>
+        <p className="lede">{countries.length} countries. Select one on the map or in the list.</p>
       </header>
+
+      <WorldMap counts={new Map(countries)} selected={selected} onSelect={(c) => setParams({ country: c }, { replace: true })} />
 
       <div className="split">
         <nav className="country-list" aria-label="Countries">
@@ -112,7 +115,7 @@ const RegionalExplorer: React.FC = () => {
           )}
 
           <div className="section-head" style={{ marginTop: 36 }}>
-            <h2>{region || 'Everything'} on the shelf</h2>
+            <h2>Bottles from {region || selected}</h2>
             <span className="count"><b>{bottles.length}</b> bottles</span>
           </div>
           <div className="grid">

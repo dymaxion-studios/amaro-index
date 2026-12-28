@@ -33,8 +33,8 @@ const FlavorExplorer: React.FC = () => {
     <div className="rise">
       <header className="page-head">
         <p className="kicker">Flavors</p>
-        <h1>What are you in the mood for?</h1>
-        <p className="lede">Pick one flavor or stack a few. The catalog re-ranks by how loudly each bottle hits them.</p>
+        <h1>Flavors</h1>
+        <p className="lede">Select one or more flavors to rank bottles by their average score.</p>
       </header>
 
       <div className="chips">
@@ -57,7 +57,7 @@ const FlavorExplorer: React.FC = () => {
       </div>
 
       {ranked.length === 0 ? (
-        <Empty title="No bottle scores on all of those.">Drop a flavor to widen the net.</Empty>
+        <Empty title="No bottles have scores for every selected flavor.">Remove a flavor to see more.</Empty>
       ) : (
         <>
           <div className="table-scroll">

@@ -28,7 +28,6 @@ const Signup: React.FC = () => {
 
   return (
     <div className="form rise">
-      <p className="kicker">Keep a tasting log</p>
       <h2>Sign up</h2>
       <form onSubmit={handleSubmit}>
         {error && <div className="error">{error}</div>}
