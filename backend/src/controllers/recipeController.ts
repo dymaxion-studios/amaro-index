@@ -9,7 +9,7 @@ const withAmaros = { amaros: { include: { amaro: { select: { id: true, name: tru
 
 const shape = (r: any) => ({ ...r, amaros: r.amaros.map((a: any) => a.amaro) });
 
-const clean = (v: unknown, max: number): string =>
+export const clean = (v: unknown, max: number): string =>
   typeof v === 'string' ? v.replace(/\r/g, '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim().slice(0, max) : '';
 
 // Approved recipes, newest first; ?amaroId= narrows to one bottle.
@@ -32,7 +32,7 @@ export const listRecipes = async (req: Request, res: Response) => {
 const LIMIT = 5;
 const WINDOW_MS = 60 * 60 * 1000;
 const seen = new Map<string, number[]>();
-const limited = (ip: string) => {
+export const limited = (ip: string) => {
   const now = Date.now();
   const hits = (seen.get(ip) || []).filter((t) => now - t < WINDOW_MS);
   if (hits.length >= LIMIT) return true;

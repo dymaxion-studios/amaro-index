@@ -166,3 +166,23 @@ export interface RecipeDraft {
   sourceUrl?: string;
   website?: string;
 }
+
+export interface BottleDraft {
+  name: string;
+  producer: string;
+  country: string;
+  region?: string;
+  city?: string;
+  style?: string;
+  abv?: string;
+  description?: string;
+  sourceUrl: string;
+  submittedBy?: string;
+  website?: string;
+}
+
+export interface BottleSubmission extends Omit<BottleDraft, 'abv' | 'website'> {
+  id: string;
+  abv?: number | null;
+  createdAt: string;
+}

@@ -11,6 +11,7 @@ import StyleDeepDive from './pages/StyleDeepDive';
 import TastingNotesBrowser from './pages/TastingNotesBrowser';
 import RegionalExplorer from './pages/RegionalExplorer';
 import Recipes from './pages/Recipes';
+import ProposeBottle from './pages/ProposeBottle';
 import Review from './pages/Review';
 import Bars from './pages/Bars';
 
@@ -51,6 +52,7 @@ function AppRoutes() {
           <Route path="/recipes" element={<Recipes />} />
           <Route path="/bars" element={<Bars />} />
           <Route path="/review" element={<Review />} />
+          <Route path="/propose" element={<ProposeBottle />} />
           <Route path="/explore/regions" element={<RegionalExplorer />} />
           <Route path="/explore/tasting-notes" element={<TastingNotesBrowser />} />
           <Route path="/explore/producers" element={<ExploreManufacturers />} />

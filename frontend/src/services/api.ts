@@ -169,3 +169,15 @@ export const recipesAPI = {
     await api.post(`/recipes/${id}/review`, { decision }, { headers: { 'x-admin-key': key } });
   },
 };
+
+// Proposed bottles: anyone can submit; a bottle joins the catalog only when approved with the review key.
+export const bottleSubmissionsAPI = {
+  submit: async (draft: import('../types/index').BottleDraft): Promise<void> => {
+    await api.post('/bottle-submissions', draft);
+  },
+  pending: async (key: string): Promise<import('../types/index').BottleSubmission[]> =>
+    (await api.get('/bottle-submissions/pending', { headers: { 'x-admin-key': key } })).data,
+  review: async (id: string, decision: 'approve' | 'reject', key: string): Promise<void> => {
+    await api.post(`/bottle-submissions/${id}/review`, { decision }, { headers: { 'x-admin-key': key } });
+  },
+};

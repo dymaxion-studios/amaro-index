@@ -280,3 +280,24 @@ model RecipeAmaro {
   @@id([recipeId, amaroId])
   @@index([amaroId])
 }
+
+// A bottle proposed by a visitor. It becomes an Amaro only when a reviewer approves it.
+model BottleSubmission {
+  id          String    @id @default(cuid())
+  name        String
+  producer    String
+  country     String
+  region      String?
+  city        String?
+  style       String?   // name of a StyleCategory
+  abv         Float?
+  description String?
+  sourceUrl   String?
+  submittedBy String?
+  status      String    @default("pending") // pending | approved | rejected
+  amaroId     String?   // the bottle created on approval
+  createdAt   DateTime  @default(now())
+  reviewedAt  DateTime?
+
+  @@index([status])
+}

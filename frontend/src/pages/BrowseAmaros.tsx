@@ -133,6 +133,9 @@ const BrowseAmaros: React.FC = () => {
             <Link to="/explore/flavors" className="btn ghost">
               Browse by flavor
             </Link>
+            <Link to="/propose" className="btn ghost">
+              Propose a bottle
+            </Link>
           </div>
           <div className="stats">
             <div className="stat"><b>{amaros.length}</b><span>Bottles</span></div>

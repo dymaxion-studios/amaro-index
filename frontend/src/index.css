@@ -635,3 +635,4 @@ input:focus, select:focus, textarea:focus { border-color: var(--ink); box-shadow
 .bars-map .spot { fill: var(--accent); fill-opacity: 0.82; stroke: var(--paper-2); stroke-width: 1.5; cursor: pointer; outline: none; transition: fill-opacity 0.15s; }
 .bars-map .spot:hover, .bars-map .spot:focus-visible { fill-opacity: 1; stroke: var(--ink); }
 .bars-map .spot.sel { fill: var(--ink); fill-opacity: 1; stroke: var(--paper-2); stroke-width: 2; }
+.recipe-form select { width: 100%; }
