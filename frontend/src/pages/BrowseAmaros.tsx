@@ -9,6 +9,7 @@ import { Empty, Loading, SearchIcon } from '../components/States';
 const PAGE = 48;
 
 const SORTS: Record<string, { label: string; fn: (a: Amaro, b: Amaro) => number }> = {
+  pictured: { label: 'Pictured first', fn: (a, b) => Number(Boolean(b.imageUrl)) - Number(Boolean(a.imageUrl)) || a.name.localeCompare(b.name) },
   name: { label: 'A to Z', fn: (a, b) => a.name.localeCompare(b.name) },
   strong: { label: 'Strongest first', fn: (a, b) => (b.abv ?? -1) - (a.abv ?? -1) },
   light: { label: 'Lightest first', fn: (a, b) => (a.abv ?? 999) - (b.abv ?? 999) },
@@ -40,7 +41,7 @@ const BrowseAmaros: React.FC = () => {
   const style = params.get('style') || '';
   const country = params.get('country') || '';
   const strength = params.get('abv') || '';
-  const sort = params.get('sort') || 'name';
+  const sort = params.get('sort') || 'pictured';
 
   const set = (key: string, value: string) => {
     const next = new URLSearchParams(params);
@@ -99,7 +100,7 @@ const BrowseAmaros: React.FC = () => {
           .filter(Boolean)
           .some((s) => (s as string).toLowerCase().includes(term));
       })
-      .sort((SORTS[sort] || SORTS.name).fn);
+      .sort((SORTS[sort] || SORTS.pictured).fn);
   }, [amaros, q, style, country, strength, sort]);
 
   const filtered = Boolean(q || style || country || strength);
@@ -177,7 +178,7 @@ const BrowseAmaros: React.FC = () => {
               <option key={k} value={k}>{s.label}</option>
             ))}
           </select>
-          <select value={sort} onChange={(e) => set('sort', e.target.value === 'name' ? '' : e.target.value)} aria-label="Sort">
+          <select value={sort} onChange={(e) => set('sort', e.target.value === 'pictured' ? '' : e.target.value)} aria-label="Sort">
             {Object.entries(SORTS).map(([k, s]) => (
               <option key={k} value={k}>{s.label}</option>
             ))}

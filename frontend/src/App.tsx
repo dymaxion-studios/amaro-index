@@ -13,6 +13,8 @@ import FlavorExplorer from './pages/FlavorExplorer';
 import StyleDeepDive from './pages/StyleDeepDive';
 import TastingNotesBrowser from './pages/TastingNotesBrowser';
 import RegionalExplorer from './pages/RegionalExplorer';
+import Recipes from './pages/Recipes';
+import Review from './pages/Review';
 
 const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
   const { isAuthenticated, loading } = useAuth();
@@ -48,6 +50,8 @@ function AppRoutes() {
           />
           <Route path="/explore/flavors" element={<FlavorExplorer />} />
           <Route path="/explore/styles" element={<StyleDeepDive />} />
+          <Route path="/recipes" element={<Recipes />} />
+          <Route path="/review" element={<Review />} />
           <Route path="/explore/regions" element={<RegionalExplorer />} />
           <Route path="/explore/tasting-notes" element={<TastingNotesBrowser />} />
           <Route path="/explore/producers" element={<ExploreManufacturers />} />

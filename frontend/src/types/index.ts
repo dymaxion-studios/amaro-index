@@ -140,3 +140,29 @@ export interface PaginatedResponse<T> {
     totalPages: number;
   };
 }
+
+export interface Recipe {
+  id: string;
+  title: string;
+  ingredients: string;
+  method: string;
+  glass?: string | null;
+  garnish?: string | null;
+  submittedBy?: string | null;
+  sourceUrl?: string | null;
+  status: 'pending' | 'approved' | 'rejected';
+  createdAt: string;
+  amaros: { id: string; name: string; imageUrl?: string | null }[];
+}
+
+export interface RecipeDraft {
+  title: string;
+  amaroIds: string[];
+  ingredients: string;
+  method: string;
+  glass?: string;
+  garnish?: string;
+  submittedBy?: string;
+  sourceUrl?: string;
+  website?: string;
+}

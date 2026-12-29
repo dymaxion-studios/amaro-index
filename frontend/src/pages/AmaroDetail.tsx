@@ -6,6 +6,9 @@ import AmaroCard from '../components/AmaroCard';
 import FlavorGlyph from '../components/FlavorGlyph';
 import FlavorIcon from '../components/FlavorIcon';
 import Plate from '../components/Plate';
+import RecipeEntry from '../components/RecipeEntry';
+import { recipesAPI } from '../services/api';
+import type { Recipe } from '../types/index';
 import { Empty, Loading } from '../components/States';
 import type { Amaro, UserTastingHistory } from '../types/index';
 import { useAuth } from '../context/AuthContext';
@@ -20,6 +23,12 @@ const AmaroDetail: React.FC = () => {
   const [showAddNote, setShowAddNote] = useState(false);
   const [personalNotes, setPersonalNotes] = useState('');
   const [rating, setRating] = useState<number>(0);
+  const [recipes, setRecipes] = useState<Recipe[]>([]);
+
+  useEffect(() => {
+    setRecipes([]);
+    if (id) recipesAPI.list(id).then(setRecipes).catch(() => setRecipes([]));
+  }, [id]);
 
   useEffect(() => {
     if (id) {
@@ -304,6 +313,20 @@ const AmaroDetail: React.FC = () => {
             })}
           </div>
         </>
+      )}
+
+      <div className="section-head">
+        <h2>Recipes</h2>
+        <span className="count"><Link className="link" to={`/recipes?bottle=${amaro.id}#submit`}>Submit a recipe</Link></span>
+      </div>
+      {recipes.length ? (
+        <div className="recipes">
+          {recipes.map((r) => (
+            <RecipeEntry key={r.id} recipe={r} />
+          ))}
+        </div>
+      ) : (
+        <p className="muted">No recipes for this bottle yet.</p>
       )}
 
       {similar.length > 0 && (

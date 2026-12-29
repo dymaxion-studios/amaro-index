@@ -34,6 +34,7 @@ model Amaro {
   manufacturers     AmaroManufacturer[]
   locations         AmaroLocation[]
   userTastings      UserTastingHistory[]
+  recipes           RecipeAmaro[]
 
   @@index([name])
   @@index([styleId])
@@ -247,5 +248,34 @@ model UserTastingHistory {
 
   @@unique([userId, amaroId])
   @@index([userId])
+  @@index([amaroId])
+}
+
+// A drink recipe sent in by a visitor. Nothing is shown until it is approved.
+model Recipe {
+  id          String    @id @default(cuid())
+  title       String
+  ingredients String    // one ingredient per line
+  method      String
+  glass       String?
+  garnish     String?
+  submittedBy String?   // display name typed by the submitter; there are no accounts
+  sourceUrl   String?
+  status      String    @default("pending") // pending | approved | rejected
+  createdAt   DateTime  @default(now())
+  reviewedAt  DateTime?
+
+  amaros      RecipeAmaro[]
+
+  @@index([status])
+}
+
+model RecipeAmaro {
+  recipeId String
+  amaroId  String
+  recipe   Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  amaro    Amaro  @relation(fields: [amaroId], references: [id], onDelete: Cascade)
+
+  @@id([recipeId, amaroId])
   @@index([amaroId])
 }

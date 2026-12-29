@@ -155,3 +155,17 @@ export const userTastingsAPI = {
 };
 
 export default api;
+
+// Recipes: anyone can submit; nothing is listed until it is approved with the review key.
+export const recipesAPI = {
+  list: async (amaroId?: string): Promise<import('../types/index').Recipe[]> =>
+    (await api.get('/recipes', { params: amaroId ? { amaroId } : undefined })).data,
+  submit: async (draft: import('../types/index').RecipeDraft): Promise<void> => {
+    await api.post('/recipes', draft);
+  },
+  pending: async (key: string): Promise<import('../types/index').Recipe[]> =>
+    (await api.get('/recipes/pending', { headers: { 'x-admin-key': key } })).data,
+  review: async (id: string, decision: 'approve' | 'reject', key: string): Promise<void> => {
+    await api.post(`/recipes/${id}/review`, { decision }, { headers: { 'x-admin-key': key } });
+  },
+};

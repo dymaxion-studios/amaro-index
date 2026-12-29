@@ -245,6 +245,10 @@ The application is seeded from three CSV files in the `seeds/` directory:
 
 Map boundaries: countries from Natural Earth (`world-atlas`), US states from the Census Bureau (`us-atlas`), and Italian regions from ISTAT via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy), CC-BY 4.0.
 
+## Recipes
+
+Visitors can submit a drink recipe for one or more bottles at `/recipes`. There are no accounts: a submission is stored as `pending` and is not listed until it is approved at `/review`, which needs the `ADMIN_KEY` set in the backend environment. A hidden form field and a per-address limit (5 an hour) slow down spam. On the hosted site the database is a read-only file, so the recipe list is shown but the form is hidden.
+
 ## Bottle images
 
 `scripts/bottle_images.py` reads `scripts/bottle-sources.json` (bottle name, the producer's product page, and optionally a direct image URL), removes the background, centres the bottle on a transparent 800px square, saves it to `frontend/public/bottles/` and records the path and source page on the bottle. A cutout that is not bottle-shaped is rejected, so a lifestyle photo or a cropped shot fails loudly. Needs `pip install "rembg[cpu]" pillow requests`. Images belong to their producers; each is credited with a link to its source page.

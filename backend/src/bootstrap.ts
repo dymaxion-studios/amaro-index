@@ -18,3 +18,6 @@ if (process.env.VERCEL) {
 export const READ_ONLY = process.env.READ_ONLY
   ? process.env.READ_ONLY === 'true'
   : Boolean(process.env.VERCEL);
+
+// Reviewing submissions needs this key; with none set, the review endpoints are off.
+export const ADMIN_KEY = process.env.ADMIN_KEY || '';

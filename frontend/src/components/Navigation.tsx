@@ -9,6 +9,7 @@ const links = [
   { to: '/explore/styles', label: 'Styles' },
   { to: '/explore/regions', label: 'Regions' },
   { to: '/explore/tasting-notes', label: 'Notes' },
+  { to: '/recipes', label: 'Recipes' },
   { to: '/explore/producers', label: 'Producers' },
 ];
 
