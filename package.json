@@ -5,11 +5,14 @@
   "description": "A browsable catalog of 500+ amari: styles, flavor profiles, producers, regions and tasting notes.",
   "scripts": {
     "install:all": "npm ci --prefix backend && npm ci --prefix frontend",
-    "build": "npm --prefix backend run prisma:generate && npm --prefix frontend run build",
+    "build": "if [ \"$SEED_DB\" = \"1\" ]; then npm run db:setup; fi && npm --prefix backend run prisma:generate && npm --prefix frontend run build",
     "dev:api": "npm --prefix backend run dev",
-    "dev:web": "npm --prefix frontend run dev"
+    "dev:web": "npm --prefix frontend run dev",
+    "db:setup": "cd backend && npx prisma db push --skip-generate && npx prisma db execute --file prisma/seed.sql --url \"$DATABASE_URL_UNPOOLED\""
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dymaxion-studios/amaro-index.git"

@@ -51,7 +51,7 @@ const ExploreManufacturers: React.FC = () => {
       <header className="page-head">
         <p className="kicker">Producers</p>
         <h1>Producers</h1>
-        <p className="lede">{producers.length} producers and the bottles each one makes.</p>
+        <p className="lede">The {producers.length} producers and the bottles each one makes.</p>
       </header>
 
       <div className="toolbar">

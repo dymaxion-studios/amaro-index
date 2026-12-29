@@ -62,7 +62,7 @@ const TastingNotesBrowser: React.FC = () => {
         <p className="kicker">Tasting notes</p>
         <h1>Tasting notes</h1>
         <p className="lede">
-          {notes.length} notes from reviewers and producer sites. Search the text or filter by reviewer.
+          Tasting notes from reviewers and producer sites, {notes.length} in all. Search the text or filter by reviewer.
         </p>
       </header>
 

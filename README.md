@@ -355,8 +355,9 @@ Environment variables: `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, and `ADMIN_KEY` 
 First-time database setup, with both URLs exported:
 
 ```bash
-npm --prefix backend exec prisma db push
-python scripts/sqlite_to_postgres.py "$DATABASE_URL_UNPOOLED"
+npm run db:setup
 ```
+
+This creates the tables and loads `backend/prisma/seed.sql`, the catalog as plain inserts that skip rows already present. Vercel keeps the database URLs as sensitive values that cannot be pulled to a laptop, so on Vercel the same step runs inside a build: `vercel deploy --prod --build-env SEED_DB=1`. `scripts/sqlite_to_postgres.py` is how the seed was first produced from the SQLite file.
 
 `backend/prisma/dev.db` is the original SQLite catalog and is kept only as the source for that copy. Deploy with `vercel deploy --prod` from the repo root. For local development, point both URLs in `backend/.env` at any Postgres database.

@@ -60,7 +60,7 @@ const RegionalExplorer: React.FC = () => {
       <header className="page-head">
         <p className="kicker">Regions</p>
         <h1>Regions</h1>
-        <p className="lede">{countries.length} countries. Select one on the map or in the list. Italy and the USA break down by region and state.</p>
+        <p className="lede">Bottles from {countries.length} countries. Select one on the map or in the list. Italy and the USA break down by region and state.</p>
       </header>
 
       <WorldMap
