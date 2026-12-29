@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import Mark from './Mark';
+import bars from '../data/bars.json';
 
 const links = [
   { to: '/', label: 'Catalog', end: true },
@@ -10,6 +11,7 @@ const links = [
   { to: '/explore/regions', label: 'Regions' },
   { to: '/explore/tasting-notes', label: 'Notes' },
   { to: '/recipes', label: 'Recipes' },
+  { to: '/bars', label: 'Bars' },
   { to: '/explore/producers', label: 'Producers' },
 ];
 
@@ -41,7 +43,7 @@ const Navigation: React.FC = () => {
       </div>
       <div className="wrap">
         <nav className="nav-in nav-links" aria-label="Main">
-          {links.map((l) => (
+          {links.filter((l) => l.to !== '/bars' || bars.length > 0).map((l) => (
             <NavLink key={l.to} to={l.to} end={l.end}>
               {l.label}
             </NavLink>

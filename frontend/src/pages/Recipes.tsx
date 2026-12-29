@@ -26,7 +26,7 @@ const Recipes: React.FC = () => {
   }, []);
 
   const byId = useMemo(() => new Map(amaros.map((a) => [a.id, a])), [amaros]);
-  const shown = useMemo(() => (recipes || []).filter((r) => !bottle || r.amaros.some((a) => a.id === bottle)), [recipes, bottle]);
+  const shown = useMemo(() => (recipes || []).filter((r) => !bottle || r.amaros.some((a) => a.id === bottle)).sort((a, b) => a.title.localeCompare(b.title)), [recipes, bottle]);
   // Bottles that have at least one recipe, for the filter.
   const used = useMemo(() => {
     const m = new Map<string, string>();

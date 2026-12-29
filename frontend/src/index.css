@@ -618,3 +618,13 @@ input:focus, select:focus, textarea:focus { border-color: var(--ink); box-shadow
 .recipe-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 @media (max-width: 860px) { .recipe-form-row { grid-template-columns: 1fr; } }
+
+/* ---------- bars guide ---------- */
+.bars-list { columns: 3 300px; column-gap: 40px; column-rule: 1px solid var(--line); }
+.bar-city { break-inside: avoid; margin-bottom: 26px; }
+.bar-city h3 { font-family: var(--black); font-size: 30px; color: var(--accent); margin-bottom: 4px; }
+.bar-entry { padding: 12px 0 10px; border-top: 1px solid var(--line-2); }
+.bar-entry h4 { font-family: var(--serif); font-weight: 400; font-size: 21px; margin: 0 0 2px; }
+.bar-entry p { margin: 0 0 6px; }
+.bar-links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-family: var(--sans); font-size: 14px; letter-spacing: 0.06em; }
+.bar-links .link { color: var(--accent-ink); border-color: var(--accent-ink); }
