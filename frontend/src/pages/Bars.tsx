@@ -39,7 +39,9 @@ const Bars: React.FC = () => {
     const byCountry = new Map<string, Map<string, Bar[]>>();
     shown.forEach((b) => {
       const cities = byCountry.get(b.country) || new Map<string, Bar[]>();
-      cities.set(b.city, [...(cities.get(b.city) || []), b]);
+      // The region tells apart places that share a name, such as the two Vancouvers.
+      const place = b.region && b.region !== b.city ? `${b.city}, ${b.region}` : b.city;
+      cities.set(place, [...(cities.get(place) || []), b]);
       byCountry.set(b.country, cities);
     });
     return {
@@ -61,8 +63,8 @@ const Bars: React.FC = () => {
         <p className="kicker">Bars</p>
         <h1>Amaro bars</h1>
         <p className="lede">
-          {BARS.length} bars in {countries.length} countries where amaro is the focus. Each was checked against the bar's own site or
-          published coverage; the list is not complete, and bars close, so confirm before you go.
+          Bars where amaro is the focus: {BARS.length} in {countries.length} countries. Each was checked against the bar's own site or
+          published coverage. The list is not complete, and bars close, so confirm before you go.
         </p>
       </header>
 
