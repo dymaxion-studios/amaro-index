@@ -44,8 +44,8 @@ const REGION_MAPS: Record<string, { noun: string; load: () => Promise<Shape[]>; 
 export const hasRegionMap = (country: string) => country in REGION_MAPS;
 
 // One hue, light to dark. Five steps, with thresholds chosen for the data in view.
-const RAMP = ['#f6d6c9', '#eba58b', '#d86a45', '#b23a17', '#7f1d08'];
-const EMPTY = '#ececec';
+const RAMP = ['#e8bc9f', '#d98f6b', '#c4623c', '#a03a1a', '#6e1c08'];
+const EMPTY = '#ddd0ac';
 const WORLD_STEPS = [1, 3, 10, 30, 100];
 const REGION_STEPS = [1, 3, 6, 11, 21];
 

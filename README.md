@@ -245,6 +245,10 @@ The application is seeded from three CSV files in the `seeds/` directory:
 
 Map boundaries: countries from Natural Earth (`world-atlas`), US states from the Census Bureau (`us-atlas`), and Italian regions from ISTAT via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy), CC-BY 4.0.
 
+## Bottle images
+
+`scripts/bottle_images.py` reads `scripts/bottle-sources.json` (bottle name, the producer's product page, and optionally a direct image URL), removes the background, centres the bottle on a transparent 800px square, saves it to `frontend/public/bottles/` and records the path and source page on the bottle. A cutout that is not bottle-shaped is rejected, so a lifestyle photo or a cropped shot fails loudly. Needs `pip install "rembg[cpu]" pillow requests`. Images belong to their producers; each is credited with a link to its source page.
+
 ## Frontend Application
 
 A React-based web application with user authentication and personal tasting tracking.

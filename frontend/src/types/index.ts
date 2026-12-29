@@ -17,6 +17,8 @@ export interface Amaro {
   styleId?: string;
   description?: string;
   amarolistUrl?: string;
+  imageUrl?: string | null;
+  imageSource?: string | null;
   createdAt: string;
   updatedAt: string;
   style?: StyleCategory;

@@ -4,6 +4,8 @@ import { amarosAPI, userTastingsAPI } from '../services/api';
 import { FLAVORS, cleanName, describe, flavorValue, hasProfile, similarTo, styleColor, urlOf, useCatalog } from '../lib/catalog';
 import AmaroCard from '../components/AmaroCard';
 import FlavorGlyph from '../components/FlavorGlyph';
+import FlavorIcon from '../components/FlavorIcon';
+import Plate from '../components/Plate';
 import { Empty, Loading } from '../components/States';
 import type { Amaro, UserTastingHistory } from '../types/index';
 import { useAuth } from '../context/AuthContext';
@@ -202,10 +204,15 @@ const AmaroDetail: React.FC = () => {
             ))}
           </dl>
         </div>
-        <div>
-          <FlavorGlyph amaro={amaro} size={480} labels />
-          {!profiled && <p className="count" style={{ textAlign: 'center' }}>No flavor profile recorded yet</p>}
-        </div>
+        <figure className="figure">
+          <Plate amaro={amaro} large labels />
+          {amaro.imageUrl && amaro.imageSource && (
+            <figcaption className="count">
+              Image: <a className="link" href={amaro.imageSource} target="_blank" rel="noopener noreferrer">producer's site ↗</a>
+            </figcaption>
+          )}
+          {!profiled && !amaro.imageUrl && <figcaption className="count">No flavor profile recorded yet</figcaption>}
+        </figure>
       </section>
 
       {isAuthenticated && (
@@ -245,10 +252,12 @@ const AmaroDetail: React.FC = () => {
             <h2>Flavor profile</h2>
             <span className="count">Scored 0 to 10</span>
           </div>
+          <div className={amaro.imageUrl ? 'profile' : ''}>
+          {amaro.imageUrl && <FlavorGlyph amaro={amaro} size={420} labels />}
           <div className="bars">
             {bars.map((f, i) => (
               <div className="bar" key={f.key}>
-                <span>{f.label}</span>
+                <span className="bar-name"><FlavorIcon flavor={f.key} size={18} />{f.label}</span>
                 <span className="bar-track">
                   <span
                     className="bar-fill"
@@ -258,6 +267,7 @@ const AmaroDetail: React.FC = () => {
                 <span className="bar-num">{(f.value as number).toFixed(1)}</span>
               </div>
             ))}
+          </div>
           </div>
         </>
       )}

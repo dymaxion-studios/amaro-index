@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Amaro } from '../types/index';
 import { FLAVORS, flavorValue, hasProfile, styleColor } from '../lib/catalog';
+import { FLAVOR_ICONS } from './FlavorIcon';
 
 interface Props {
   amaro: Amaro;
@@ -15,7 +16,7 @@ interface Props {
  * pushed outward by its strength.
  */
 const FlavorGlyph: React.FC<Props> = ({ amaro, size = 64, labels = false, className }) => {
-  const pad = labels ? 78 : 6;
+  const pad = labels ? 92 : 6;
   const box = 200 + pad * 2;
   const c = box / 2;
   const R = 96;
@@ -34,8 +35,10 @@ const FlavorGlyph: React.FC<Props> = ({ amaro, size = 64, labels = false, classN
       y: c + Math.sin(angle) * r,
       ex: c + Math.cos(angle) * R,
       ey: c + Math.sin(angle) * R,
-      lx: c + Math.cos(angle) * (R + 14),
-      ly: c + Math.sin(angle) * (R + 14),
+      ix: c + Math.cos(angle) * (R + 17),
+      iy: c + Math.sin(angle) * (R + 17),
+      lx: c + Math.cos(angle) * (R + 33),
+      ly: c + Math.sin(angle) * (R + 33),
     };
   });
 
@@ -79,8 +82,11 @@ const FlavorGlyph: React.FC<Props> = ({ amaro, size = 64, labels = false, classN
           const cos = Math.cos(p.angle);
           const anchor = Math.abs(cos) < 0.2 ? 'middle' : cos > 0 ? 'start' : 'end';
           return (
+            <g key={p.key} className={p.v >= 7 ? 'is-loud' : ''}>
+            <g className="ficon" transform={`translate(${(p.ix - 10).toFixed(1)} ${(p.iy - 10).toFixed(1)}) scale(0.833)`}>
+              {FLAVOR_ICONS[p.key]}
+            </g>
             <text
-              key={p.key}
               x={p.lx}
               y={p.ly}
               textAnchor={anchor}
@@ -89,6 +95,7 @@ const FlavorGlyph: React.FC<Props> = ({ amaro, size = 64, labels = false, classN
             >
               {p.short}
             </text>
+            </g>
           );
         })}
     </svg>

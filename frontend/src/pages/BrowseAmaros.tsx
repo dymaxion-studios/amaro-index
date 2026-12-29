@@ -3,7 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import type { Amaro } from '../types/index';
 import { countryOf, flavorValue, hasProfile, makerOf, styleColor, topFlavors, useCatalog } from '../lib/catalog';
 import AmaroCard from '../components/AmaroCard';
-import FlavorGlyph from '../components/FlavorGlyph';
+import Plate from '../components/Plate';
 import { Empty, Loading, SearchIcon } from '../components/States';
 
 const PAGE = 48;
@@ -51,6 +51,11 @@ const BrowseAmaros: React.FC = () => {
   };
 
   const profiled = useMemo(() => amaros.filter(hasProfile), [amaros]);
+  // Bottles with a picture lead the page when there are any.
+  const showcase = useMemo(() => {
+    const pictured = amaros.filter((a) => a.imageUrl);
+    return pictured.length ? pictured : profiled;
+  }, [amaros, profiled]);
 
   useEffect(() => {
     if (profiled.length) setFeaturedIdx(Math.floor(Math.random() * profiled.length));
@@ -63,7 +68,7 @@ const BrowseAmaros: React.FC = () => {
     return () => clearInterval(t);
   }, [profiled.length]);
 
-  const featured = profiled[featuredIdx];
+  const featured = showcase[featuredIdx % Math.max(1, showcase.length)];
 
   const styles = useMemo(() => {
     const m = new Map<string, number>();
@@ -137,7 +142,7 @@ const BrowseAmaros: React.FC = () => {
         </div>
         {featured && (
           <div className="feature">
-            <FlavorGlyph amaro={featured} size={420} labels />
+            <Plate amaro={featured} large labels />
             <div className="feature-cap">
               <span className="mono">
                 Featured · {topFlavors(featured, 3).map((f) => f.short).join(' / ')}

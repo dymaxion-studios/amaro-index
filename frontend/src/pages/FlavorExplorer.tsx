@@ -4,6 +4,7 @@ import type { Amaro } from '../types/index';
 import { FLAVORS, FLAVOR_BY_KEY, countryOf, flavorValue, useCatalog } from '../lib/catalog';
 import type { FlavorKey } from '../lib/catalog';
 import FlavorGlyph from '../components/FlavorGlyph';
+import FlavorIcon from '../components/FlavorIcon';
 import { Empty, Loading } from '../components/States';
 
 const PAGE = 40;
@@ -37,15 +38,15 @@ const FlavorExplorer: React.FC = () => {
         <p className="lede">Select one or more flavors to rank bottles by their average score.</p>
       </header>
 
-      <div className="chips">
+      <div className="sigils">
         {FLAVORS.map((f) => (
           <button
             key={f.key}
-            className={`chip ${selected.includes(f.key) ? 'on' : ''}`}
-            style={{ ['--dot' as string]: f.color }}
+            className={`sigil ${selected.includes(f.key) ? 'on' : ''}`}
             onClick={() => toggle(f.key)}
             aria-pressed={selected.includes(f.key)}
           >
+            <FlavorIcon flavor={f.key} size={34} />
             {f.label}
           </button>
         ))}

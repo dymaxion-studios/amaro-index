@@ -22,6 +22,8 @@ model Amaro {
   styleId     String?
   description String?
   amarolistUrl String?
+  imageUrl    String?  // square, transparent bottle image served by the frontend
+  imageSource String?  // page the image was taken from
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 

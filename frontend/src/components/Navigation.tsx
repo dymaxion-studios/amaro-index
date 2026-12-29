@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { READ_ONLY } from '../services/api';
 import Mark from './Mark';
 
 const links = [
@@ -36,16 +35,7 @@ const Navigation: React.FC = () => {
                 Log out
               </button>
             </div>
-          ) : READ_ONLY ? null : (
-            <div className="nav-user">
-              <Link to="/login" className="btn ghost small">
-                Log in
-              </Link>
-              <Link to="/signup" className="btn small">
-                Sign up
-              </Link>
-            </div>
-          )}
+          ) : null}
         </div>
       </div>
       <div className="wrap">
