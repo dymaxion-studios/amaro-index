@@ -11,5 +11,236 @@
   {
     "name": "Varnelli Sibilla Amaro",
     "page": "https://www.varnelli.it/"
+  },
+  {
+    "name": "Campari",
+    "page": "https://www.campariacademy.com/en-us/brands/",
+    "image": "https://www.campariacademy.com/en-us/wp-content/uploads/sites/3/2022/07/Campari_Bitter_Bottle-1.png"
+  },
+  {
+    "name": "Aperol",
+    "page": "https://www.campariacademy.com/en-us/brands/",
+    "image": "https://www.campariacademy.com/wp-content/uploads/wdf-site-campariacademy-production/sites/3/2026/08/Aperol_img_new.webp"
+  },
+  {
+    "name": "Fernet Branca",
+    "page": "https://www.brancadistillerie.com/en/product/fernet-branca-2/",
+    "image": "https://www.brancadistillerie.com/media/bottiglie_fernet-new.png"
+  },
+  {
+    "name": "Branca Menta",
+    "page": "https://www.brancadistillerie.com/en/product/brancamenta-en/",
+    "image": "https://www.brancadistillerie.com/media/bottiglie_brancamenta-new.png"
+  },
+  {
+    "name": "Amaro Montenegro",
+    "page": "https://www.amaromontenegro.com/en",
+    "image": "https://www.amaromontenegro.com/static/en_mobile/agegate-bottle.png"
+  },
+  {
+    "name": "Cynar",
+    "page": "https://www.campariacademy.com/en-us/brands/",
+    "image": "https://www.campariacademy.com/en-us/wp-content/uploads/sites/3/2022/04/Cynar-1.png"
+  },
+  {
+    "name": "Amaro Lucano",
+    "page": "https://shop.amarolucano.it/products/amaro-lucano",
+    "image": "https://cdn.shopify.com/s/files/1/0510/9330/7574/files/BB506SLIDE_de5f5bc9-3563-4d60-895a-e4ba84b035c9.png?v=1782144788"
+  },
+  {
+    "name": "Amaro Nardini Liqueur",
+    "page": "https://www.nardini.it/product/19646686/amaro-nardini?lang=en_US",
+    "image": "https://egress.storeden.net/jpg/624583c7be7ea0b3138b4568/file.jpg"
+  },
+  {
+    "name": "Bràulio",
+    "page": "https://www.campariacademy.com/it-it/brands/",
+    "image": "https://www.campariacademy.com/it-it/wp-content/uploads/sites/2/2022/04/Braulio_PackshotBottiglia_v004_cmyk_liv-1.png"
+  },
+  {
+    "name": "Amaro Ciociaro",
+    "page": "http://www.paolucciliquori.it/schede-IT/amaro-ciociaro.html",
+    "image": "http://www.paolucciliquori.it/images/schede-prodotto/amaro-ciociaro.png"
+  },
+  {
+    "name": "Amaro Sfumato Rubarbaro",
+    "page": "https://alpenz.com/product-sfumato.html",
+    "image": "https://alpenz-download-product-bottle.s3.amazonaws.com/sfumato.bottle.jpg"
+  },
+  {
+    "name": "Zucca Rabarbaro Amaro",
+    "page": "https://disaronnogroup.com/disaronno-international/",
+    "image": "https://disaronnogroup.com/wp-content/uploads/2026/09/zucca_bottiglia_15x.png"
+  },
+  {
+    "name": "Vecchio Amaro Del Capo",
+    "page": "https://www.caffo.com/it/catalogo/vecchio-amaro-del-capo/3",
+    "image": "https://www.caffo.com/public/userfiles/images/prodotti/VAC_70cl.png"
+  },
+  {
+    "name": "Amaro Felsina Ramazzotti",
+    "page": "https://www.pernod-ricard.com/fr/marques/ramazzotti",
+    "image": "https://www.pernod-ricard.com/sites/default/files/2021-05/ramazzotti.png"
+  },
+  {
+    "name": "Cardamaro Vino Amaro",
+    "page": "https://alpenz.com/product-cardamaro.html",
+    "image": "https://alpenz-download-product-bottle.s3.amazonaws.com/cardamaro.bottle.jpg"
+  },
+  {
+    "name": "Amaro di Santa Maria al Monte",
+    "page": "https://www.caffo.com/it/catalogo/amaro-s-maria-al-monte/31",
+    "image": "https://www.caffo.com/public/userfiles/images/prodotti/amaro_SM_new.png"
+  },
+  {
+    "name": "Amaro dell'Etna",
+    "page": "https://www.mswalker.com/nationalspirits/amaro-delletna/",
+    "image": "https://www.mswalker.com/wp-content/uploads/amaro_delletna_750ml.png"
+  },
+  {
+    "name": "Amaro Borsci San Marzano",
+    "page": "https://www.caffo.com/it/catalogo/elisir-borsci-smarzano/47",
+    "image": "https://www.caffo.com/public/userfiles/images/prodotti/san_marzano_borsci.png"
+  },
+  {
+    "name": "Strega",
+    "page": "https://store.strega.it/liquore-strega/liquore-strega-700-ml.html",
+    "image": "https://store.strega.it/media/catalog/product/b/o/bottiglia_liquore_strega_70.png"
+  },
+  {
+    "name": "Aveze Gentiane Liqueur",
+    "page": "https://www.aveze.com/",
+    "image": "https://www.aveze.com/wp-content/uploads/2020/07/AVEZE-18-100-CL.png"
+  },
+  {
+    "name": "Bonal Gentiane Quina",
+    "page": "https://alpenz.com/product-bonal.html",
+    "image": "https://alpenz-web-product-bottle.s3.amazonaws.com/bonal.bottle.jpg"
+  },
+  {
+    "name": "Byrrh Grand Quinquina Aperitif",
+    "page": "https://alpenz.com/product-byrrh.html",
+    "image": "https://alpenz-web-product-bottle.s3.amazonaws.com/byrrh.bottle.jpg"
+  },
+  {
+    "name": "Amer Picon",
+    "page": "https://www.piconaperitif.com/picon_bottle_100cl_original_front_3240x5760-1/",
+    "image": "https://www.piconaperitif.com/app/uploads/2026/03/picon_bottle_100cl_original_front_3240x5760-1-scaled.png"
+  },
+  {
+    "name": "Bigallet China-China",
+    "page": "https://backbarproject.com/our-products/bigallet/bigallet-china-china-amer/",
+    "image": "https://backbarproject.com/wp-content/uploads/bigallet-china-china-amer.png"
+  },
+  {
+    "name": "Dolin Genepy Le Chamois (Des Alpes)",
+    "page": "https://alpenz.com/product-genepy.html",
+    "image": "https://alpenz-web-product-bottle.s3.amazonaws.com/genepy.bottle.jpg"
+  },
+  {
+    "name": "Galliano L'Autentico",
+    "page": "https://galliano.com/",
+    "image": "https://galliano.com/wp-content/uploads/lauthentico-fles.webp"
+  },
+  {
+    "name": "Italicus",
+    "page": "https://rosolioitalicus.com/",
+    "image": "https://rosolioitalicus.com/wp-content/uploads/2023/05/ITALICUS_BOTTLE_UPDATED_AF-NEW.png",
+    "trim_bottom": 0.135
+  },
+  {
+    "name": "Aperitivo Select (a Venezia favorite)",
+    "page": "https://selectaperitivo.com/bottle/",
+    "image": "https://selectaperitivo.com/wp-content/uploads/2019/10/bottle.png"
+  },
+  {
+    "name": "Aperitivo Cappeletti",
+    "page": "https://alpenz.com/product-cappelletti_aperitivo.html",
+    "image": "https://alpenz-web-product-bottle.s3.amazonaws.com/cappelletti_aperitivo.bottle.jpg"
+  },
+  {
+    "name": "Luxardo Amaro Abano",
+    "page": "https://www.luxardo.it/liqueurs/amaro-abano/",
+    "image": "https://www.luxardo.it/wp-content/uploads/2018/11/Amaro-Abano-Inglese.png"
+  },
+  {
+    "name": "Luxardo Bitter Bianco",
+    "page": "https://www.luxardo.it/liqueurs/bitter-bianco/",
+    "image": "https://www.luxardo.it/wp-content/uploads/2018/11/luxardo_bitter_bianco.png"
+  },
+  {
+    "name": "Cocchi Americano Aperitif",
+    "page": "https://www.cocchi.it/en/wines/americano/",
+    "image": "https://www.cocchi.it/wp-content/uploads/2016/01/https___www.cocchi.it_wp-content_uploads_2016_01_americano-web-1.jpg"
+  },
+  {
+    "name": "Cocchi Barolo Chinato",
+    "page": "https://www.cocchi.it/en/wines/barolo-chinato/",
+    "image": "https://www.cocchi.it/wp-content/uploads/2016/01/barolo-chinato-web.jpg"
+  },
+  {
+    "name": "Gran Classico",
+    "page": "https://www.tempusfugitspirits.com/products/gran-classico-bitter/",
+    "image": "https://www.tempusfugitspirits.com/wp-content/uploads/2023/11/Gran-Classico-e1793984617396.png"
+  },
+  {
+    "name": "Contratto Bitter",
+    "page": "https://www.contratto.it/en/product/bitter/",
+    "image": "https://www.contratto.it/wp-content/uploads/2021/01/contratto-bitter-2024.png"
+  },
+  {
+    "name": "St. Agrestis Amaro",
+    "page": "https://www.skurnik.com/sku/amaro-st-agrestis-2/",
+    "image": "https://www.skurnik.com/wp-content/uploads/1980/06/amaro-st-agrestis-strapped.png"
+  },
+  {
+    "name": "Forthave Marseille Amaro",
+    "page": "https://forthavespirits.com/marseille-amaro",
+    "image": "https://images.squarespace-cdn.com/content/v1/560c4d5de4b0fa9b188c5e68/d6528732-b842-4788-b92b-32a8e70b799e/Forthave+Spirits+Marseille+750+I23704.png?format=1500w"
+  },
+  {
+    "name": "Jägermeister",
+    "page": "https://www.mast-jaegermeister.de/en/ice-cold-bottle_front/",
+    "image": "https://www.mast-jaegermeister.de/medien/2020/05/ice-cold-bottle_front.png"
+  },
+  {
+    "name": "Underberg",
+    "page": "https://semper-idem-underberg.com/aktuellemitteilungen/pioniergeist-und-mut-sollten-zur-geltung-kommen/",
+    "image": "https://semper-idem-underberg.com/wp-content/uploads/UBG_Bottle_DE.jpg"
+  },
+  {
+    "name": "Becherovka",
+    "page": "https://www.becherovka.com/en/products/becherovka-original/",
+    "image": "https://www.becherovka.com/wp-content/themes/becherovka/static/img/bg/fractal/bottle.webp"
+  },
+  {
+    "name": "Riga Black Balsam",
+    "page": "https://amberlb.lv/en/",
+    "image": "https://amberlb.lv/wp-content/uploads/2019/01/RMB-07L.jpg"
+  },
+  {
+    "name": "Gammel Dansk",
+    "page": "https://gammeldansk.dk/",
+    "image": "https://res.cloudinary.com/anora/image/upload/h_1500/v1727772171/brand-sites/gammeldansk/Creative/Gammel_dansk_BitterDram_70cl_csurqp.png"
+  },
+  {
+    "name": "Jeppson's Malört",
+    "page": "https://chdistillery.com/?attachment_id=7150",
+    "image": "https://chdistillery.com/wp-content/uploads/2022/05/jeppsons-malort.jpg"
+  },
+  {
+    "name": "Amaro di Angostura",
+    "page": "https://angosturabitters.com/portfolio/amaro-di-angostura/",
+    "image": "https://angosturabitters.com/wp-content/uploads/2016/06/Large_Amaro.png"
+  },
+  {
+    "name": "Suze",
+    "page": "https://www.pernod-ricard.com/en/brands/suze",
+    "image": "https://www.pernod-ricard.com/sites/default/files/2021-04/brand-suze-packshot-1280px.png"
+  },
+  {
+    "name": "Salers Aperitif la Bounoux Gentiane Liqueur",
+    "page": "https://alpenz.com/product-salers.html",
+    "image": "https://alpenz-download-product-bottle.s3.amazonaws.com/salers.bottle.jpg"
   }
 ]

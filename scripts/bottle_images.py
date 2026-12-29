@@ -2,6 +2,7 @@
 """Fetch a bottle image from the producer's page, cut out the background, and square it.
 
 For each entry in scripts/bottle-sources.json:
+  Optional per entry: `trim_bottom`, a fraction of the image height to cut off (a mirror reflection).
   1. take `image` if given, otherwise find the most bottle-like image on `page`
   2. remove the background (skipped when the file already has a transparent one)
   3. trim to the bottle, centre it on a transparent square, save an 800px WebP
@@ -34,9 +35,16 @@ def slug(name):
 
 
 def get(url):
-    r = requests.get(url, headers=UA, timeout=25)
-    r.raise_for_status()
-    return r
+    """Some sites refuse a browser User-Agent and some refuse anything else, so try a few."""
+    err = None
+    for agent in (UA["User-Agent"], "curl/8.6.0", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:127.0) Gecko/20100101 Firefox/127.0"):
+        try:
+            r = requests.get(url, headers={"User-Agent": agent, "Accept": "image/png,image/jpeg,image/*;q=0.9,text/html;q=0.8,*/*;q=0.5"}, timeout=30)
+            r.raise_for_status()
+            return r
+        except Exception as e:
+            err = e
+    raise err
 
 
 def candidates(page, name):
@@ -83,7 +91,7 @@ def pick(page, name, tries=10):
 def cut_out(raw):
     im = Image.open(io.BytesIO(raw)).convert("RGBA")
     alpha = im.getchannel("A")
-    clear = sum(1 for v in alpha.resize((64, 64)).getdata() if v < 16) / 4096
+    clear = sum(1 for v in alpha.resize((64, 64)).tobytes() if v < 16) / 4096
     if clear < 0.12:  # opaque background: remove it
         global _session
         from rembg import new_session, remove
@@ -133,7 +141,10 @@ def main():
                 url, raw = pick(src["page"], name)
             if args.dry:
                 print(f"FOUND {name}: {url}"); ok += 1; continue
-            square(cut_out(raw)).save(dest, "WEBP", quality=88, method=6)
+            im = cut_out(raw)
+            if src.get("trim_bottom"):  # fraction of the height to drop, for a reflection under the bottle
+                im = im.crop((0, 0, im.width, round(im.height * (1 - src["trim_bottom"]))))
+            square(im).save(dest, "WEBP", quality=88, method=6)
             db.execute("update Amaro set imageUrl = ?, imageSource = ? where id = ?", (f"/bottles/{dest.name}", src.get("page") or url, row[0]))
             db.commit()
             print(f"OK    {name}  <- {url}"); ok += 1
