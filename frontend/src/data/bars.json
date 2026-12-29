@@ -7,7 +7,10 @@
     "address": "Serrano 1349, Palermo Soho, Buenos Aires",
     "website": "https://www.laferneteria.com",
     "note": "Bar-restaurant devoted to fernet, pouring six fernet serves on tap; second Buenos Aires branch at Av. Figueroa Alcorta 2250.",
-    "source": "https://www.c5n.com/lifestyle/los-mejores-2-lugares-buenos-aires-tomarse-un-buen-fernet-n216767"
+    "source": "https://www.c5n.com/lifestyle/los-mejores-2-lugares-buenos-aires-tomarse-un-buen-fernet-n216767",
+    "lat": -34.59047,
+    "lon": -58.43274,
+    "located": "address"
   },
   {
     "name": "Leigh Street Luggage",
@@ -17,7 +20,10 @@
     "address": "22A Leigh Street, Adelaide SA 5000",
     "website": "https://www.leighstreetluggage.com.au",
     "note": "Cocktail and wine bar in a former luggage shop whose drinks list is built around amari and vermouth; number of amari not published.",
-    "source": "https://www.indailysa.com.au/citymag/archive/2022/02/03/its-amaro-time-at-leigh-street-luggage"
+    "source": "https://www.indailysa.com.au/citymag/archive/2022/02/03/its-amaro-time-at-leigh-street-luggage",
+    "lat": -34.92422,
+    "lon": 138.59762,
+    "located": "address"
   },
   {
     "name": "The Parlour Amaro Bar (at Provenance)",
@@ -27,7 +33,10 @@
     "address": "86 Ford Street, Beechworth VIC 3747",
     "website": null,
     "note": "Small amaro bar above Provenance restaurant that doubles as the tasting room for chef Michael Ryan's Beechworth Bitters amaro.",
-    "source": "https://onehourout.com.au/melbourne/high-country/bar/beechworths-michael-ryan-to-open-exclusive-amaro-bar/"
+    "source": "https://onehourout.com.au/melbourne/high-country/bar/beechworths-michael-ryan-to-open-exclusive-amaro-bar/",
+    "lat": -36.35916,
+    "lon": 146.68782,
+    "located": "address"
   },
   {
     "name": "Before + After",
@@ -37,7 +46,10 @@
     "address": "181 George Street, Brisbane City QLD 4000",
     "website": null,
     "note": "Basement bar built around amaro, with around 70 contemporary, Australian and vintage bottles and amaro-based cocktails.",
-    "source": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2022/09/01/before-and-after-brisbane-city"
+    "source": "https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2022/09/01/before-and-after-brisbane-city",
+    "lat": -27.47141,
+    "lon": 153.02427,
+    "located": "address"
   },
   {
     "name": "Studio Amaro",
@@ -47,7 +59,10 @@
     "address": "168 Chapel Street, Windsor VIC 3181",
     "website": "https://www.studioamaro.au",
     "note": "Two-level Italian diner and basement bar named for amaro, with a list of roughly 40 to 50 amari.",
-    "source": "https://www.broadsheet.com.au/melbourne/windsor/restaurants/studio-amaro"
+    "source": "https://www.broadsheet.com.au/melbourne/windsor/restaurants/studio-amaro",
+    "lat": -37.85238,
+    "lon": 144.99334,
+    "located": "address"
   },
   {
     "name": "Conte Sydney",
@@ -57,7 +72,10 @@
     "address": "151 Clarence Street, Sydney NSW 2000",
     "website": "https://barconte.com.au",
     "note": "Negroni-led Italian bar that says it holds the largest single-venue collection of Italian vermouth, amari and gin; sibling of Bar Conte, Surry Hills.",
-    "source": "https://concreteplayground.com/sydney/food-drink/now-open-conte-sydney-clarence-street"
+    "source": "https://concreteplayground.com/sydney/food-drink/now-open-conte-sydney-clarence-street",
+    "lat": -33.87142,
+    "lon": 151.20559,
+    "located": "address"
   },
   {
     "name": "de Vine Food & Wine",
@@ -67,7 +85,10 @@
     "address": "32 Market Street (corner Clarence Street), Sydney NSW 2000",
     "website": "https://www.devinefoodandwine.com.au",
     "note": "Italian wine bar with a dedicated amaro library, three-pour amaro flights and a guided amaro tasting; claims Australia's largest amaro selection.",
-    "source": "https://www.devinefoodandwine.com.au/amaro"
+    "source": "https://www.devinefoodandwine.com.au/amaro",
+    "lat": -33.86984,
+    "lon": 151.20828,
+    "located": "city"
   },
   {
     "name": "Madai",
@@ -77,7 +98,10 @@
     "address": "Große Sperlgasse 6, 1020 Wien",
     "website": "https://www.madai.at",
     "note": "Aperitivo bar near Karmelitermarkt centred on Italian amari and bitters; Austrian press calls its amaro collection probably the largest in Vienna.",
-    "source": "https://www.news.at/kulinarik/aperitivo-bitter-negroni-amaro-oesterreich"
+    "source": "https://www.news.at/kulinarik/aperitivo-bitter-negroni-amaro-oesterreich",
+    "lat": 48.21684,
+    "lon": 16.37836,
+    "located": "address"
   },
   {
     "name": "Bar Bello",
@@ -87,7 +111,10 @@
     "address": "6740 boul. Saint-Laurent, Montréal, QC H2S 3C7",
     "website": null,
     "note": "Little Italy aperitivo bar opened 2023, specialising in Italian amari and vermouth.",
-    "source": "https://www.theworlds50best.com/discovery/Establishments/Canada/Montreal/Bar-Bello.html"
+    "source": "https://www.theworlds50best.com/discovery/Establishments/Canada/Montreal/Bar-Bello.html",
+    "lat": 45.53205,
+    "lon": -73.61309,
+    "located": "address"
   },
   {
     "name": "Cloakroom Bar",
@@ -97,7 +124,10 @@
     "address": "2175 rue de la Montagne #100, Montréal, QC H3G 1Z8",
     "website": "https://www.cloakroombarmtl.com/spirit-list",
     "note": "25-seat no-menu bar with a vintage spirits list strong in aged amari, plus three house-made amari.",
-    "source": "https://www.mtl.org/en/experience/montreal-award-winning-bars"
+    "source": "https://www.mtl.org/en/experience/montreal-award-winning-bars",
+    "lat": 45.50318,
+    "lon": -73.56981,
+    "located": "city"
   },
   {
     "name": "Bar Mini",
@@ -107,7 +137,10 @@
     "address": "1118 Queen St E, Toronto, ON M4M 1K9",
     "website": "https://www.barmini.ca/",
     "note": "Leslieville cocktail bar with a changing amaro collection and choose-your-own amaro tasting flights.",
-    "source": "https://roadbook.com/toronto/city-guide/best-bars-cocktails-toronto/"
+    "source": "https://roadbook.com/toronto/city-guide/best-bars-cocktails-toronto/",
+    "lat": 43.66224,
+    "lon": -79.33534,
+    "located": "address"
   },
   {
     "name": "Bar Corso",
@@ -117,7 +150,10 @@
     "address": "1566 Commercial Dr, Vancouver, BC",
     "website": "https://barcorso.ca/",
     "note": "Commercial Drive Italian bar that describes its amaro and grappa selection as one of the largest in Vancouver.",
-    "source": "https://thedrive.ca/vancouver/bar-corso/"
+    "source": "https://thedrive.ca/vancouver/bar-corso/",
+    "lat": 49.27075,
+    "lon": -123.06943,
+    "located": "address"
   },
   {
     "name": "Loretta Bar",
@@ -127,7 +163,10 @@
     "address": "Müllerstraße 50, 80469 München",
     "website": "https://www.loretta-bar.de",
     "note": "Cafe-bar with a back bar of about 400 amari, including roughly 150 vintage bottles, per a trade-press interview with the owner.",
-    "source": "https://www.meininger.de/gastronomie/konzepte/der-ursprung-aller-spirituosen-ist-der-amaro"
+    "source": "https://www.meininger.de/gastronomie/konzepte/der-ursprung-aller-spirituosen-ist-der-amaro",
+    "lat": 48.13162,
+    "lon": 11.56803,
+    "located": "address"
   },
   {
     "name": "Caffè Rubik",
@@ -137,7 +176,10 @@
     "address": "Via Marsala 31/D, 40126 Bologna",
     "website": null,
     "note": "Small café-bar that runs the Amaroteca project; pours the Italian amari catalogued on amaroteca.it and hosts amaro tastings.",
-    "source": "https://www.amaroteca.it/amaracconti/amaroteca/"
+    "source": "https://www.amaroteca.it/amaracconti/amaroteca/",
+    "lat": 44.49678,
+    "lon": 11.3472,
+    "located": "address"
   },
   {
     "name": "Lo Speziale Amari e Liquori",
@@ -147,7 +189,10 @@
     "address": "Salita alla Torre degli Embriaci 2r, 16123 Genova",
     "website": null,
     "note": "Bar from the Negroneria Genovese owners that serves amari, bitters and liqueurs neat and in cocktails, including Genoese labels such as Camatti.",
-    "source": "https://contattogenova.cloud/locale/lo-speziale/"
+    "source": "https://contattogenova.cloud/locale/lo-speziale/",
+    "lat": 44.406,
+    "lon": 8.92927,
+    "located": "address"
   },
   {
     "name": "Camparino in Galleria",
@@ -157,7 +202,10 @@
     "address": "Piazza Duomo 21, 20121 Milano",
     "website": "https://www.camparino.com/",
     "note": "Campari's own historic bar, opened by Davide Campari in 1915 in the Galleria; the menu centres on Campari drinks.",
-    "source": "https://italysegreta.com/thats-amaro-milans-bitter-history/"
+    "source": "https://italysegreta.com/thats-amaro-milans-bitter-history/",
+    "lat": 45.46486,
+    "lon": 9.18935,
+    "located": "address"
   },
   {
     "name": "Il Marchese Milano",
@@ -167,7 +215,10 @@
     "address": "Via dei Bossi 3, 20121 Milano",
     "website": "https://ilmarchese.it/",
     "note": "Milan branch of the Rome amaro bar; cocktail list is built on amari and guests are offered three-amaro tastings.",
-    "source": "https://www.mixerplanet.com/tendenze/219749/il-marchese-nel-cuore-di-milano-il-cocktail-bar-re-degli-amari.html"
+    "source": "https://www.mixerplanet.com/tendenze/219749/il-marchese-nel-cuore-di-milano-il-cocktail-bar-re-degli-amari.html",
+    "lat": 45.46743,
+    "lon": 9.18629,
+    "located": "address"
   },
   {
     "name": "Bar Essenza (Essenza Lucano)",
@@ -177,7 +228,10 @@
     "address": "Viale Cav. Pasquale Vena s.n., 75015 Pisticci Scalo (MT)",
     "website": "https://www.essenzalucano.it/",
     "note": "Bar and shop inside the Amaro Lucano museum at the producer's plant; serves cocktails and tastings of the Lucano range.",
-    "source": "https://www.essenzalucano.it/"
+    "source": "https://www.essenzalucano.it/",
+    "lat": 40.42498,
+    "lon": 16.54496,
+    "located": "city"
   },
   {
     "name": "Amaro & Friends",
@@ -187,7 +241,10 @@
     "address": "Via Gioacchino Rossini 187/189, Rende (CS)",
     "website": "https://www.amaroefriends.it/",
     "note": "Calls itself an 'amareria': a cocktail bar specialising in Italian amari, with a cocktail list built around them.",
-    "source": "https://www.amaroefriends.it/"
+    "source": "https://www.amaroefriends.it/",
+    "lat": 39.34914,
+    "lon": 16.24252,
+    "located": "address"
   },
   {
     "name": "Il Marchese",
@@ -197,7 +254,10 @@
     "address": "Via di Ripetta 162, 00186 Roma",
     "website": "https://ilmarchese.it/",
     "note": "Osteria with an amaro bar opened in 2018; stocks more than 600 Italian amari and builds its cocktail list around them.",
-    "source": "https://www.bargiornale.it/spirit/apre-a-roma-il-primo-amaro-bar-deuropa/"
+    "source": "https://www.bargiornale.it/spirit/apre-a-roma-il-primo-amaro-bar-deuropa/",
+    "lat": 41.90591,
+    "lon": 12.47563,
+    "located": "address"
   },
   {
     "name": "Amaro Records",
@@ -207,7 +267,10 @@
     "address": "C. Bernardo de Balbuena 149, Ladrón de Guevara, Guadalajara, Jalisco",
     "website": null,
     "note": "Hi-fi listening bar with a menu of more than 15 cocktails based on Italian amari.",
-    "source": "https://www.eluniversal.com.mx/menu/amaro-records-toma-el-control-de-rayo-cocktail-bar-en-cdmx/"
+    "source": "https://www.eluniversal.com.mx/menu/amaro-records-toma-el-control-de-rayo-cocktail-bar-en-cdmx/",
+    "lat": 20.67845,
+    "lon": -103.33569,
+    "located": "city"
   },
   {
     "name": "Bar Mauro",
@@ -217,7 +280,10 @@
     "address": "Tabasco 149, Roma Norte, Cuauhtémoc, 06700 Ciudad de México",
     "website": null,
     "note": "Roma Norte cocktail bar specialising in Italian aperitivo, with a shelf of imported vermouths and amari.",
-    "source": "https://www.timeoutmexico.mx/ciudad-de-mexico/bares-y-cantinas/bar-mauro"
+    "source": "https://www.timeoutmexico.mx/ciudad-de-mexico/bares-y-cantinas/bar-mauro",
+    "lat": 19.41947,
+    "lon": -99.15934,
+    "located": "address"
   },
   {
     "name": "Café Ocampo",
@@ -227,7 +293,10 @@
     "address": "Plaza Melchor Ocampo 14, Cuauhtémoc, Ciudad de México",
     "website": null,
     "note": "Café-bar whose drinks program gives particular emphasis to vermouth and amaro.",
-    "source": "https://www.chilango.com/tragos/bares-antros/cafe-ocampo/"
+    "source": "https://www.chilango.com/tragos/bares-antros/cafe-ocampo/",
+    "lat": 19.43263,
+    "lon": -99.13318,
+    "located": "city"
   },
   {
     "name": "Hey Palu",
@@ -237,7 +306,10 @@
     "address": "49 Bread Street, Edinburgh EH3 9AH",
     "website": "https://www.heypalu.com",
     "note": "Italian-style bar whose back bar is built around amaro; its own site claims the largest amaro collection outside Italy.",
-    "source": "https://www.heypalu.com"
+    "source": "https://www.heypalu.com",
+    "lat": 55.9459,
+    "lon": -3.20276,
+    "located": "address"
   },
   {
     "name": "Equal Parts",
@@ -247,7 +319,10 @@
     "address": "245 Hackney Road, London E2 8NA",
     "website": "https://www.equalpartslondon.com",
     "note": "Opened by the Sager + Wilde team as an amaro and aperitivo bar focused on amaro, bitters and aperitivo drinks.",
-    "source": "https://www.hot-dinners.com/2023031111943/Gastroblog/Latest-news/equal-parts-wine-bar-hackney-road-london-sager-wilde"
+    "source": "https://www.hot-dinners.com/2023031111943/Gastroblog/Latest-news/equal-parts-wine-bar-hackney-road-london-sager-wilde",
+    "lat": 51.53117,
+    "lon": -0.06949,
+    "located": "address"
   },
   {
     "name": "Milonga Room",
@@ -257,7 +332,10 @@
     "address": "1201 E 6th St, Austin, TX 78702",
     "website": "https://www.buenosairescafe.com/milonga-room",
     "note": "Reservation-only basement bar under Buenos Aires Café, opened 2016, built around amaro and amaro cocktails.",
-    "source": "https://tribeza.com/milonga-room-amari-austin/"
+    "source": "https://tribeza.com/milonga-room-amari-austin/",
+    "lat": 30.26415,
+    "lon": -97.73045,
+    "located": "address"
   },
   {
     "name": "Cafe Campli",
@@ -267,7 +345,10 @@
     "address": "4801 Harford Rd, Baltimore, MD 21214",
     "website": null,
     "note": "Abruzzese restaurant whose owner reports more than 40 amari, which he believes is the widest selection in the area.",
-    "source": "https://www.thebanner.com/culture/food-drink/amaro-drinking-baltimore-IBZFNNGW4ZBIZMVGFHCWSLNETM/"
+    "source": "https://www.thebanner.com/culture/food-drink/amaro-drinking-baltimore-IBZFNNGW4ZBIZMVGFHCWSLNETM/",
+    "lat": 39.34473,
+    "lon": -76.56737,
+    "located": "address"
   },
   {
     "name": "W.C. Harlan",
@@ -277,7 +358,10 @@
     "address": "400 W 23rd St, Baltimore, MD 21211",
     "website": null,
     "note": "Remington speakeasy that has run an amaro program since opening in 2013.",
-    "source": "https://www.thebanner.com/culture/food-drink/amaro-drinking-baltimore-IBZFNNGW4ZBIZMVGFHCWSLNETM/"
+    "source": "https://www.thebanner.com/culture/food-drink/amaro-drinking-baltimore-IBZFNNGW4ZBIZMVGFHCWSLNETM/",
+    "lat": 39.31518,
+    "lon": -76.62208,
+    "located": "address"
   },
   {
     "name": "Bitter Monk",
@@ -287,7 +371,10 @@
     "address": "68 34th St, Building 6, 2nd Floor, Brooklyn, NY 11232",
     "website": "https://bittermonk.com/",
     "note": "Tasting room of Atheras Spirits; cocktails are built on amari, herbal liqueurs and bitters made on site.",
-    "source": "https://www.bkmag.com/2024/05/22/a-laboratory-of-elixirs-opens-in-industry-city/"
+    "source": "https://www.bkmag.com/2024/05/22/a-laboratory-of-elixirs-opens-in-industry-city/",
+    "lat": 40.6526,
+    "lon": -73.94972,
+    "located": "city"
   },
   {
     "name": "Table 87 Gowanus (Eighty Seven Next Door)",
@@ -297,7 +384,10 @@
     "address": "473 3rd Ave, Brooklyn, NY 11215",
     "website": "https://www.table87.com/location/gowanus/",
     "note": "Pizzeria with an adjoining bar; its amaro menu lists over 60 bottles and offers custom flights.",
-    "source": "https://www.table87.com/news-item/gowanus-gets-bitter-in-the-best-way/"
+    "source": "https://www.table87.com/news-item/gowanus-gets-bitter-in-the-best-way/",
+    "lat": 40.6707,
+    "lon": -73.99148,
+    "located": "address"
   },
   {
     "name": "Billy Sunday",
@@ -307,7 +397,10 @@
     "address": "3143 W Logan Blvd, Chicago, IL 60647",
     "website": "https://www.billy-sunday.com/location/chicago/",
     "note": "Logan Square bar with a collection of hundreds of vintage and modern amari and fernets.",
-    "source": "https://punchdrink.com/venues/billy-sunday/"
+    "source": "https://punchdrink.com/venues/billy-sunday/",
+    "lat": 41.9278,
+    "lon": -87.70655,
+    "located": "address"
   },
   {
     "name": "Buttercup",
@@ -317,7 +410,10 @@
     "address": "75 E 16th St, Chicago, IL",
     "website": "https://www.sipbuttercup.com/",
     "note": "Cafe by day and amaro bar at night, opened September 2025; cocktails are built around a large amaro collection.",
-    "source": "https://chiataglance.com/2025/11/south-loops-new-amaro-destination-buttercup/"
+    "source": "https://chiataglance.com/2025/11/south-loops-new-amaro-destination-buttercup/",
+    "lat": 41.86006,
+    "lon": -87.62436,
+    "located": "address"
   },
   {
     "name": "Fawn Wine & Amaro Bar",
@@ -327,7 +423,10 @@
     "address": "119 E. Ponce Ave, Decatur, GA 30030",
     "website": "https://www.fawnwineamaro.com/",
     "note": "Wine and amaro bar opened March 2025 with roughly 40-50 amari, amaro flights and amari-based cocktails.",
-    "source": "https://www.atlantamagazine.com/dining-news/james-beard-award-winning-chef-terry-koval-opens-fawn-a-wine-and-amaro-bar-in-decatur/"
+    "source": "https://www.atlantamagazine.com/dining-news/james-beard-award-winning-chef-terry-koval-opens-fawn-a-wine-and-amaro-bar-in-decatur/",
+    "lat": 33.77558,
+    "lon": -84.29854,
+    "located": "address"
   },
   {
     "name": "Coperta",
@@ -337,7 +436,10 @@
     "address": "400 E 20th Ave, Denver, CO 80205",
     "website": "https://www.copertadenver.com/",
     "note": "Italian restaurant with more than 25 amari, an amari flight at the bar and an amaro cocktail section.",
-    "source": "https://diningout.com/denver/spuntino-and-coperta-lead-the-way-to-the-wonderful-world-of-amari/"
+    "source": "https://diningout.com/denver/spuntino-and-coperta-lead-the-way-to-the-wonderful-world-of-amari/",
+    "lat": 39.74739,
+    "lon": -104.98197,
+    "located": "address"
   },
   {
     "name": "AMARI Italian Kitchen & Wine Shop",
@@ -347,7 +449,10 @@
     "address": "6825 Tom Rodriguez St, Suite 100, Las Vegas, NV 89113",
     "website": "https://www.amarilv.com/",
     "note": "Italian restaurant at UnCommons reported to hold the largest amaro selection in Las Vegas, served in flights.",
-    "source": "https://hauteliving.com/2025/03/amari-features-the-largest-selection-of-amaro-in-las-vegas/765843/"
+    "source": "https://hauteliving.com/2025/03/amari-features-the-largest-selection-of-amaro-in-las-vegas/765843/",
+    "lat": 36.16743,
+    "lon": -115.14841,
+    "located": "city"
   },
   {
     "name": "Capri Club",
@@ -357,7 +462,10 @@
     "address": "4604 Eagle Rock Blvd, Los Angeles, CA 90041",
     "website": "https://capriclublosangeles.com",
     "note": "Eagle Rock aperitivo bar with a rotating list of amari and bitter liqueurs, spritzes and Negronis.",
-    "source": "https://www.timeout.com/los-angeles/bars/capri-club"
+    "source": "https://www.timeout.com/los-angeles/bars/capri-club",
+    "lat": 34.1277,
+    "lon": -118.21794,
+    "located": "address"
   },
   {
     "name": "Osteria Mozza (Amaro Bar)",
@@ -367,7 +475,10 @@
     "address": "6602 Melrose Ave, Los Angeles, CA 90038",
     "website": "https://www.osteriamozza.com/",
     "note": "Italian restaurant with a dedicated amaro bar counter and a long-standing amaro collection.",
-    "source": "https://punchdrink.com/venues/osteria-mozza/"
+    "source": "https://punchdrink.com/venues/osteria-mozza/",
+    "lat": 34.08337,
+    "lon": -118.33875,
+    "located": "address"
   },
   {
     "name": "Ramona Room",
@@ -377,7 +488,10 @@
     "address": "2135 W Sunset Blvd, Los Angeles, CA 90026",
     "website": "https://www.theramonaroom.com/",
     "note": "Echo Park bar that describes itself as an amaro and wine bar, with amaro cocktails and amari for sipping.",
-    "source": "https://www.theramonaroom.com/"
+    "source": "https://www.theramonaroom.com/",
+    "lat": 34.07758,
+    "lon": -118.26462,
+    "located": "address"
   },
   {
     "name": "ViceVersa",
@@ -387,7 +501,10 @@
     "address": "398 NE 5th St, Miami, FL 33132",
     "website": "https://viceversamia.com",
     "note": "Italian aperitivo bar opened 2024; the list centres on bitters, amari and vermouth, with a house bitter blend.",
-    "source": "https://www.theworlds50best.com/discovery/Establishments/US/Miami/ViceVersa.html"
+    "source": "https://www.theworlds50best.com/discovery/Establishments/US/Miami/ViceVersa.html",
+    "lat": 25.77879,
+    "lon": -80.18925,
+    "located": "address"
   },
   {
     "name": "Amor y Amargo",
@@ -397,7 +514,10 @@
     "address": "443 E 6th St, New York, NY 10009",
     "website": "https://www.amoryamargo.com/",
     "note": "Bitters-based bar opened in 2011; the drinks list is built on bitters, amari and fortified wines.",
-    "source": "https://www.amoryamargo.com/"
+    "source": "https://www.amoryamargo.com/",
+    "lat": 40.72573,
+    "lon": -73.98427,
+    "located": "address"
   },
   {
     "name": "Mitch e Amaro",
@@ -407,7 +527,10 @@
     "address": "306 Armour Rd, North Kansas City, MO 64116",
     "website": "https://www.mitcheamaro.com/",
     "note": "Bottle shop with a cocktail bar and lounge; promotes its amaro selection as the largest in Kansas City.",
-    "source": "https://www.mitcheamaro.com/"
+    "source": "https://www.mitcheamaro.com/",
+    "lat": 39.14211,
+    "lon": -94.57711,
+    "located": "address"
   },
   {
     "name": "Borromini",
@@ -417,7 +540,10 @@
     "address": "1805 Walnut St, Philadelphia, PA",
     "website": null,
     "note": "Large Italian restaurant on Rittenhouse Square, opened August 2025, reported to keep a list of 70-plus amari.",
-    "source": "https://www.inquirer.com/food/amaro-digestivo-aperitivo-housemade-bars-20251231.html"
+    "source": "https://www.inquirer.com/food/amaro-digestivo-aperitivo-housemade-bars-20251231.html",
+    "lat": 39.95031,
+    "lon": -75.17093,
+    "located": "address"
   },
   {
     "name": "Le Virtù",
@@ -427,7 +553,10 @@
     "address": "1927 E Passyunk Ave, Philadelphia, PA 19148",
     "website": "https://www.levirtu.com/",
     "note": "Abruzzese restaurant with a list of 70-plus amari and three house-made digestivi.",
-    "source": "https://www.inquirer.com/food/amaro-digestivo-aperitivo-housemade-bars-20251231.html"
+    "source": "https://www.inquirer.com/food/amaro-digestivo-aperitivo-housemade-bars-20251231.html",
+    "lat": 39.92599,
+    "lon": -75.1678,
+    "located": "address"
   },
   {
     "name": "Bar Marco",
@@ -437,7 +566,10 @@
     "address": null,
     "website": null,
     "note": "Strip District bar with about 25 mostly Italian amari, sold by the pour or as three-sample flights.",
-    "source": "https://post-gazette.com/life/drinks/2025/03/21/bar-marco-amaro-pittsburgh-amari/stories/202503070001"
+    "source": "https://post-gazette.com/life/drinks/2025/03/21/bar-marco-amaro-pittsburgh-amari/stories/202503070001",
+    "lat": 40.4407,
+    "lon": -80.00257,
+    "located": "city"
   },
   {
     "name": "Grapperia",
@@ -447,7 +579,10 @@
     "address": "3801 Butler St (rear), Pittsburgh, PA 15201",
     "website": null,
     "note": "Small bar behind Piccolo Forno serving only Italian drinks, specialising in grappa and amaro.",
-    "source": "https://www.pghcitypaper.com/food-drink/reputed-as-a-drink-for-tough-grandpas-grappa-gets-a-new-look-at-grapperia-1814326"
+    "source": "https://www.pghcitypaper.com/food-drink/reputed-as-a-drink-for-tough-grandpas-grappa-gets-a-new-look-at-grapperia-1814326",
+    "lat": 40.4407,
+    "lon": -80.00257,
+    "located": "city"
   },
   {
     "name": "Ferino Distillery",
@@ -457,7 +592,10 @@
     "address": "541 E 4th St, Reno, NV 89512",
     "website": "https://ferinodistillery.com",
     "note": "Amaro distillery with a cocktail bar and tasting room serving its own amari.",
-    "source": "https://renonr.com/2019/12/31/bittered-up/"
+    "source": "https://renonr.com/2019/12/31/bittered-up/",
+    "lat": 39.53157,
+    "lon": -119.80689,
+    "located": "address"
   },
   {
     "name": "Bar 821",
@@ -467,7 +605,10 @@
     "address": "821 Divisadero St, San Francisco, CA 94117",
     "website": null,
     "note": "Divisadero bar focused on amaro since 2015; reported to carry about 150 amari and serve amaro flights.",
-    "source": "https://sfstandard.com/2024/07/27/bar821-has-150-amari/"
+    "source": "https://sfstandard.com/2024/07/27/bar821-has-150-amari/",
+    "lat": 37.77711,
+    "lon": -122.43807,
+    "located": "address"
   },
   {
     "name": "Artusi",
@@ -477,7 +618,10 @@
     "address": "1535 14th Ave, Seattle, WA 98122",
     "website": null,
     "note": "Capitol Hill aperitivo bar, sister to Spinasse, with a large stock of amari and grappa.",
-    "source": "https://www.seattlemet.com/restaurants/artusi"
+    "source": "https://www.seattlemet.com/restaurants/artusi",
+    "lat": 47.61517,
+    "lon": -122.3144,
+    "located": "address"
   },
   {
     "name": "Mimi",
@@ -487,7 +631,10 @@
     "address": "5701 Rainier Ave S, Suite D, Seattle, WA 98118",
     "website": "https://www.mimibarsea.com/",
     "note": "Hillman City bar named by Seattle Met among the city's amaro-centric bars.",
-    "source": "https://www.seattlemet.com/eat-and-drink/2024/07/seattle-amaro-bitters-distillers"
+    "source": "https://www.seattlemet.com/eat-and-drink/2024/07/seattle-amaro-bitters-distillers",
+    "lat": 47.60383,
+    "lon": -122.33006,
+    "located": "city"
   },
   {
     "name": "Persephone",
@@ -497,7 +644,10 @@
     "address": "4857 Rainier Ave S, Seattle, WA 98118",
     "website": null,
     "note": "Columbia City bar next to sister restaurant La Medusa, with a large chalkboard list of amari.",
-    "source": "https://theinfatuation.com/seattle/reviews/persephone-seattle"
+    "source": "https://theinfatuation.com/seattle/reviews/persephone-seattle",
+    "lat": 47.55847,
+    "lon": -122.28557,
+    "located": "address"
   },
   {
     "name": "SennzaFinne",
@@ -507,7 +657,10 @@
     "address": null,
     "website": "https://www.sennzafinne.com/",
     "note": "Amaro distillery in Interbay with a tasting room pouring its five amari in flights and cocktails.",
-    "source": "https://seattlemag.com/food-drink/enjoy-a-summer-cocktail-with-sennzafinne/"
+    "source": "https://seattlemag.com/food-drink/enjoy-a-summer-cocktail-with-sennzafinne/",
+    "lat": 47.60383,
+    "lon": -122.33006,
+    "located": "city"
   },
   {
     "name": "Amaro's Table",
@@ -517,7 +670,10 @@
     "address": "1220 Main St, Suite 100, Vancouver, WA 98660",
     "website": "https://amarostable.com/",
     "note": "Restaurant named for amaro; its site advertises 70+ amari and it serves three-pour flights. Also in Hazel Dell and East Vancouver.",
-    "source": "https://www.columbian.com/news/2018/nov/23/food-drink-amaros-table-brings-ancient-drink-to-life/"
+    "source": "https://www.columbian.com/news/2018/nov/23/food-drink-amaros-table-brings-ancient-drink-to-life/",
+    "lat": 45.6307,
+    "lon": -122.67446,
+    "located": "city"
   },
   {
     "name": "Bar Sirenis at Don Ciccio & Figli",
@@ -527,7 +683,10 @@
     "address": "1907 Fairview Ave NE, Washington, DC 20002",
     "website": "https://donciccioefigli.com/",
     "note": "Cocktail bar inside the Don Ciccio & Figli distillery, serving drinks made with its own amari and cordials.",
-    "source": "https://www.washingtonian.com/2019/04/22/don-ciccio-figli-has-a-new-distillery-and-cocktail-bar-to-show-off-its-italian-style-liqueurs/"
+    "source": "https://www.washingtonian.com/2019/04/22/don-ciccio-figli-has-a-new-distillery-and-cocktail-bar-to-show-off-its-italian-style-liqueurs/",
+    "lat": 38.9134,
+    "lon": -76.9883,
+    "located": "address"
   },
   {
     "name": "Officina (Amaro Library)",
@@ -537,6 +696,9 @@
     "address": "1120 Maine Ave SW, Washington, DC 20024",
     "website": "https://www.officinadc.com",
     "note": "Italian market and restaurant at The Wharf with an amaro library bar reported at 100+ vintage and modern amari.",
-    "source": "https://chilledmagazine.com/?p=23447"
+    "source": "https://chilledmagazine.com/?p=23447",
+    "lat": 38.88124,
+    "lon": -77.02706,
+    "located": "address"
   }
 ]

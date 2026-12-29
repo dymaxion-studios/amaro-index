@@ -628,3 +628,10 @@ input:focus, select:focus, textarea:focus { border-color: var(--ink); box-shadow
 .bar-entry p { margin: 0 0 6px; }
 .bar-links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-family: var(--sans); font-size: 14px; letter-spacing: 0.06em; }
 .bar-links .link { color: var(--accent-ink); border-color: var(--accent-ink); }
+.bars-map { margin-top: 8px; }
+.bars-map path.land { fill: #ddd0ac; }
+.bars-map path.land.has { fill: #cdb98a; }
+.bars-map .map-svg path.land.has:hover { fill: #bfa873; stroke: var(--ink); }
+.bars-map .spot { fill: var(--accent); fill-opacity: 0.82; stroke: var(--paper-2); stroke-width: 1.5; cursor: pointer; outline: none; transition: fill-opacity 0.15s; }
+.bars-map .spot:hover, .bars-map .spot:focus-visible { fill-opacity: 1; stroke: var(--ink); }
+.bars-map .spot.sel { fill: var(--ink); fill-opacity: 1; stroke: var(--paper-2); stroke-width: 2; }
