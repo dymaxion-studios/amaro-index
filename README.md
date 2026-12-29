@@ -247,7 +247,7 @@ Map boundaries: countries from Natural Earth (`world-atlas`), US states from the
 
 ## Recipes
 
-Visitors can submit a drink recipe for one or more bottles at `/recipes`. There are no accounts: a submission is stored as `pending` and is not listed until it is approved at `/review`, which needs the `ADMIN_KEY` set in the backend environment. A hidden form field and a per-address limit (5 an hour) slow down spam. On the hosted site the database is a read-only file, so the recipe list is shown but the form is hidden.
+Visitors can submit a drink recipe for one or more bottles at `/recipes`. There are no accounts: a submission is stored as `pending` and is not listed until it is approved at `/review`, which needs the `ADMIN_KEY` set in the backend environment. A hidden form field and a per-address limit (5 an hour) slow down spam. 
 
 ## Bottle images
 
@@ -348,14 +348,15 @@ ISC
 
 ## Deployment
 
-The project deploys to Vercel as one project from the repository root (see `vercel.json`):
+Hosted on Vercel as one project: the Vite frontend is served as static files and the Express API runs as a single serverless function (`api/index.ts`). The database is Postgres on Neon, connected through Vercel Storage, which sets `DATABASE_URL` (pooled) and `DATABASE_URL_UNPOOLED` (direct) on the project.
 
-- The React frontend is built to `frontend/dist` and served as static files.
-- The Express API runs as a single serverless function (`api/index.ts`), with every `/api/*` request rewritten to it.
-- The seeded SQLite database is bundled with the function and copied to `/tmp` on cold start.
+Environment variables: `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, and `ADMIN_KEY` (the key for the `/review` page). Set `READ_ONLY=true` to refuse all writes.
 
-Because that copy does not persist, the hosted API runs read-only: any request other than `GET` returns 403, and the hosted frontend hides sign up and login (`VITE_READ_ONLY=true`). To host accounts and personal tasting history, switch the Prisma datasource to a hosted database such as Postgres, set `READ_ONLY=false` and a `JWT_SECRET`, and remove `VITE_READ_ONLY` from `vercel.json`.
+First-time database setup, with both URLs exported:
 
 ```bash
-vercel deploy --prod
+npm --prefix backend exec prisma db push
+python scripts/sqlite_to_postgres.py "$DATABASE_URL_UNPOOLED"
 ```
+
+`backend/prisma/dev.db` is the original SQLite catalog and is kept only as the source for that copy. Deploy with `vercel deploy --prod` from the repo root. For local development, point both URLs in `backend/.env` at any Postgres database.

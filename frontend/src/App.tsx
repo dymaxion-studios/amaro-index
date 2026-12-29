@@ -1,10 +1,7 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
-import { READ_ONLY } from './services/api';
 import { Loading } from './components/States';
 import Navigation from './components/Navigation';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
 import BrowseAmaros from './pages/BrowseAmaros';
 import AmaroDetail from './pages/AmaroDetail';
 import Dashboard from './pages/Dashboard';
@@ -37,8 +34,8 @@ function AppRoutes() {
       <Navigation />
       <main className="wrap">
         <Routes>
-          <Route path="/login" element={READ_ONLY ? <Navigate to="/" replace /> : <Login />} />
-          <Route path="/signup" element={READ_ONLY ? <Navigate to="/" replace /> : <Signup />} />
+          <Route path="/login" element={<Navigate to="/" replace />} />
+          <Route path="/signup" element={<Navigate to="/" replace />} />
           <Route path="/" element={<BrowseAmaros />} />
           <Route path="/amaros/:id" element={<AmaroDetail />} />
           <Route

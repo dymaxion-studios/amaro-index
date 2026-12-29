@@ -5,7 +5,7 @@
   "description": "A browsable catalog of 500+ amari: styles, flavor profiles, producers, regions and tasting notes.",
   "scripts": {
     "install:all": "npm ci --prefix backend && npm ci --prefix frontend",
-    "build": "DATABASE_URL=file:./dev.db npm --prefix backend run prisma:generate && npm --prefix frontend run build",
+    "build": "npm --prefix backend run prisma:generate && npm --prefix frontend run build",
     "dev:api": "npm --prefix backend run dev",
     "dev:web": "npm --prefix frontend run dev"
   },

@@ -6,8 +6,6 @@ import manufacturerRoutes from './routes/manufacturer';
 import locationRoutes from './routes/location';
 import styleCategoryRoutes from './routes/styleCategory';
 import reviewerRoutes from './routes/reviewer';
-import authRoutes from './routes/auth';
-import userTastingRoutes from './routes/userTasting';
 import recipeRoutes from './routes/recipe';
 
 const app = express();
@@ -22,17 +20,20 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', message: 'Amaro Index API is running', readOnly: READ_ONLY });
 });
 
-// The hosted demo serves the catalog only: no accounts, no edits.
+// Optional catalog-only mode.
 if (READ_ONLY) {
   app.use('/api', (req, res, next) => {
     if (['GET', 'HEAD', 'OPTIONS'].includes(req.method)) return next();
-    res.status(403).json({ error: 'This hosted demo is read-only. Run the project locally to sign up or edit data.' });
+    res.status(403).json({ error: 'This site is read-only.' });
   });
 }
 
-// Routes
-app.use('/api/auth', authRoutes);
-app.use('/api/my-tastings', userTastingRoutes);
+// Routes. There are no accounts: the only public write is a recipe submission, which waits for review.
+// The catalog itself is edited by scripts, so its write endpoints stay closed.
+app.use(['/api/amaros', '/api/manufacturers', '/api/locations', '/api/style-categories', '/api/reviewers'], (req, res, next) => {
+  if (['GET', 'HEAD', 'OPTIONS'].includes(req.method)) return next();
+  res.status(403).json({ error: 'The catalog is not editable through the API.' });
+});
 app.use('/api/amaros', amaroRoutes);
 app.use('/api/manufacturers', manufacturerRoutes);
 app.use('/api/locations', locationRoutes);

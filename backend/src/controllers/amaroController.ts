@@ -24,6 +24,7 @@ export const getAllAmaros = async (req: Request, res: Response) => {
     if (search) {
       where.name = {
         contains: search as string,
+        mode: 'insensitive',
       };
     }
 
@@ -56,6 +57,7 @@ export const getAllAmaros = async (req: Request, res: Response) => {
           manufacturer: {
             name: {
               contains: manufacturer as string,
+              mode: 'insensitive',
             },
           },
         },
