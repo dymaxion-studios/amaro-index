@@ -186,3 +186,20 @@ export interface BottleSubmission extends Omit<BottleDraft, 'abv' | 'website'> {
   abv?: number | null;
   createdAt: string;
 }
+
+export interface NoteDraft {
+  amaroId: string;
+  color?: string;
+  nose?: string;
+  taste?: string;
+  aftertaste?: string;
+  opinion?: string;
+  submittedBy?: string;
+  website?: string;
+}
+
+export interface NoteSubmission extends Omit<NoteDraft, 'website'> {
+  id: string;
+  createdAt: string;
+  amaro: { id: string; name: string };
+}

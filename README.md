@@ -253,6 +253,10 @@ Visitors can submit a drink recipe for one or more bottles at `/recipes`. There 
 
 `/propose` takes a new bottle: name, producer, country and a link where it can be checked, plus optional region, town, style, strength and description. Proposals are stored in `BottleSubmission` and do not touch the catalog. Approving one on `/review` creates the bottle and links it to the matching producer, place and style, creating the producer or place if the catalog does not have it. The form refuses a name the catalog already has.
 
+## Tasting note submissions
+
+Each bottle page has an "Add a tasting note" form with the same five parts as the existing notes: color, nose, taste, aftertaste and opinion. Submissions are stored in `TastingNoteSubmission`. Approving one on `/review` copies it to the bottle's notes, credited to the name given, if any.
+
 ## Bottle images
 
 `scripts/bottle_images.py` reads `scripts/bottle-sources.json` (bottle name, the producer's product page, and optionally a direct image URL), removes the background, centres the bottle on a transparent 800px square, saves it to `frontend/public/bottles/` and records the path and source page on the bottle. A cutout that is not bottle-shaped is rejected, so a lifestyle photo or a cropped shot fails loudly. Needs `pip install "rembg[cpu]" pillow requests`. Images belong to their producers; each is credited with a link to its source page.

@@ -636,3 +636,5 @@ input:focus, select:focus, textarea:focus { border-color: var(--ink); box-shadow
 .bars-map .spot:hover, .bars-map .spot:focus-visible { fill-opacity: 1; stroke: var(--ink); }
 .bars-map .spot.sel { fill: var(--ink); fill-opacity: 1; stroke: var(--paper-2); stroke-width: 2; }
 .recipe-form select { width: 100%; }
+.note-review dt { font-family: var(--sans); font-size: 13px; letter-spacing: 0.1em; color: var(--ink-3); margin-top: 8px; }
+.note-review dd { margin: 0; }

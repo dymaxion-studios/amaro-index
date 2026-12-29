@@ -1,22 +1,24 @@
 import React, { useState } from 'react';
-import { recipesAPI, bottleSubmissionsAPI } from '../services/api';
-import type { BottleSubmission, Recipe } from '../types/index';
+import { recipesAPI, bottleSubmissionsAPI, noteSubmissionsAPI } from '../services/api';
+import type { BottleSubmission, NoteSubmission, Recipe } from '../types/index';
 import RecipeEntry from '../components/RecipeEntry';
 
 const KEY = 'amaro-review-key';
 
-/** Approve or reject submitted recipes and bottles. Needs the server's review key. */
+/** Approve or reject submitted recipes, bottles and tasting notes. Needs the server's review key. */
 const Review: React.FC = () => {
   const [key, setKey] = useState(() => sessionStorage.getItem(KEY) || '');
   const [pending, setPending] = useState<Recipe[] | null>(null);
   const [bottles, setBottles] = useState<BottleSubmission[]>([]);
+  const [notes, setNotes] = useState<NoteSubmission[]>([]);
   const [error, setError] = useState('');
 
   const load = async (e?: React.FormEvent) => {
     e?.preventDefault();
     setError('');
     try {
-      const [recipes, proposed] = await Promise.all([recipesAPI.pending(key), bottleSubmissionsAPI.pending(key)]);
+      const [recipes, proposed, sentNotes] = await Promise.all([recipesAPI.pending(key), bottleSubmissionsAPI.pending(key), noteSubmissionsAPI.pending(key)]);
+      setNotes(sentNotes);
       setPending(recipes);
       setBottles(proposed);
       sessionStorage.setItem(KEY, key);
@@ -42,6 +44,16 @@ const Review: React.FC = () => {
       setBottles((b) => b.filter((x) => x.id !== id));
     } catch (err) {
       setError((err as { response?: { data?: { error?: string } } }).response?.data?.error || 'That decision could not be saved.');
+    }
+  };
+
+  const decideNote = async (id: string, decision: 'approve' | 'reject') => {
+    setError('');
+    try {
+      await noteSubmissionsAPI.review(id, decision, key);
+      setNotes((n) => n.filter((x) => x.id !== id));
+    } catch {
+      setError('That decision could not be saved.');
     }
   };
 
@@ -75,6 +87,30 @@ const Review: React.FC = () => {
                 <div className="toolbar" style={{ marginTop: 12 }}>
                   <button className="btn small" onClick={() => decideBottle(b.id, 'approve')}>Approve and add</button>
                   <button className="btn ghost small danger" onClick={() => decideBottle(b.id, 'reject')}>Reject</button>
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="section-head"><h2>Tasting notes</h2></div>
+          <p className="count"><b>{notes.length}</b> pending</p>
+          <div className="recipes">
+            {notes.map((n) => (
+              <article key={n.id} className="recipe">
+                <h3>{n.amaro.name}</h3>
+                <dl className="note-review">
+                  {([['Color', n.color], ['Nose', n.nose], ['Taste', n.taste], ['Aftertaste', n.aftertaste], ['Opinion', n.opinion]] as const)
+                    .filter(([, v]) => v)
+                    .map(([k, v]) => (
+                      <React.Fragment key={k}>
+                        <dt>{k}</dt>
+                        <dd>{v}</dd>
+                      </React.Fragment>
+                    ))}
+                </dl>
+                {n.submittedBy && <p className="muted">From {n.submittedBy}</p>}
+                <div className="toolbar" style={{ marginTop: 12 }}>
+                  <button className="btn small" onClick={() => decideNote(n.id, 'approve')}>Approve</button>
+                  <button className="btn ghost small danger" onClick={() => decideNote(n.id, 'reject')}>Reject</button>
                 </div>
               </article>
             ))}

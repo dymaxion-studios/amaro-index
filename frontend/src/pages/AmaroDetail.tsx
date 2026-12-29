@@ -7,6 +7,7 @@ import FlavorGlyph from '../components/FlavorGlyph';
 import FlavorIcon from '../components/FlavorIcon';
 import Plate from '../components/Plate';
 import RecipeEntry from '../components/RecipeEntry';
+import NoteForm from '../components/NoteForm';
 import { recipesAPI } from '../services/api';
 import type { Recipe } from '../types/index';
 import { Empty, Loading } from '../components/States';
@@ -281,12 +282,12 @@ const AmaroDetail: React.FC = () => {
         </>
       )}
 
+      <div className="section-head">
+        <h2>Tasting notes</h2>
+        <span className="count"><b>{amaro.tastingNotes?.length || 0}</b> on file</span>
+      </div>
       {amaro.tastingNotes && amaro.tastingNotes.length > 0 && (
         <>
-          <div className="section-head">
-            <h2>Tasting notes</h2>
-            <span className="count"><b>{amaro.tastingNotes.length}</b> on file</span>
-          </div>
           <div className="notes">
             {amaro.tastingNotes.map((note) => {
               const src = urlOf(note.reviewer?.source, note.reviewer?.name);
@@ -314,6 +315,9 @@ const AmaroDetail: React.FC = () => {
           </div>
         </>
       )}
+      <div style={{ marginTop: 20 }}>
+        <NoteForm key={amaro.id} amaroId={amaro.id} />
+      </div>
 
       <div className="section-head">
         <h2>Recipes</h2>

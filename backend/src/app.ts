@@ -8,6 +8,7 @@ import styleCategoryRoutes from './routes/styleCategory';
 import reviewerRoutes from './routes/reviewer';
 import recipeRoutes from './routes/recipe';
 import bottleSubmissionRoutes from './routes/bottleSubmission';
+import noteSubmissionRoutes from './routes/noteSubmission';
 
 const app = express();
 app.set('trust proxy', 1); // so rate limits see the visitor's address behind a proxy
@@ -42,6 +43,7 @@ app.use('/api/style-categories', styleCategoryRoutes);
 app.use('/api/reviewers', reviewerRoutes);
 app.use('/api/recipes', recipeRoutes);
 app.use('/api/bottle-submissions', bottleSubmissionRoutes);
+app.use('/api/note-submissions', noteSubmissionRoutes);
 
 // Error handling middleware
 app.use((err: any, req: express.Request, res: express.Response, next: express.NextFunction) => {

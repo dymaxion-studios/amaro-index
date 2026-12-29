@@ -36,6 +36,7 @@ model Amaro {
   locations         AmaroLocation[]
   userTastings      UserTastingHistory[]
   recipes           RecipeAmaro[]
+  noteSubmissions   TastingNoteSubmission[]
 
   @@index([name])
   @@index([styleId])
@@ -298,6 +299,25 @@ model BottleSubmission {
   amaroId     String?   // the bottle created on approval
   createdAt   DateTime  @default(now())
   reviewedAt  DateTime?
+
+  @@index([status])
+}
+
+// A tasting note sent in by a visitor. It becomes a TastingNote only when a reviewer approves it.
+model TastingNoteSubmission {
+  id          String    @id @default(cuid())
+  amaroId     String
+  color       String?
+  nose        String?
+  taste       String?
+  aftertaste  String?
+  opinion     String?
+  submittedBy String?
+  status      String    @default("pending") // pending | approved | rejected
+  createdAt   DateTime  @default(now())
+  reviewedAt  DateTime?
+
+  amaro Amaro @relation(fields: [amaroId], references: [id], onDelete: Cascade)
 
   @@index([status])
 }

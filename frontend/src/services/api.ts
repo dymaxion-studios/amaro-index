@@ -181,3 +181,15 @@ export const bottleSubmissionsAPI = {
     await api.post(`/bottle-submissions/${id}/review`, { decision }, { headers: { 'x-admin-key': key } });
   },
 };
+
+// Tasting notes from visitors: listed on the bottle only when approved with the review key.
+export const noteSubmissionsAPI = {
+  submit: async (draft: import('../types/index').NoteDraft): Promise<void> => {
+    await api.post('/note-submissions', draft);
+  },
+  pending: async (key: string): Promise<import('../types/index').NoteSubmission[]> =>
+    (await api.get('/note-submissions/pending', { headers: { 'x-admin-key': key } })).data,
+  review: async (id: string, decision: 'approve' | 'reject', key: string): Promise<void> => {
+    await api.post(`/note-submissions/${id}/review`, { decision }, { headers: { 'x-admin-key': key } });
+  },
+};
