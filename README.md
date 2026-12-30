@@ -2,7 +2,7 @@
 
 A comprehensive web application for cataloging and managing amaro varieties, tasting notes, and flavor profiles. Built with a fully normalized database and RESTful API with complete CRUD functionality.
 
-**Live demo: [amaro-index.vercel.app](https://amaro-index.vercel.app)** (read-only: browse, search and explore the catalog; accounts and edits are available when you run it locally).
+**Live demo: [amaro-index.com](https://amaro-index.com)** (read-only: browse, search and explore the catalog; accounts and edits are available when you run it locally).
 
 ## Project Overview
 
