@@ -11,7 +11,8 @@
     "db:setup": "cd backend && npx prisma db push --skip-generate && npx prisma db execute --file prisma/seed.sql --url \"$DATABASE_URL_UNPOOLED\"",
     "db:push": "cd backend && npx prisma db push --skip-generate",
     "db:local": "sh scripts/local_db.sh",
-    "db:local:stop": "sh scripts/local_db.sh stop"
+    "db:local:stop": "sh scripts/local_db.sh stop",
+    "export:motherduck": "python3 scripts/export_motherduck.py"
   },
   "engines": {
     "node": ">=20"

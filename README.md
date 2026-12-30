@@ -257,6 +257,20 @@ Visitors can submit a drink recipe for one or more bottles at `/recipes`. There 
 
 Each bottle page has an "Add a tasting note" form with the same five parts as the existing notes: color, nose, taste, aftertaste and opinion. Submissions are stored in `TastingNoteSubmission`. Approving one on `/review` copies it to the bottle's notes, credited to the name given, if any.
 
+## MotherDuck export
+
+`scripts/export_motherduck.py` copies the public catalog from Postgres into a MotherDuck database (`amaro_index` by default) for analysis. The app itself does not read from MotherDuck.
+
+```bash
+pip install duckdb
+MOTHERDUCK_TOKEN=... npm run export:motherduck
+```
+
+- **Source:** `DATABASE_URL_UNPOOLED`, then `DATABASE_URL`, then the local dev database. To export production, pass the Neon connection string from the Neon dashboard as `DATABASE_URL_UNPOOLED`.
+- **Target:** set `MOTHERDUCK_DATABASE` to use another database name. `--dry-run [file]` writes a local DuckDB file and needs no token.
+- **What is copied:** bottles, producers, locations, styles, flavor profiles, tasting notes, reviewers, approved recipes, plus `bottle_histories` and `bars` from the JSON files in `frontend/src/data`. Accounts and pending or rejected submissions are not exported.
+- Each run replaces every table in one transaction.
+
 ## Bottle histories
 
 `frontend/src/data/histories.json` holds a short history for a bottle, keyed by its catalog name: a summary of the bottle, its producer and its known ingredients, a few curiosities, and the pages it was written from. A bottle page shows a History section when its name has an entry. The summaries are written from the listed sources; add an entry by hand in the same shape.
