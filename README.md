@@ -257,6 +257,10 @@ Visitors can submit a drink recipe for one or more bottles at `/recipes`. There 
 
 Each bottle page has an "Add a tasting note" form with the same five parts as the existing notes: color, nose, taste, aftertaste and opinion. Submissions are stored in `TastingNoteSubmission`. Approving one on `/review` copies it to the bottle's notes, credited to the name given, if any.
 
+## Bottle histories
+
+`frontend/src/data/histories.json` holds a short history for a bottle, keyed by its catalog name: a summary of the bottle, its producer and its known ingredients, a few curiosities, and the pages it was written from. A bottle page shows a History section when its name has an entry. The summaries are written from the listed sources; add an entry by hand in the same shape.
+
 ## Bottle images
 
 `scripts/bottle_images.py` reads `scripts/bottle-sources.json` (bottle name, the producer's product page, and optionally a direct image URL), removes the background, centres the bottle on a transparent 800px square, saves it to `frontend/public/bottles/` and records the path and source page on the bottle. A cutout that is not bottle-shaped is rejected, so a lifestyle photo or a cropped shot fails loudly. Needs `pip install "rembg[cpu]" pillow requests`. Images belong to their producers; each is credited with a link to its source page.
