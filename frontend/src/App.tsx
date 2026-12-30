@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, Link } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { Loading } from './components/States';
 import Navigation from './components/Navigation';
@@ -12,6 +12,7 @@ import TastingNotesBrowser from './pages/TastingNotesBrowser';
 import RegionalExplorer from './pages/RegionalExplorer';
 import Recipes from './pages/Recipes';
 import ProposeBottle from './pages/ProposeBottle';
+import About from './pages/About';
 import Review from './pages/Review';
 import Bars from './pages/Bars';
 
@@ -52,6 +53,7 @@ function AppRoutes() {
           <Route path="/recipes" element={<Recipes />} />
           <Route path="/bars" element={<Bars />} />
           <Route path="/review" element={<Review />} />
+          <Route path="/about" element={<About />} />
           <Route path="/propose" element={<ProposeBottle />} />
           <Route path="/explore/regions" element={<RegionalExplorer />} />
           <Route path="/explore/tasting-notes" element={<TastingNotesBrowser />} />
@@ -66,8 +68,12 @@ function AppRoutes() {
       </main>
       <footer className="foot">
         <div className="wrap">
-          <span>Amaro Index · built from the Reddit amaro wiki spreadsheets · Italian boundaries: ISTAT via openpolis, CC-BY</span>
-          <a href="https://github.com/dymaxion-studios/amaro-index" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
+          <span>Amaro Index</span>
+          <span className="foot-links">
+            <Link to="/about">About</Link>
+            <a href="https://github.com/dymaxion-studios/amaro-index" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            <a href="https://jackhulbert.com" target="_blank" rel="noopener noreferrer">jackhulbert.com ↗</a>
+          </span>
         </div>
       </footer>
     </>

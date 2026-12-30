@@ -8,6 +8,7 @@ import FlavorIcon from '../components/FlavorIcon';
 import Plate from '../components/Plate';
 import RecipeEntry from '../components/RecipeEntry';
 import NoteForm from '../components/NoteForm';
+import BottleHistory from '../components/BottleHistory';
 import { recipesAPI } from '../services/api';
 import type { Recipe } from '../types/index';
 import { Empty, Loading } from '../components/States';
@@ -281,6 +282,8 @@ const AmaroDetail: React.FC = () => {
           </div>
         </>
       )}
+
+      <BottleHistory name={amaro.name} />
 
       <div className="section-head">
         <h2>Tasting notes</h2>
