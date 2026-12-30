@@ -6,10 +6,12 @@
   "scripts": {
     "install:all": "npm ci --prefix backend && npm ci --prefix frontend",
     "build": "if [ \"$PUSH_DB\" = \"1\" ]; then npm run db:push; fi && if [ \"$SEED_DB\" = \"1\" ]; then npm run db:setup; fi && npm --prefix backend run prisma:generate && npm --prefix frontend run build",
-    "dev:api": "npm --prefix backend run dev",
+    "dev:api": "sh scripts/local_db.sh && npm --prefix backend run dev",
     "dev:web": "npm --prefix frontend run dev",
     "db:setup": "cd backend && npx prisma db push --skip-generate && npx prisma db execute --file prisma/seed.sql --url \"$DATABASE_URL_UNPOOLED\"",
-    "db:push": "cd backend && npx prisma db push --skip-generate"
+    "db:push": "cd backend && npx prisma db push --skip-generate",
+    "db:local": "sh scripts/local_db.sh",
+    "db:local:stop": "sh scripts/local_db.sh stop"
   },
   "engines": {
     "node": ">=20"

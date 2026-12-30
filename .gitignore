@@ -5,3 +5,4 @@ node_modules
 .env.local
 dist
 .env*.local
+backend/.pgdata

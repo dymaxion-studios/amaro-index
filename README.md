@@ -368,4 +368,12 @@ npm run db:setup
 
 This creates the tables and loads `backend/prisma/seed.sql`, the catalog as plain inserts that skip rows already present. Vercel keeps the database URLs as sensitive values that cannot be pulled to a laptop, so on Vercel the same step runs inside a build: `vercel deploy --prod --build-env SEED_DB=1`. After a schema change, apply it without reloading the seed: `vercel deploy --prod --build-env PUSH_DB=1`. `scripts/sqlite_to_postgres.py` is how the seed was first produced from the SQLite file.
 
-`backend/prisma/dev.db` is the original SQLite catalog and is kept only as the source for that copy. Deploy with `vercel deploy --prod` from the repo root. For local development, point both URLs in `backend/.env` at any Postgres database.
+`backend/prisma/dev.db` is the original SQLite catalog and is kept only as the source for that copy. Deploy with `vercel deploy --prod` from the repo root. ## Local database
+
+Local development uses its own Postgres cluster in `backend/.pgdata` (not committed), on `127.0.0.1:54329`. `npm run dev:api`, or `npm run dev` inside `backend/`, starts it first; the first run creates it and loads the catalog from `backend/prisma/seed.sql`. Copy `backend/.env.example` to `backend/.env` for the matching URLs.
+
+- `npm run db:local` starts it on its own, `npm run db:local:stop` stops it.
+- After a schema change, with the URLs from `backend/.env` exported: `npm run db:push`.
+- To start over, stop it and delete `backend/.pgdata`.
+
+It needs Postgres installed (`brew install postgresql@14`).
