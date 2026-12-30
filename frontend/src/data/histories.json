@@ -1,4 +1,94 @@
 {
+ "Altvater": {
+  "history": "Altvater is a golden herbal liqueur from Austrian Silesia, named after the Altvater (Praděd in Czech), the highest peak of the Jeseníky mountains and the mythical old man said to guard them. It was the flagship of the Gessler firm of Jägerndorf, now Krnov in the Czech Republic. Siegfried Gessler registered the trademark Jägerndorfer Altvater in 1877, and the success of the liqueur made the house a supplier to the imperial and royal court.\n\nThe Krnov business was seized as Jewish property in 1938 and nationalised in 1945. The Vienna branch stayed with the family, and Altvater Gessler - J.A. Baczewski still makes Altvater there. In the Czech Republic the same liqueur is sold as Praděd, made since the mid-2000s by Rudolf Jelínek in Vizovice. Other distillers have also used the name.\n\nThe recipe is secret. The Czech version macerates 16 herbs and fruits, tansy and angelica among them.",
+  "curios": [
+   "The firm advertised with a three-word slogan: Altvater, Gessler, Jägerndorf.",
+   "In 1886 the head of Vienna's imperial and royal chemical laboratory gave the liqueur a formal endorsement.",
+   "In 1960s Czechoslovakia Praděd was the base of a popular mixed drink whose name means grandfather gone astray."
+  ],
+  "sources": [
+   {
+    "title": "Gessler (company) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gessler_(company)"
+   },
+   {
+    "title": "Altvater Gessler - J.A. Baczewski: About us",
+    "url": "https://www.agjab.com/a12/aboutus.htm"
+   },
+   {
+    "title": "Praděd (likér) (Czech Wikipedia)",
+    "url": "https://cs.wikipedia.org/wiki/Prad%C4%9Bd_(lik%C3%A9r)"
+   },
+   {
+    "title": "Bondston: Praděd",
+    "url": "https://www.bondston.com/praded-p6303"
+   }
+  ]
+ },
+ "Amara Amaro d’Arancia Rossa": {
+  "history": "Amara is a blood orange amaro from the slopes of Mount Etna in eastern Sicily. It was devised by Edoardo Strano, who inherited citrus land that his grandfather had built into an 80 hectare grove and decided to turn part of the crop into a liqueur. The importer dates the company, Rossa, to 2014, while an early American distributor gives 2013 and names Giuseppe Librizzi as co-founder alongside Strano.\n\nThe name Rossa comes from the red oranges, and Amara is the feminine form of the Italian word for bitter, which the founders chose deliberately for a softer style of amaro.\n\nThe disclosed ingredients are few: hand-peeled rind of Arancia Rossa di Sicilia IGP oranges of the Tarocco type, wild herbs gathered on Etna, sugar and local spring water. The herbs are not named. It is made in small batches, and a version finished in Caroni rum casks also exists.",
+  "curios": [
+   "The consortium that protects the Arancia Rossa di Sicilia IGP name has to approve any product that uses it, and its president said other companies asked for the same permission after Amara's success.",
+   "In 2022 it took first place in its category at the World Liqueur Awards, which trade press reported as a first for a Sicilian digestive bitter."
+  ],
+  "sources": [
+   {
+    "title": "Rossa, Skurnik Wines & Spirits",
+    "url": "https://www.skurnik.com/producer/rossa/"
+   },
+   {
+    "title": "The world's best digestive bitter is Sicilian, FreshPlaza",
+    "url": "https://www.freshplaza.com/article/9424140/the-world-s-best-digestive-bitter-is-sicilian/"
+   },
+   {
+    "title": "Introducing Rossa Amara, Cream Wine Company",
+    "url": "https://www.creamwine.com/news/2016/02/introducing-rossa-amara.php"
+   }
+  ]
+ },
+ "Amargo Vallet Amaro": {
+  "history": "Amargo-Vallet is one of two bitters created by Henri Vallet, a Frenchman who moved to Mexico during the short reign of Emperor Maximilian in the 1860s and stayed on after the empire fell. He set up as a liqueur maker in central Mexico City. Most accounts date his Amargo and Fernet recipes to 1882, though one importer gives 1891 as the founding year of the house, now sold as Royal Vallet.\n\nThe label describes it as a liqueur of angostura bark, and it is the stronger of the pair at 45% alcohol. Published ingredients are angostura bark, cherry fruit, clove, rhubarb, gentian root and quassia wood. The full formula is not disclosed.\n\nIt is an infusion, not a distillate. The botanicals are steeped in high-proof cane aguardiente from Veracruz and then blended. Accounts differ on where this now happens, with Hidalgo and Texcoco both named.",
+  "curios": [
+   "Production stayed in downtown Mexico City until the early 2000s, when a city revitalization program is said to have pushed the works out of the capital.",
+   "The bitters were made for about 130 years without being exported, and reached the United States only in 2010 through importer Jacob Lustig.",
+   "Lustig has said he was first shown a dusty bottle of Vallet by a bartender in Guadalajara, where it went into a hangover drink called La Piedra."
+  ],
+  "sources": [
+   {
+    "title": "Royal Vallet: Mexican bitters (Mezcalistas)",
+    "url": "https://www.mezcalistas.com/?p=29907"
+   },
+   {
+    "title": "Vallet Amaro (Skurnik Wines & Spirits)",
+    "url": "https://www.skurnik.com/producer/vallet-amaro/"
+   },
+   {
+    "title": "Review: Fernet-Vallet and Amargo-Vallet Amari (Drinkhacker)",
+    "url": "https://www.drinkhacker.com/2013/08/22/review-fernet-vallet-amargo-vallet-liqueurs/"
+   }
+  ]
+ },
+ "Amaro Alta Verde": {
+  "history": "Amaro Alta Verde is made by Antica Erboristeria Cappelletti, a family herbal liqueur house in Trentino in northern Italy. The firm began in the early 1900s in Piazza Fiera in the centre of Trento. The importer gives 1906 and some retailers 1909. It now works from Aldeno, about 20 kilometres to the south, among vineyards and apple orchards, where the fourth generation, Luigi and Maddalena Cappelletti, do all the production in house.\n\nThe amaro is built on assenzio, a wormwood, supported by alpine herbs, citrus and spice. The rest of the recipe is not disclosed. According to the importer, a wormwood bitter of this kind was once common around the Triveneto and the wider Adriatic and has been hard to find for the past half century.\n\nPublished strengths differ, with the importer listing 21% ABV and other sources 24%.",
+  "curios": [
+   "It is pale green, which is rare in a category that is almost always brown or red.",
+   "The same family firm makes Aperitivo Cappelletti."
+  ],
+  "sources": [
+   {
+    "title": "Amaro Alta Verde, Haus Alpenz",
+    "url": "https://alpenz.com/product-alta_verde.html"
+   },
+   {
+    "title": "Amaro Alta Verde, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/8426/amaro-alta-verde"
+   },
+   {
+    "title": "Alta Verde Assenzio Amaro, Bitters & Bottles",
+    "url": "https://www.bittersandbottles.com/products/alta-verde-assenzio-amaro"
+   }
+  ]
+ },
  "Amaro Borsci San Marzano": {
   "history": "The liqueur dates to 1840, when Giuseppe Borsci began producing it in San Marzano di San Giuseppe, a town in the province of Taranto in Puglia. He is said to have refined a recipe handed down in his family, who belonged to the Arbëreshë, the Italo-Albanian community settled in the area since the fifteenth century. He called it Elisir San Marzano, after the town.\n\nThe Borsci family ran the business for four generations, later from a distillery in Taranto. The company ran into trouble after the 2008 financial crisis and was declared bankrupt in 2012. Distilleria Caffo, the Calabrian producer, leased the brand in 2013, and Gruppo Caffo 1915 became its owner in 2017.\n\nThe recipe is not published. The declared ingredients are only water, neutral alcohol, sugar, herbal infusions and natural flavourings.",
   "curios": [
@@ -64,6 +154,31 @@
    }
   ]
  },
+ "Amaro Lazzaroni": {
+  "history": "Amaro Lazzaroni comes from Paolo Lazzaroni & Figli of Saronno, in Lombardy, the family firm best known for Amaretto Lazzaroni 1851 and for amaretti biscuits. The Lazzaroni family came to Saronno from Valtellina, and in the mid nineteenth century Paolo Lazzaroni set up a separate business in liqueurs while his brother Davide carried on with the biscuits. According to the company and its American importer, the amaro appears in the family recipe book in the late 1800s and is still made to that recipe. No inventor or exact year is recorded.\n\nThe formula is not disclosed. The company speaks only of Alpine herbs, roots and berries, and one review reports that they are grown in Valtellina, the family's place of origin. The label lists water, alcohol, an infusion of plant extracts, natural flavours and caramel colour. It is unaged and usually listed at 25% alcohol, although the importer's page also shows 32%.",
+  "curios": [
+   "In 2009 a Milan court confirmed that Paolo Lazzaroni & Figli could put its name on Saronno amaretti, after the separate biscuit company D. Lazzaroni & C., which had moved production to Abruzzo, challenged it.",
+   "The amaro is sold in a dark, almost black glass bottle."
+  ],
+  "sources": [
+   {
+    "title": "Lazzaroni Amaro, Laird & Company",
+    "url": "https://www.lairdandcompany.com/products/lazzaroni-amaro"
+   },
+   {
+    "title": "Review: Lazzaroni Amaro, Drinkhacker",
+    "url": "https://www.drinkhacker.com/2021/07/02/review-lazzaroni-amaro/"
+   },
+   {
+    "title": "Lazzaroni Amaro Liqueur, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/8238/lazzaroni-amaro-liqueur"
+   },
+   {
+    "title": "Saronno riconquista i propri amaretti, VareseNews",
+    "url": "https://www.varesenews.it/2009/07/saronno-riconquista-i-propri-amaretti/172809/"
+   }
+  ]
+ },
  "Amaro Lucano": {
   "history": "Amaro Lucano was created in 1894 by Pasquale Vena, a pastry maker who mixed the herbal blend in the back room of his biscuit factory in Pisticci, in Basilicata. The name comes from Lucania, the old name for the region. In 1900 the Vena family became official suppliers to the House of Savoy, which is why the royal coat of arms appears on the label.\n\nThe founder's sons took over in 1937. Production stopped during the Second World War for lack of raw materials, and a new plant opened at Pisticci Scalo in 1965. The company is still owned and run by the Vena family.\n\nThe recipe uses more than 30 herbs and the full list is secret. Those named publicly include wormwood, gentian, clary sage, musk yarrow, holy thistle, bitter orange, angelica, elder, rue, aloe and cinnamon.",
   "curios": [
@@ -83,6 +198,28 @@
    {
     "title": "History, Amaro Lucano",
     "url": "http://www.amarolucano.it/en/history"
+   }
+  ]
+ },
+ "Amaro Marzadro": {
+  "history": "Amaro Marzadro is the herbal liqueur of Distilleria Marzadro at Nogaredo, in the Vallagarina south of Trento. The distillery began in 1949 at nearby Brancolino, when Sabina Marzadro started making grappa on two direct-fired stills while her younger brother Attilio handled sales. The second generation, Elena, Erino, Stefano and Andrea Marzadro, took over in 1978, and in 2004 the family opened a new headquarters at Nogaredo. Grappa remains the main business.\n\nThe amaro is presented as a house version of the old herb liqueurs of Trentino, and its exact date of launch is not recorded. Sellers describe an infusion of about twenty mountain herbs gathered on Monte Baldo, the ridge between the Adige valley and Lake Garda. Those named include alpine dock, yellow gentian, genepì, mint, chamomile, juniper, fennel, blessed thistle, goat's rue and yarrow. The herbs are picked by hand and macerated cold for 20 to 30 days, then sugar and local water are added. It is bottled at 30%.",
+  "curios": [
+   "Its red colour is credited to alpine dock, a sorrel relative known as mountain rhubarb, and not to added colouring.",
+   "Attilio and Sabina Marzadro are said to have been gathering herbs on Monte Baldo themselves as early as the 1950s.",
+   "The 2004 distillery building of stone, wood and glass was designed to echo the castles of the Lagarina valley."
+  ],
+  "sources": [
+   {
+    "title": "Marzadro Distillery, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marzadro_Distillery"
+   },
+   {
+    "title": "Amaro Marzadro, Home of Malts",
+    "url": "https://www.homeofmalts.com/en/20107/amaro-marzadro"
+   },
+   {
+    "title": "Amaro Marzadro, Vino.com",
+    "url": "https://www.vino.com/en/dettaglio/amaro-marzadro.html"
    }
   ]
  },
@@ -130,6 +267,28 @@
    }
   ]
  },
+ "Amaro Nepèta": {
+  "history": "Amaro Nepèta comes from south-eastern Sicily and is built around nepitella, a wild mint of the Noto area whose name the brand borrows. It was started by cousins Federico Tanasi and Andrea Giudice, who grew up there. The importer dates the project to 2016, while Punch gives 2017 as the founding year.\n\nThe nepitella is grown in certified organic fields at about 600 metres. The leaves steep in neutral alcohol for a week, and that infusion is then blended with separate infusions of Syracuse PGI lemon, bitter orange, gentian, artemisia and other wild Sicilian herbs. No colouring or added flavouring is used, and it is bottled at 28% ABV.\n\nIn style it sits closer to rosolio, the simple home-made Sicilian infusion built on one or two flavours, than to a many-herbed amaro.",
+  "curios": [
+   "Tanasi has said the liqueur is really a rosolio and that the word amaro was put on the label for business reasons, because rosolio is little known outside Italy.",
+   "The founders cite two childhood memories as the model: lemon and mint granita, and the mint-infused grappa their older relatives drank.",
+   "Nepitella is described as tasting somewhere between mint and oregano."
+  ],
+  "sources": [
+   {
+    "title": "Amaro's Sicilian Cousin Steps Out, Punch",
+    "url": "https://punchdrink.com/articles/amaros-sicilian-cousin-steps-out-rosolio-nepeta/"
+   },
+   {
+    "title": "Nepèta, Soilair Selection",
+    "url": "https://soilair-selection.squarespace.com/nepeta"
+   },
+   {
+    "title": "Amaro Nepèta, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/8552/amaro-nepeta"
+   }
+  ]
+ },
  "Amaro Nonino Quintessentia": {
   "history": "The Nonino family has distilled in Friuli since 1897, when Orazio Nonino built a distillery at Ronchi di Percoto. In 1933 his descendant Antonio Nonino made Amaro Carnia, an infusion of wild herbs from the Friulian mountains on a base of his own grappa. His wife Silvia, who later ran the distillery, added botanicals from further afield and renamed it Amaro del Friuli.\n\nThe present version dates from 1992. Sisters Cristina, Antonella and Elisabetta Nonino replaced the grappa base with ÙE, a whole-grape distillate their parents Giannola and Benito had introduced in 1984, and named the result Quintessentia. The family still owns and runs the company.\n\nThe individual herbs are not disclosed. The producer says only that it follows Antonio's recipe, and that the ÙE in it is aged at least twelve months in Nevers and Limousin barriques and former sherry casks.",
   "curios": [
@@ -152,6 +311,60 @@
    }
   ]
  },
+ "Amaro Pellegrino": {
+  "history": "Amaro Pellegrino is the bitter of Cantine Pellegrino, one of the large family wine houses of Marsala, in western Sicily. The company was founded in 1880 by Paolo Pellegrino, a notary and grape grower, who worked with his son Carlo, and it still trades as Carlo Pellegrino & C. It is known chiefly for Marsala and for the sweet wines of Pantelleria, and descendants of the family, now in the sixth generation, still run it. When the amaro was first made is not recorded.\n\nUnlike most amari it is built on wine spirit from the house's own territory, a distillate of wine from grapes grown in the Marsala DOC area. More than twenty medicinal herbs and essences, described only as Sicilian and not named, are macerated in it for a long time. The liqueur is then aged for more than five years in large Slavonian oak casks and bottled at 33% alcohol.",
+  "curios": [
+   "Pellegrino's historic cellars hold the Ingham-Whitaker archive, 110 volumes of nineteenth century business letters from the English Marsala trade.",
+   "The company paid for the recovery and conservation of the Punic warship found off Mothia, and keeps a plaster cast of it in the cellars.",
+   "Carlo Pellegrino married Josephine Despagne, a French noblewoman and the daughter of an oenologist from the Sauternes district, who ran the firm with him."
+  ],
+  "sources": [
+   {
+    "title": "Cantine Pellegrino Amaro Siciliano, Frederick Wildman",
+    "url": "https://frederickwildman.com/producers/cantine-pellegrino/cantine-pellegrino-amaro-siciliano/"
+   },
+   {
+    "title": "Cantine Pellegrino, Wikipedia (Italian)",
+    "url": "https://it.wikipedia.org/wiki/Cantine_Pellegrino"
+   },
+   {
+    "title": "Amaro Pellegrino, Purdy's",
+    "url": "https://www.purdyswine.com/product/amaro-pellegrino"
+   }
+  ]
+ },
+ "Amaro Punico": {
+  "history": "Amaro Punico is a Sicilian amaro tied to Marsala, the port on the island's western tip. Its name refers to the city's Carthaginian past: the area was a Punic seafaring settlement, with a naval base on a nearby island, and the label is presented as a tribute to those origins.\n\nPart of the recipe is public. The botanicals named in reviews are yellow gentian, oregano, cinnamon, lemon, coriander, cloves, basil, peppermint and bitter orange, a list that leans on Mediterranean kitchen herbs and citrus more than on alpine roots. It is bottled at 30% ABV and is on the sweeter side of the category.",
+  "curios": [],
+  "sources": [
+   {
+    "title": "Amaro Punico, Quench Magazine",
+    "url": "https://quench.me/?p=104595"
+   },
+   {
+    "title": "Amaro Punico, WineAlign",
+    "url": "https://mobile.winealign.com/wines/94828-Amaro-Punico"
+   },
+   {
+    "title": "Amaro Punico, Zyn",
+    "url": "https://zyn.ca/products/amaro-punico"
+   }
+  ]
+ },
+ "Amaro Segesta": {
+  "history": "Amaro Segesta is the house amaro of Distilleria Bianchi in Marsala, in the province of Trapani in western Sicily. It shares its name with Segesta, the ancient city in the same province.\n\nThe Bianchi firm dates its story to 1950. According to the company, Leone Bianchi was a Tuscan shipowner who had spent years carrying Marsala wine to the ports of northern Italy, and in that year he settled in Marsala himself and bought part of the historic Woodhouse baglio, known as Baglio del Cannizzo.\n\nThe recipe is not published. The amaro is described only as a maceration of selected herbs and spices, bottled at around 30% ABV. The year it was first made is not recorded.",
+  "curios": [],
+  "sources": [
+   {
+    "title": "Distilleria Bianchi Amaro Segesta, The Wine and Cheese Place",
+    "url": "https://www.wineandcheeseplace.com/products/distilleria-bianchi-amaro-segesta-liqueur"
+   },
+   {
+    "title": "Distillerie Bianchi, Xtrawine",
+    "url": "https://www.xtrawine.com/en-ch/collections/distillerie-bianchi"
+   }
+  ]
+ },
  "Amaro Sfumato Rubarbaro": {
   "history": "Sfumato Rabarbaro comes from Antica Erboristeria Cappelletti, a firm started in Trento by the herbalist and apothecary Giuseppe Cappelletti. Sources give the founding year as either 1906 or 1909. The company's rhubarb amaro is said to have been made for about a century. The name comes from fumo, the Italian for smoke, and also borrows the Renaissance painting term for soft gradations between light and dark.\n\nThe business spent most of its history on Trento's Piazza Fiera and is now in Aldeno, about 20 kilometres to the south. It is owned and run by Luigi and Maddalena Cappelletti, the fourth generation, and remains small, with a reported eight employees in 2018.\n\nThe recipe is proprietary. The main ingredient is Chinese rhubarb root, which the importer says is grown in Trentino-Alto Adige and Veneto, together with alpine herbs and berries.",
   "curios": [
@@ -170,6 +383,83 @@
    {
     "title": "How to use Cappelletti Amaro Sfumato, Punch",
     "url": "https://punchdrink.com/articles/how-to-use-cappelletti-amaro-sfumato-cocktail-recipes/"
+   }
+  ]
+ },
+ "Amaro Sibona": {
+  "history": "Amaro Sibona is made by the Antica Distilleria Domenico Sibona at Piobesi d'Alba, in the Roero hills of Piedmont a few kilometres from Alba. The business dates from the early twentieth century and is chiefly a grappa house, known for grappa reserves finished in casks that once held port, sherry, Madeira, rum and Sauternes.\n\nThe amaro is described by the distillery as a traditional Piedmontese recipe, and no author or date is recorded for it. It is a slow infusion of herbs, roots, aromatic plants and citrus, among which only gentian, cinchona and rhubarb are named. Retailers give the total as 34 herbs and roots. After maceration in a water and alcohol solution it is rested for a long period in stainless steel and bottled at 28%.",
+  "curios": [
+   "Sibona holds distilling licence number 1 from the UTF, the Italian office that supervises distilleries.",
+   "The distillery says its first still was heated by the boiler of an old steam locomotive, later replaced by copper alembics."
+  ],
+  "sources": [
+   {
+    "title": "Amaro Sibona, Distilleria Sibona",
+    "url": "https://www.distilleriasibona.it/en/products/amaro-sibona/"
+   },
+   {
+    "title": "Our Story, Distilleria Sibona",
+    "url": "https://www.distilleriasibona.it/en/the-distillery/"
+   },
+   {
+    "title": "Distilleria Sibona, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en/pages/produttore-sibona"
+   },
+   {
+    "title": "Amaro Sibona, Callmewine",
+    "url": "https://www.callmewine.com/en/amaro-sibona-P6657.htm"
+   }
+  ]
+ },
+ "Amaro Silano": {
+  "history": "Amaro Silano is promoted by its makers as the oldest amaro in Calabria. Its recipe is credited to Raffaello Bosco, whose first name some accounts give as Raffaele, and is dated to 1864, three years after Italian unification. By the company's telling he began by macerating medicinal herbs from the foot of the Sila in the cellar of his house in the province of Cosenza. The name refers to the Sila, the forested mountain plateau above the city.\n\nThe Bosco factory prospered in the boom years around 1950 and sold at home and abroad. In 2005 a new company, Liquorificio 1864, was founded by Elvira, Antonella and Gianni Regina with Orlando Marcelletti to relaunch the brand from the recipes in the Bosco archive. It is based at Figline Vegliaturo, near Cosenza.\n\nThe amaro is bottled at 30% alcohol. The producer says it uses nine herbs from the Sila, steeped by slow maceration, and does not list them.",
+  "curios": [
+   "The founder's surname, Bosco, is the Italian word for woods, which suits a drink named after a mountain forest.",
+   "The old label showed the tall pines of the Sila, while the current one carries a wolf and the slogan \"Bevi fuori dal branco\", meaning drink outside the pack.",
+   "The bottle advises drinking it below zero, straight from the freezer."
+  ],
+  "sources": [
+   {
+    "title": "Liquorificio 1864, Profile Wine Group",
+    "url": "https://profilewinegroup.com/pages/liquorificio-1864"
+   },
+   {
+    "title": "Italian Amaro: Calabria and Basilicata, Calabria: The Other Italy",
+    "url": "https://calabriatheotheritaly.com/italian-amaro-calabria-basilicata"
+   },
+   {
+    "title": "Amaro Silano at the Spirits Selection by Concours Mondial de Bruxelles, Beverfood",
+    "url": "https://www.beverfood.com/liquore-calabrese-amaro-silano-trionfa-spirits-selection-concours-mondial-de-bruxelles-wd/"
+   },
+   {
+    "title": "Bosco Liquori producer page, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en/pages/produttore-bosco-liquori"
+   }
+  ]
+ },
+ "Amaro Tosolini": {
+  "history": "Amaro Tosolini comes from Distillerie Bepi Tosolini at Povoletto, near Udine in Friuli. Giuseppe Tosolini, known as Bepi, began distilling grappa in Udine in 1943 and built a reputation for clear grappa made in steam stills of his own design and rested in ash wood instead of oak. The present distillery among the vineyards was finished in 1973, and his grandchildren Giuseppe, Bruno and Lisa now work in the business.\n\nThe company says the amaro follows a recipe dating to 1918. It is made from 15 herbs and spices, each infused or macerated separately in grape spirit, in a process said to take more than eleven months, with no added colouring. Named botanicals include gentian, fresh bitter orange peel, angelica, rhubarb, calamus, rosemary, mint, sea fennel, glasswort and santonego, a sea wormwood of the northern Adriatic lagoons. It rests in ash casks and is bottled at 30%.",
+  "curios": [
+   "The 1918 date given for the recipe is also the year in which Bepi Tosolini was born.",
+   "The santonego in the recipe is Artemisia coerulescens, a sea wormwood that Difford's Guide says grows only in the Adriatic lagoon and that is picked by hand.",
+   "The liqueur is cut to bottling strength with water drawn from the distillery's own 250 metre well."
+  ],
+  "sources": [
+   {
+    "title": "Amaro Tosolini, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/5272/amaro-tosolini"
+   },
+   {
+    "title": "Bepi Tosolini, Forbes Italia",
+    "url": "https://forbes.it/eccellenza/bepi-tosolini/"
+   },
+   {
+    "title": "Distillerie Bepi Tosolini, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producers/170/distillerie-bepi-tosolini/production"
+   },
+   {
+    "title": "Bepi Tosolini Amaro Antica Ricetta, Honest & Rare",
+    "url": "https://honest-rare.de/en/bepi-tosolini-amaro-antica-ricetta-herbal-liqueur"
    }
   ]
  },
@@ -253,6 +543,58 @@
    }
   ]
  },
+ "Angeleno California Amaro": {
+  "history": "Amaro Angeleno was started by Stephen Sakulsky, a third-generation resident of Los Angeles who spent close to a decade running Italian restaurants and building their amaro lists. He wanted a bottle that belonged to Southern California in the way Italian amari belong to their towns, and took the region's old citrus groves as the starting point. The name is the word for a native of Los Angeles.\n\nIt is produced at Ventura Spirits in Ventura, California, a distillery founded in 2011, where development and scaling up took about a year and a half. The base is white wine fortified with unaged brandy distilled from Paso Robles wine.\n\nThe recipe is partly disclosed. The maker cites 17 botanicals, among them orange zest, chamomile, thyme, oregano, marjoram, anise and lemon verbena, with gentian root as the main bittering agent.",
+  "curios": [
+   "The founder has described hauling 1,850 gallons of wine from Paso Robles in a truck overloaded by a few tons, coasting downhill in neutral with the brakes burning.",
+   "The label is modelled on the printed labels of old California citrus crates.",
+   "The founder met the head distiller at Ventura Spirits through a shared university, both being Loyola graduates."
+  ],
+  "sources": [
+   {
+    "title": "Amari made in Los Angeles (Los Angeles Magazine)",
+    "url": "https://lamag.com/drinking/cocktails/amari-amaro-los-angeles/"
+   },
+   {
+    "title": "Southern California company puts a spirited spin on an Italian tradition (Golden State)",
+    "url": "https://admin.goldenstate.is/southern-california-company-puts-spirited-spin-italian-tradition/"
+   },
+   {
+    "title": "American Distillers Are Embracing the Art of Italian Amaro (InsideHook)",
+    "url": "https://www.insidehook.com/spirits/american-distillers-embracing-art-italian-amaro"
+   },
+   {
+    "title": "Ventura Spirits Amaro Angeleno (Flask Fine Wine & Whisky)",
+    "url": "https://flaskfinewines.com/products/amaro-angeleno-750ml"
+   }
+  ]
+ },
+ "Antique Pelinkovac": {
+  "history": "Antique Pelinkovac is the premium wormwood liqueur of Badel 1862 in Zagreb. The company launched it in 2007 to mark its 145th anniversary and presents it as the recipe of Franjo Pokorny, who founded the business in 1862 and is credited with the first commercial pelinkovac, developed as a digestive aid. The name comes from pelin, Croatian for wormwood.\n\nBadel says the liqueur uses more than 40 aromatic plants native to the Mediterranean, with wormwood dominant, and only natural ingredients. The full recipe is not published. Distillation is done in an A. Ziemann copper still that has been in use since 1921, and each batch rests in oak barrels until it reaches the intended colour. It is bottled at 35 percent, stronger than the standard Badel Pelinkovac.\n\nBadel has been part of the Croatian Meteor group since 2018.",
+  "curios": [
+   "The company says its copper still holds crystallised plant residue built up over more than a century of use.",
+   "Every bottle carries its own serial number, printed on the back label.",
+   "Emperor Franz Joseph I awarded Pokorny the Golden Cross for Merit in 1867."
+  ],
+  "sources": [
+   {
+    "title": "Antique Pelinkovac, Badel 1862",
+    "url": "https://www.badel1862.hr/en/brend/antique-pelinkovac/"
+   },
+   {
+    "title": "Company history, Badel 1862",
+    "url": "https://www.badel1862.hr/en/company-history/"
+   },
+   {
+    "title": "Croatian pelinkovac proclaimed one of world's most interesting drinks, Time Out",
+    "url": "https://www.timeout.com/croatia/news/croatian-pelinkovac-proclaimed-one-of-worlds-most-interesting-drinks-112221"
+   },
+   {
+    "title": "Pelinkovac, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pelinkovac"
+   }
+  ]
+ },
  "Aperitivo Cappeletti": {
   "history": "Aperitivo Cappelletti is made by Antica Erboristeria Dott. Cappelletti, a family firm from Trento named after its founder, the herbalist and apothecary Giuseppe Cappelletti, born in 1880. Sources date the business to 1906 or 1909, when he opened a colonial goods shop in the city that later moved to Piazza Fiera. The local newspaper L'Adige dates the red aperitivo itself to the 1950s, while the American importer suggests it may be the oldest style of red bitter still in production. Locals call it Specialino.\n\nGiuseppe had no children, so the firm passed down through his nephew's line. The fourth generation, siblings Luigi and Maddalena Cappelletti, now run it, with production in Aldeno, south of Trento, since 2001.\n\nUnlike most red bitters it is built on white wine. It is flavoured with an undisclosed mix of mountain herbs, roots and flowers and coloured with carmine from cochineal.",
   "curios": [
@@ -313,6 +655,24 @@
    }
   ]
  },
+ "Averna Amaro": {
+  "history": "Averna comes from Caltanissetta in central Sicily and carries the name of Salvatore Averna, a cloth merchant's son born in 1802 who served as a justice of the peace and supported the local Abbey of Santo Spirito. By the family's account, the monks thanked him in 1859 with the recipe for their bitter herbal elixir, and in 1868 he began making it for guests at home.\n\nHis son Francesco took it to trade fairs and won the favour of the House of Savoy. The business became Fratelli Averna S.p.A. in 1958 and stayed with the family until Campari bought it in 2014 for about 104 million euros. In December 2025 a sale to Illva Saronno, the Disaronno group, was announced.\n\nThe formula is undisclosed. Publicly named ingredients are herbs, roots, spices, pomegranate and the essential oils of bitter orange and lemon, macerated in alcohol before caramel is added.",
+  "curios": [
+   "In 1895 King Umberto I gave Francesco Averna a gold pin bearing the Savoy insignia, and from 1912 the label was allowed to carry the royal arms as a patent of the Royal House.",
+   "After Francesco died young, his widow Anna Maria ran the firm, an unusual position for a woman in Sicily in the early 1900s.",
+   "The original strength is reported as 34 percent, later lowered to 32 and then to the present 29."
+  ],
+  "sources": [
+   {
+    "title": "Averna - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Averna"
+   },
+   {
+    "title": "Amaro Averna - Wikipedia (Italian)",
+    "url": "https://it.wikipedia.org/wiki/Amaro_Averna"
+   }
+  ]
+ },
  "Aveze Gentiane Liqueur": {
   "history": "Avèze comes from Riom-ès-Montagnes in the Auvergne, France. Émile Refouvelet opened a delicatessen there in 1921, experimented with local plants, and in 1929 began selling a gentian aperitif in his shop. He trademarked it the following year as Auvergne Gentiane, and by 1938 it was selling 20,000 litres a year. The name Avèze replaced the original in 1962, along with a new bottle.\n\nThe Martini group bought the business in 1960, with the founder's son still overseeing production. Bacardi inherited it in 1991 and Boisset acquired it in 2000. In 2009 it became independent again as Avèze SAS, still based in the town.\n\nThe main ingredient is yellow gentian root from the Volcans d'Auvergne regional park. According to Punch, fresh roots macerate in alcohol for up to nine months, then rest for six months with a secret blend of other herbs and roots.",
   "curios": [
@@ -331,6 +691,49 @@
    {
     "title": "How to Use Avèze in Cocktails, Punch",
     "url": "https://punchdrink.com/articles/how-to-use-aveze-gentian-liqueur-cocktail-recipe/"
+   }
+  ]
+ },
+ "Badel Pelinkovac": {
+  "history": "Pelinkovac takes its name from pelin, the Croatian word for wormwood. The Zagreb company Badel 1862 credits the drink to Franjo Pokorny, who bought the city's first beverage factory in 1862 and turned it into a royal privileged maker of liqueurs, fruit distillates and vinegar. His Gorki Pelinkovac took a silver medal at the 1867 Paris World Exhibition, the first award won by any of the firms that later became Badel, and by 1910 it was being exported to the Americas, mainly South America.\n\nThe Pokorny works were merged with the Patria and Baker factories in 1947, and the combined business was renamed Marijan Badel in 1950. It became Badel 1862 in 1991 and has belonged to the privately held Meteor group since 2018.\n\nThe recipe is secret. The company says only that selected herbs are macerated, that wormwood dominates and that no artificial aromas are used. It is bottled at 31 percent.",
+  "curios": [
+   "The company says Pokorny's liqueurs reached the French imperial court of Napoleon III.",
+   "The Badel name comes from Marijan Badel, a Yugoslav national hero after whom the nationalised factory was renamed in 1950."
+  ],
+  "sources": [
+   {
+    "title": "Company history, Badel 1862",
+    "url": "https://www.badel1862.hr/en/company-history/"
+   },
+   {
+    "title": "Badel Pelinkovac Gorki, Badel 1862",
+    "url": "https://www.badel1862.hr/en/brend/badel-pelinkovac-gorki/"
+   },
+   {
+    "title": "Croatian pelinkovac proclaimed one of world's most interesting drinks, Time Out",
+    "url": "https://www.timeout.com/croatia/news/croatian-pelinkovac-proclaimed-one-of-worlds-most-interesting-drinks-112221"
+   }
+  ]
+ },
+ "Barolo Chinato, Cappellano": {
+  "history": "Cappellano's is regarded as the original Barolo Chinato, the Piedmontese style in which Barolo wine is sweetened, fortified and flavoured with cinchona bark and spices. It was devised by Giuseppe Cappellano, a pharmacist from Serralunga d'Alba who also kept a shop in Turin. Accounts of the date differ, from the late 1870s to the 1890s.\n\nThe family winery had been founded in 1870 by his father Filippo. Giuseppe took charge in 1912 and ran it until his death in 1955, after which much of the estate was sold. Teobaldo Cappellano rebuilt it on a small scale from 1970, and his son Augusto has run it since 2009.\n\nThe recipe remains a family secret and follows Giuseppe's written formula. Around twenty spices are crushed by hand, steeped in spirit and blended with aged Barolo from the family's own vines and sugar, giving a strength of about 17.5% ABV.",
+  "curios": [
+   "The spices are still ground with a pestle and mortar, and the bottle still carries the pharmacist's name as Dott. G. Cappellano.",
+   "In 1983 Teobaldo Cappellano barred journalists from tasting his wines unless they agreed to write about them without numerical scores.",
+   "Teobaldo was born and raised in Eritrea and came to Italy only in 1969."
+  ],
+  "sources": [
+   {
+    "title": "Dr. Giuseppe Cappellano Barolo Chinato, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/8527/dr-giuseppe-cappellano-barolo-chinato"
+   },
+   {
+    "title": "Barolo Chinato, Dr. Giuseppe Cappellano, Berry Bros. & Rudd",
+    "url": "https://www.bbr.com/products-10001368950-barolo-chinato-dr-giuseppe-cappellano-serralunga-piedmont"
+   },
+   {
+    "title": "Cappellano, Fine+Rare",
+    "url": "https://www.frw.co.uk/producer/612ec280060000000000069d/cappellano"
    }
   ]
  },
@@ -382,6 +785,104 @@
    }
   ]
  },
+ "Bigallet Genepi Grand Tetras": {
+  "history": "Grand Tétras is the génépi of Maison Bigallet, a maker of syrups and liqueurs founded in 1872 and based at Virieu-sur-Bourbe in Isère, in the foothills of the French Alps. Three generations of the Bigallet family ran the firm. In April 2010 it was bought by Giffard, the liqueur house from Angers, a sale within the wider family, since a nephew of the retiring head Dominique Bigallet is the brother of Giffard's chief executive.\n\nThe liqueur is made by infusing and distilling sprigs of wild génépi, Artemisia mutellina, a plant that grows above 2,000 metres in the Alps. It is bottled at 40 percent. No fuller recipe is published. Grand tétras is the French name for the capercaillie, a large mountain grouse. When and why the name was chosen is not recorded.",
+  "curios": [
+   "A white génépi under the Grand Tétras name won a prize at the 2009 Salon de l'agriculture in Paris, and the company's head said medals generally doubled sales of a product.",
+   "Bigallet refused to sell through supermarkets, relying instead on hotels and restaurants, many of them in Alpine ski resorts.",
+   "The same house has made China-China, a bitter orange liqueur, since 1875."
+  ],
+  "sources": [
+   {
+    "title": "Bigallet Le Grand Tetras Génépi Liqueur, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/3605/bigallet-genepi-grand-tetras"
+   },
+   {
+    "title": "Bigallet SAS, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producers/1141/bigallet-sas"
+   },
+   {
+    "title": "Bigallet : De nouveaux produits pour l'hiver, Le Journal des Entreprises",
+    "url": "https://www.lejournaldesentreprises.com/article/bigallet-de-nouveaux-produits-pour-lhiver-21563"
+   },
+   {
+    "title": "Bigallet : Nouveaux investissements pour rester dans la course, Le Journal des Entreprises",
+    "url": "https://www.lejournaldesentreprises.com/article/bigallet-nouveaux-investissements-pour-rester-dans-la-course-21355"
+   }
+  ]
+ },
+ "Bitter Nardini": {
+  "history": "Bitter Nardini is the red aperitivo bitter of Ditta Bortolo Nardini, the grappa house that Bortolo Nardini set up in 1779 at the entrance to the old wooden bridge of Bassano del Grappa, in the Veneto. The firm is still controlled by the Nardini family, now in its seventh generation, and makes a range of liqueurs alongside its grappa. When the Bitter joined that range is not recorded.\n\nThe recipe is only partly disclosed. The company names orange, gentian root and Roman wormwood, and Difford's Guide adds bitter and sweet orange, Chinese rhubarb root and vanilla. It is bottled at 24% and is one of two scarlet aperitivo liqueurs in the range, the other being the vermouth-like Rosso.\n\nThe company suggests it cold with soda or in mixed drinks. Nardini also sells a separate Bitter Chinato.",
+  "curios": [
+   "Difford's Guide reports that the red colour comes from a synthetic Ponceau dye derived from coal tar and not from cochineal insects, which makes the liqueur suitable for vegetarians.",
+   "A painted motto at the Nardini bar on the bridge says, roughly, that whoever cares about life drinks properly and drinks well."
+  ],
+  "sources": [
+   {
+    "title": "Nardini Bitter, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/1742/nardini-bitter"
+   },
+   {
+    "title": "Bitter Nardini, Nardini",
+    "url": "https://www.nardini.it/product/19646687/bitter-nardini?lang=en_US"
+   },
+   {
+    "title": "Nardini Distillery history, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producers/642/nardini-distillery/history"
+   },
+   {
+    "title": "Visita alla Distilleria Nardini di Bassano del Grappa, Beverfood",
+    "url": "https://www.beverfood.com/visita-distilleria-nardini-bassano-del-grappa/"
+   }
+  ]
+ },
+ "Bittermens Spirits Amère Nouvelle": {
+  "history": "Amère Nouvelle is an American version of the bitter orange amer of Alsace, the liqueur that people in Strasbourg add to beer before dinner. It comes from Bittermens, the bitters company started in 2007 by Avery and Janet Glasser after they were invited to a bitters making event at a San Francisco distillery. In 2011 they formed a separate company, Bittermens Spirits, to make bitter liqueurs in the United States, and Amère Nouvelle was part of that first range.\n\nThe liqueur was formulated by Mayur Subbarao and is bottled at 30 percent. The full recipe is not published. The company names bitter orange, gentian and other spices. It was designed with older cocktails in mind that call for Amer Picon, a product not sold in the United States.\n\nIn March 2017 the Sazerac Company announced that it had bought a significant interest in Bittermens.",
+  "curios": [
+   "A sister liqueur, Hiver Amer, began as a prototype made by mistake with far too much cinnamon, which the team liked enough to keep.",
+   "Bittermens moved its production four times in six years, from Somerville, Massachusetts to Brooklyn, then New Orleans, then Portland, Oregon."
+  ],
+  "sources": [
+   {
+    "title": "Bittermens Amère Nouvelle, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/2297/bittermens-amere-nouvelle"
+   },
+   {
+    "title": "Bittermens, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bittermens"
+   },
+   {
+    "title": "New Bittermens Spirits, The Wine and Cheese Place",
+    "url": "https://www.wineandcheeseplace.com/blogs/news/new-bittermans-spirits"
+   },
+   {
+    "title": "Bittermens Amère Nouvelle, Amathus Drinks",
+    "url": "https://www.amathusdrinks.com/bittermens-amere-nouvelle"
+   }
+  ]
+ },
+ "Bokma Beerenburg": {
+  "history": "Bokma is a Frisian jenever house from Leeuwarden, and its beerenburg is a side line to the genevers that made the name. The distillery was set up by Freerk Klaaseszoon Bokma, a miller's son. Accounts of the date differ. Difford's Guide gives 1826, while Dutch Wikipedia places the start of his bakery and distillery in 1894.\n\nThe firm entered a partnership with a Heineken drinks group in 1971, production left Friesland for Zoetermeer in 1988, and the brand is now owned and produced by Lucas Bols.\n\nBeerenburg is the northern Dutch style of bitter made by steeping a herb mixture in jenever, named after the Amsterdam spice merchant Hendrik Beerenburg, and usually bottled at about 30 percent. Bokma is listed among the established Frisian brands. Its herb recipe is not published, and the year the beerenburg joined the range is not recorded.",
+  "curios": [
+   "Bokma's square bottle was introduced in the 1890s, and Dutch Wikipedia notes it took up less room in ships' holds on exports to the Dutch East Indies.",
+   "Bok means male goat in Dutch, which is why a goat appears on the Bokma crest.",
+   "A long-running Dutch slogan for the brand translates as square in the bottle, round on the tongue."
+  ],
+  "sources": [
+   {
+    "title": "Bokma (distilleerderij), Wikipedia (Dutch)",
+    "url": "https://nl.wikipedia.org/wiki/Bokma_(distilleerderij)"
+   },
+   {
+    "title": "Bokma Oude Friesche Genever, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/spirits/gin-and-juniper-spirits/BWS000535/bokma-oude-friesche-genever"
+   },
+   {
+    "title": "Beerenburg, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beerenburg"
+   }
+  ]
+ },
  "Bonal Gentiane Quina": {
   "history": "Bonal Gentiane-Quina was created in 1865 at Saint-Laurent-du-Pont, a village beside the Grande Chartreuse monastery in the French Alps, and is named after its maker. The importer's account says Hippolyte Bonal, born in 1826 and orphaned at twelve, was raised at the monastery, studied medicine and pharmacy in Paris and Lyon, served as the abbey's doctor for eight years and then became the village pharmacist. Difford's Guide instead calls him Brother Raphael Bonal, and most accounts describe him as a former Carthusian.\n\nMaison Dolin of Chambéry, a vermouth house that dates itself to 1821 and is still family owned, acquired the brand in 1976 and makes it today.\n\nIt is an aromatised wine, not a spirit. Gentian, cinchona bark and herbs from the Chartreuse mountains are infused in mistelle, which is grape juice fortified with spirit. Dolin also names orange. It is 16 percent alcohol.",
   "curios": [
@@ -408,6 +909,57 @@
    }
   ]
  },
+ "Boomsma Beerenburger": {
+  "history": "Boomsma is a family firm in Leeuwarden, the Frisian capital. Dirk Boomsma opened a shop for colonial goods and spirits at the foot of the Oldehove tower in 1883, with distilling on the premises. His son Jodocus extended sales beyond Friesland, and a grandson, Richard, moved the company to an industrial estate in 1960. Distilling resumed there in 2015.\n\nThe name follows the regional bitter traced to the Amsterdam spice merchant Hendrik Beerenburg. Because makers other than the claimed heir to his recipe avoided the exact word, spellings such as Berenburg and Beerenburger arose, and Boomsma uses the latter.\n\nThe drink is a jenever-based herbal bitter. The recipe is said to date from 1883 and is only partly disclosed. A US retailer describes 14 herbs steeped for at least two months, among them gentian, juniper berries, liquorice and bay leaf.",
+  "curios": [
+   "In 2016 Boomsma took over Weduwe Joustra of Sneek, the house that claims the original Beerenburg name, after its parent company went bankrupt.",
+   "Dirk Boomsma supplied cafes in 10 and 20 litre bottles and sold to households in one litre stone jugs."
+  ],
+  "sources": [
+   {
+    "title": "Boomsma Distilleerderij, Wikipedia (Dutch)",
+    "url": "https://nl.wikipedia.org/wiki/Boomsma_Distilleerderij"
+   },
+   {
+    "title": "Boomsma Beerenburger Kruidenbitter, Cellar.com",
+    "url": "https://cellar.com/products/boomsma-beerenburger-kruidenbitter-750ml"
+   },
+   {
+    "title": "Boomsma Beerenburg kruik, Hanos",
+    "url": "https://www.hanos.nl/en/product/boomsma-beerenburg-kruik-6270403"
+   },
+   {
+    "title": "Beerenburg, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beerenburg"
+   }
+  ]
+ },
+ "Bordiga Bitter Rosso": {
+  "history": "Bordiga is a distillery in Cuneo, in south-west Piedmont, founded in 1888 by Pietro Bordiga, a herbalist from the Valle Grana who had trained in Turin. Accounts differ on where he started, with some placing the business first in Turin and others at Confreria on the edge of Cuneo. The house built its name on Vermouth di Torino and alpine liqueurs.\n\nThe Bitter Rosso is a red aperitivo bitter in the style the firm sold in the 1950s. It has been reissued from the original recipe, with the proportions adjusted for current tastes. The botanicals named are gentian, juniper, yarrow, cassia, orange, thistle and cinchona. They are macerated in grain alcohol at the distillery, and the liqueur is passed through paper filters and bottled at 21% ABV.\n\nMuch of the plant material is gathered by hand in the nearby Alps and dried at altitude.",
+  "curios": [
+   "The last surviving member of the Bordiga family, by then about 90, handed the leather-bound recipe books to master distiller Mario Cerri.",
+   "On moving to Cuneo, Pietro Bordiga is said to have found an eighteenth century copper still, which the firm still uses for its gin.",
+   "Bordiga bottles carry a red seal showing a hand holding a genepy flower, a mark of hand-picked ingredients."
+  ],
+  "sources": [
+   {
+    "title": "Bitter Rosso Bordiga, Vino.com",
+    "url": "https://www.vino.com/en/dettaglio/bitter-rosso-bordiga.html"
+   },
+   {
+    "title": "Liquori prodotti come una volta: Bordiga, Cuneodice",
+    "url": "https://www.cuneodice.it/varie/saluzzese/liquori-prodotti-come-una-volta-bordiga-innovarsi-restando-fedeli-alla-tradizione_65331.html"
+   },
+   {
+    "title": "Bordiga, Cream Wine Company",
+    "url": "https://www.creamwine.com/brand.php?id=1468"
+   },
+   {
+    "title": "Bordiga, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en-us/produttori/bordiga"
+   }
+  ]
+ },
  "Branca Menta": {
   "history": "Brancamenta is the mint version of Fernet-Branca, made by Fratelli Branca Distillerie of Milan. The house was founded in 1845 by Bernardino Branca, a self-taught herbalist, and is still controlled by the Branca family. The company dates Brancamenta to the 1960s. Difford's Guide gives 1965 as the launch year, and it followed a fashion for ordering Fernet-Branca with a dash of mint syrup.\n\nThe name joins the family name to menta, Italian for mint. It is properly one word, but the label splits it in two, which is why it is often written Branca Menta.\n\nThe recipe is secret. Difford's describes it as the Fernet-Branca formula of herbs and spices, usually put at 27 ingredients or more, with added peppermint oil, matured for twelve months in oak vats. The company says the peppermint oil comes from Piedmont. It is bottled at 30 percent alcohol.",
   "curios": [
@@ -430,6 +982,83 @@
    {
     "title": "Fernet-Branca, Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Fernet-Branca"
+   }
+  ]
+ },
+ "Breckenridge Bitter": {
+  "history": "Breckenridge Bitter is the amaro-style liqueur of Breckenridge Distillery in Breckenridge, Colorado, the company founded by Bryan Nolt, a physician and whiskey enthusiast. The distillery is better known for bourbon and promotes itself as the highest in the world, at about 9,600 feet. The bitter has been on sale since at least 2013, when it was reviewed under the name Breckenridge Bitters, and it is named simply for the town.\n\nThe recipe is not published. The distillery describes it only in general terms, as hand-harvested alpine herbs, bitter roots and dried fruits. It has separately named genepi, the high-altitude Alpine wormwood used in European mountain liqueurs, as an ingredient. It is bottled at 36% alcohol and is golden in colour.\n\nThe distillery reports that it was judged best in show at the 2014 New York World Wine and Spirits Competition.",
+  "curios": [
+   "The distillery's own serving suggestion is to pour a shot of the bitter into a pint of India pale ale.",
+   "The distillery traces its founding to a fishing trip Nolt took to the Mohawk Lakes above Breckenridge, shortly after a visit to Scotland.",
+   "New York bartender Sother Teague has compared it to the Italian amari Alta Verde and Amaro dell'Erborista."
+  ],
+  "sources": [
+   {
+    "title": "Breckenridge Bitter (Breckenridge Distillery)",
+    "url": "https://breckenridgedistillery.com/?p=6838"
+   },
+   {
+    "title": "Elements, ingredients and flavors in Breckenridge's distillation (Breckenridge Distillery)",
+    "url": "https://breckenridgedistillery.com/elements-ingredients-and-flavors-in-breckenridges-distillation/"
+   },
+   {
+    "title": "Review: Breckenridge Bitters (Drinkhacker)",
+    "url": "https://www.drinkhacker.com/2013/05/30/review-breckenridge-bitters/"
+   },
+   {
+    "title": "The 10 Best American Amaro Bottles to Drink Right Now (Saveur)",
+    "url": "https://www.saveur.com/best-american-amaro"
+   }
+  ]
+ },
+ "Brovo Amaro #14": {
+  "history": "Amaro #14 belongs to Project Amaro, a series from broVo Spirits of Woodinville, Washington, in which each numbered bottling was written by a different bartender. Owner and distiller Mhairi Voelsgen had learned about amari while studying architecture in Rome. The series itself began by accident, when a rhubarb liqueur failed to come out as planned and Seattle bartenders suggested using it as the base for amaro.\n\nNumber 14 was designed in 2013 by Mike Ryan, then of the Chicago bar Sable and later with Kimpton Hotels, as one of four Chicago entries. It won a double gold medal at the 2013 New York International Spirits Competition.\n\nThe ingredients are disclosed. Neutral grain spirit infused with rhubarb is flavoured with Guatemalan chocolate, sarsaparilla, thyme, cinnamon, vanilla and gentian, sweetened with agave nectar and rested in used Heaven Hill bourbon barrels. It is bottled at 32% alcohol.",
+  "curios": [
+   "Most of the two dozen or so Project Amaro bottlings were limited releases, and number 14 was kept in production because it sold so well.",
+   "Voelsgen has said the city editions, made for Chicago, San Francisco, Atlanta and Seattle, were meant to show the palate of each city."
+  ],
+  "sources": [
+   {
+    "title": "broVo Project Amaro No. 14 review (Bevvy)",
+    "url": "https://bevvy.co/articles/brovo-project-amaro-no-14-review"
+   },
+   {
+    "title": "Drink Washington-distilled Italian spirits (Seattle Magazine)",
+    "url": "https://seattlemag.com/drink-washington-distilled-italian-spirits"
+   },
+   {
+    "title": "Brovo Spirits, Chicago (Tasting Table)",
+    "url": "https://tastingtable.com/689011/brovo-spirits"
+   },
+   {
+    "title": "Local Proof: broVo Spirits Make Amaro to Please All Palates (Sip Magazine)",
+    "url": "https://sipmagazine.com/local-proof-brovo-spirits-make-amaro-please-palates/"
+   }
+  ]
+ },
+ "Bruto Americano": {
+  "history": "Bruto Americano is a red bitter aperitivo liqueur made by St. George Spirits in Alameda, California, and released in 2016. It is an American answer to the Italian red bitters, and the Italian-sounding name and modernist label reflect that. The label was designed jointly by master distiller Lance Winters, head distiller Dave Smith and Brandon Josie, a bartender and graphic designer.\n\nSt. George was founded in 1982 by Jörg Rupf as an eau de vie distillery and has worked since 2004 from a former naval aircraft hangar.\n\nThe full botanical list is not published. The distillery says the bitterness comes mainly from gentian root, the citrus from Seville oranges grown in California, and the woody notes from balsam fir and cascara sagrada, the bark of the California buckthorn. Some ingredients are steeped hot and others infused cold. The liquid is then filtered, coloured with cochineal and bottled at 24 percent.",
+  "curios": [
+   "Lance Winters told VinePair that cochineal was the only natural colouring with the depth and stability the liqueur needed.",
+   "The balsam fir is sourced from Maine, according to VinePair, although the oranges and buckthorn bark are Californian.",
+   "The same distillery released what is described as the first commercially available American absinthe after the United States lifted its ban."
+  ],
+  "sources": [
+   {
+    "title": "Bruto Americano, St. George Spirits",
+    "url": "https://stgeorgespirits.com/spirits/bruto-americano"
+   },
+   {
+    "title": "St. George Spirits, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/St._George_Spirits"
+   },
+   {
+    "title": "Now You Can Put Bugs in Your Negroni, Just Like the Old Days, VinePair",
+    "url": "https://vinepair.com/articles/now-you-can-put-bugs-in-your-negroni-just-like-the-old-days"
+   },
+   {
+    "title": "St. George Bruto Americano, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/7140/st-george-bruto-americano"
    }
   ]
  },
@@ -480,6 +1109,27 @@
    }
   ]
  },
+ "CH Amaro": {
+  "history": "CH Amaro comes from CH Distillery in Chicago, which Tremaine Atkinson and Mark Lucas opened in the West Loop in August 2013 after Atkinson left a 25-year career in asset management. The distillery set out as a grain-to-bottle vodka maker using Illinois grain. The amaro appeared in May 2014 and was reported at the time as the first amaro produced in the city.\n\nReports from the launch describe the distillery's own rum as the base.\n\nThe full recipe is not published. Named ingredients are gentian root, grapefruit peel, cocoa nibs and honey, with the cocoa and honey sourced from Illinois producers in keeping with the regional habit of Italian amari.",
+  "curios": [
+   "The gentian and grapefruit peel were supplied by Rare Tea Cellar, a Chicago speciality tea merchant.",
+   "Distillery tours in the early days ended with a shot of vodka or gin served with rye bread and pickles, a pairing the house called The Tradition."
+  ],
+  "sources": [
+   {
+    "title": "CH Distillery releases first city-produced amaro liqueur (DNAinfo Chicago)",
+    "url": "https://www.dnainfo.com/chicago/20140528/west-loop/ch-distillery-releases-first-city-produced-amaro-liqueur"
+   },
+   {
+    "title": "Tremaine Atkinson (Eighth Blackbird)",
+    "url": "https://www.eighthblackbird.org/tremaine-atkinson"
+   },
+   {
+    "title": "CH Distillery's Spirits, West Loop, Chicago (Tasting Table)",
+    "url": "https://tastingtable.com/685482/ch-distillerys-spirits"
+   }
+  ]
+ },
  "Campari": {
   "history": "Campari was formulated in 1860 by Gaspare Campari, a drinks maker born in Cassolnovo in 1828 who worked in Novara and later moved to Milan. He had earlier sold a bitter under the name Bitter all'Uso d'Holanda, a nod to Dutch cordials. His son Davide built the business, and the first production plant opened in 1904 at Sesto San Giovanni, outside Milan.\n\nThe liqueur carries the family name and is made by Davide Campari-Milano, the core of Campari Group, a multinational that sells the brand in more than 190 countries.\n\nThe recipe is confidential. It is an infusion of herbs and fruit in alcohol and water, and published accounts mention chinotto and cascarilla, with some sources citing more than 60 ingredients. The red colour originally came from carmine, a dye made from cochineal insects, which the company stopped using in 2006.",
   "curios": [
@@ -518,6 +1168,28 @@
    }
   ]
  },
+ "Cinzano": {
+  "history": "Cinzano traces its vermouth to Turin in 1757, when the brothers Giovanni Giacomo and Carlo Stefano Cinzano were admitted as master distillers and opened a shop on Via Dora Grossa, now Via Garibaldi. The family name is recorded at nearby Pecetto Torinese from 1568, and an earlier Cinzano held a licence to distil elixirs and rosolio in Turin from 1707. Industrial production began in the 1860s.\n\nThe red vermouth recipe is said to remain secret and to use 35 ingredients, among them marjoram, thyme and yarrow. A Bianco and an Extra Dry followed.\n\nThe business stayed in family hands, later the Marone Cinzano branch with the Agnelli family as partners, until Grand Metropolitan took full control in 1992. Diageo sold the brand to Campari in 1999. In June 2025 Campari agreed to sell it to Caffo Group 1915, the owner of Vecchio Amaro del Capo, for 100 million euros.",
+  "curios": [
+   "In the mid 1800s the King of Sardinia had the Cinzanos try out Champagne methods on royal estates at Santo Stefano Belbo and Santa Vittoria d'Alba.",
+   "Cinzano is credited with the first neon advertising sign, put up in Paris in 1913.",
+   "A rural area between Pecetto and Chieri was still called Cinzano in the late 1800s."
+  ],
+  "sources": [
+   {
+    "title": "Cinzano - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cinzano"
+   },
+   {
+    "title": "Cinzano - Wikipedia (Italian)",
+    "url": "https://it.wikipedia.org/wiki/Cinzano"
+   },
+   {
+    "title": "Campari sells Cinzano to Caffo Group 1915 - Just Drinks",
+    "url": "https://www.just-drinks.com/news/campari-sells-cinzano-to-caffo-group-1915/"
+   }
+  ]
+ },
  "Cocchi Americano Aperitif": {
   "history": "Cocchi Americano dates to 1891, when Giulio Cocchi, a pastry chef from Florence who had settled in Asti in Piedmont, began making aromatised and sparkling wines there. The importer says the recipe has not changed since. Americano is a category of bittered aperitif wine, and the importer derives the word from amaricante, meaning bittered, with gentian as the defining ingredient.\n\nThe firm, Giulio Cocchi, is now based at Cocconato in the province of Asti and has been owned and run by the Bava family, themselves wine producers, since 1978. It appears on Italy's national register of historic companies.\n\nThe base is Moscato wine. The disclosed flavourings are gentian, cinchona for quinine, and citrus. The complete recipe is not published.",
   "curios": [
@@ -536,6 +1208,32 @@
    {
     "title": "Giulio Cocchi Spumanti, Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Giulio_Cocchi_Spumanti"
+   }
+  ]
+ },
+ "Cocchi Aperitivo Americano Rosa": {
+  "history": "Cocchi Americano Rosa is the pink member of the Americano family made by Giulio Cocchi in the Asti area of Piedmont. The original white Americano was created in 1891 by Giulio Cocchi, a pastry chef from Florence who had settled in Asti, and the house describes the Rosa as the most recent variant of that line.\n\nThe producer says it is built on red Piedmontese wines, which give the colour without added dye. The American importer and Difford's Guide name the grapes as Brachetto and Malvasia. The wine is fortified and flavoured with gentian, cinchona bark and citrus peel, as in the white version, with rose petals and ginger added. The full recipe is not published.\n\nCocchi has been owned and run by the Bava family, sparkling wine producers in Monferrato, since 1978.",
+  "curios": [
+   "Cocchi explains the word Americano two ways, as a wine made bitter (amaricato) and as a nod to the American habit of taking vermouth with ice and soda.",
+   "The rooster on the label is a Futurist design from the 1930s and a symbol of the city of Asti.",
+   "By 1913 Giulio Cocchi was running twelve tasting bars around Piedmont under his own name."
+  ],
+  "sources": [
+   {
+    "title": "Cocchi Rosa, Giulio Cocchi",
+    "url": "https://www.cocchi.it/en/wines/cocchi-rosa/"
+   },
+   {
+    "title": "Cocchi Americano Rosa, Haus Alpenz",
+    "url": "https://alpenz.com/product-cocchi_rosa.html"
+   },
+   {
+    "title": "Cocchi Rosa Aperitivi Americano, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/4488/cocchi-americano-rosa"
+   },
+   {
+    "title": "Cocchi Americano, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cocchi_Americano"
    }
   ]
  },
@@ -558,6 +1256,90 @@
    {
     "title": "Giulio Cocchi, Haus Alpenz",
     "url": "https://alpenz.com/producer-cocchi.html"
+   }
+  ]
+ },
+ "Cocchi Dopo Teatro Vermouth Amaro": {
+  "history": "Dopo Teatro is a bittered vermouth from Giulio Cocchi, the Asti house founded in 1891 and owned by the Bava family since 1978. The name means after the theatre and refers to a Turin custom of taking a cool vermouth with a strip of lemon peel late in the evening, after a performance at one of the city's theatres. The producer calls it an evening vermouth and says it follows a recipe of Giulio Cocchi. The year it was first bottled is not recorded.\n\nIt belongs to the vermouth amaro style, a red vermouth given extra bittering. The wormwood is joined by rhubarb, quassia wood and chiretta, and cinchona bark is infused twice. Cocchi says Barolo Chinato is added to the base wine, which gives a reddish tint. The importer describes the base as the Moscato based Storico Vermouth di Torino with Nebbiolo wine added by the winemaker Giulio Bava. It is bottled at 16 percent.",
+  "curios": [
+   "Barolo Chinato, the quinine wine that goes into the blend, was already one of Cocchi's export successes around 1900, selling as far away as Africa and South America."
+  ],
+  "sources": [
+   {
+    "title": "Dopo Teatro Vermouth Amaro - Cocchi",
+    "url": "https://www.cocchi.it/en/wines/dopo-teatro-vermouth-amaro/"
+   },
+   {
+    "title": "Cocchi Dopo Teatro Vermouth Amaro - Haus Alpenz",
+    "url": "https://alpenz.com/product-dopo.html"
+   },
+   {
+    "title": "Cocchi Dopo Teatro Vermouth Amaro - Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/4655/cocchi-vermouth-amaro"
+   }
+  ]
+ },
+ "Cocchi Riserva La Venaria Reale": {
+  "history": "Riserva La Venaria Reale is a Vermouth di Torino that Giulio Cocchi released in 2016 to mark 125 years since the house was founded in Asti in 1891. It was made in partnership with the Reggia di Venaria, the former Savoy royal residence outside Turin, and the name refers to that palace and to the part the House of Savoy played in the spread of modern vermouth.\n\nThe first edition ran to 1,891 bottles, matching the founding year. Cocchi made only one more small batch, in 2018, and lists the vermouth as out of production.\n\nThe base is Moscato wine. The disclosed botanicals are wormwood, rhubarb, Alpine herbs and Piedmontese mint, in a blend the producer describes as richer than its standard Vermouth di Torino. The full formula is not published. It was bottled at 18 percent and rested six months in bottle before release.",
+  "curios": [
+   "Riserva here does not mean cask ageing, which Cocchi says would bring oxidation and tannin, only six months of rest in the bottle.",
+   "The plan announced at launch was to grow the wormwood and Alpine herbs in the Potager Royal, the kitchen garden of the Reggia di Venaria.",
+   "Despite its dark amber colour, the producer states that the formula contains no caramel."
+  ],
+  "sources": [
+   {
+    "title": "Riserva La Venaria Reale, Giulio Cocchi",
+    "url": "https://www.cocchi.it/en/wines/riserva-la-venaria-reale/"
+   },
+   {
+    "title": "Riserva La Venaria Reale: il nuovo Vermouth di Torino creato da Cocchi con la Reggia di Venaria, Beverfood",
+    "url": "https://www.beverfood.com/riserva-venaria-reale-vermouth-torino-creato-cocchi-reggia-venaria-wd60307/"
+   }
+  ]
+ },
+ "Cocchi Storico Vermouth di Torino": {
+  "history": "Cocchi Storico Vermouth di Torino is the sweet amber vermouth of Giulio Cocchi, a house founded in Asti in 1891 by a pastry chef who had moved from Florence. Cocchi made aromatised and sparkling wines, and by 1913 there were twelve Cocchi tasting bars in the region. The Bava family, wine producers in Monferrato, has owned the firm since 1978, and it is now based at Cocconato.\n\nThe vermouth is presented as following Giulio Cocchi's original recipe. It returned to the market around the firm's 120th year in 2011 and the producer credits it with reviving interest in the Vermouth di Torino name.\n\nThe base is Moscato wine. The formula is only partly disclosed. Wormwood and citrus lead, with cinchona bark and rhubarb, and the producer also mentions sandalwood, myrrh and nutmeg. The colour comes from sugar browned over a flame, and the company says no vanilla is used. It is bottled at 16 percent.",
+  "curios": [
+   "Cocchi is entered in the Registro Nazionale delle Imprese Storiche, Italy's register of historic companies.",
+   "Cocchi Americano, a sister product from the same house, went into James Bond's martini in the film Skyfall."
+  ],
+  "sources": [
+   {
+    "title": "Storico Vermouth di Torino - Cocchi",
+    "url": "https://www.cocchi.it/en/wines/storico-vermouth-di-torino/"
+   },
+   {
+    "title": "Cocchi - Haus Alpenz",
+    "url": "https://alpenz.com/producer-cocchi.html"
+   },
+   {
+    "title": "Giulio Cocchi Spumanti - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giulio_Cocchi_Spumanti"
+   }
+  ]
+ },
+ "Contratto Aperitif": {
+  "history": "Contratto Aperitif is a low-strength orange-red aperitivo from the Contratto house in Canelli, Piedmont. Giuseppe Contratto founded the firm in 1867 as a Moscato and sparkling wine cellar, and the company says it began making vermouths and liqueurs in 1920. The importer dates the Aperitif recipe to 1935. The Contratto family ran the business until 1993, the Bocchino distilling family followed, and the Rivetti family of La Spinetta bought it in 2011 and brought the old liqueur recipes back to market.\n\nThe producer lists 28 herbs, spices, roots and seeds, of which 10 are kept secret. One importer page gives the count as 24. Named ingredients include aloe, angelica, Roman wormwood, cinchona, safflower, hawthorn, nettle, rhubarb, juniper and several citrus peels. They are ground in a hammer mill, cold-extracted for about 35 days and rested about 40 days in steel. The colour comes from carrot and beetroot extract, and it is bottled at 13.5 percent.",
+  "curios": [
+   "Contratto's hand-dug cellars in Canelli, known as the Wine Cathedral, reach about 38 metres underground and gained UNESCO World Heritage status in 2014.",
+   "The company says it was an official supplier to the Vatican and the Belgian royal house, and from 1913 to the House of Savoy."
+  ],
+  "sources": [
+   {
+    "title": "Aperitif, Contratto",
+    "url": "https://www.contratto.it/prodotto/aperitif/"
+   },
+   {
+    "title": "Storia, Contratto",
+    "url": "https://www.contratto.it/en/storia/"
+   },
+   {
+    "title": "Contratto Aperitif, Indigenous Selections",
+    "url": "https://indigenousselections.com/?p=5641"
+   },
+   {
+    "title": "Contratto Aperitif, Difford's Guide",
+    "url": "https://diffordsguide.com/beer-wine-spirits/8581/contratto-aperitif"
    }
   ]
  },
@@ -586,6 +1368,32 @@
    }
   ]
  },
+ "Contratto Liqueur Fernet": {
+  "history": "Contratto Fernet comes from the Contratto house in Canelli, Piedmont, founded by Giuseppe Contratto in 1867 and best known for bottle-fermented sparkling wine. The company says it started producing vermouths and liqueurs in 1920, and the importer describes the Fernet as following a secret recipe from that year. The present bottling was launched in 2013, two years after the Rivetti family of La Spinetta bought the firm.\n\nThe producer counts 33 herbs, spices, roots and seeds and keeps 18 of them secret. The 15 it names are aloe, licorice, saffron, anise, fennel, ginger, mint, myrrh, juniper, nutmeg, cinnamon, rhubarb, quassia, clove and milk thistle. The botanicals are ground in a hammer mill, then a mix of water and alcohol percolates through the powder cold for about 35 days. The extract is blended, sweetened, chilled, filtered and rested about 40 days in steel. Caramel gives the colour, and it is bottled at 30 percent.",
+  "curios": [
+   "Importers disagree about the base spirit, one describing an organic wheat distillate from Cuneo and another a grape spirit.",
+   "The house labels follow advertising art that the poster artist Leonetto Cappiello made for a Contratto campaign that ran from 1922 to 1925.",
+   "In 1919 Contratto produced what it calls the first vintage-dated Italian sparkling wine."
+  ],
+  "sources": [
+   {
+    "title": "Fernet, Contratto",
+    "url": "https://www.contratto.it/prodotto/fernet/"
+   },
+   {
+    "title": "Storia, Contratto",
+    "url": "https://www.contratto.it/en/storia/"
+   },
+   {
+    "title": "Fernet, Contratto Spirits, Skurnik Wines",
+    "url": "https://www.skurnik.com/sku/fernet-contratto-spirits"
+   },
+   {
+    "title": "Contratto Spirits, Indigenous Selections",
+    "url": "https://indigenousselections.com/?p=7224"
+   }
+  ]
+ },
  "Cynar": {
   "history": "Cynar was developed after the Second World War at the G.B. Pezziol distillery in Padua, which the Venetian businessman Angelo Dalle Molle and his brothers had taken over. They worked on it with Rino Dondi Pinton. Sources give either 1948 or 1952 for its patent and launch, and 1952 is the date most often cited. The name comes from Cynara scolymus, the botanical name of the artichoke.\n\nDalle Molle sold the company to the Dutch group Bols in 1976. Campari Group has made and distributed Cynar since 1995, and it is also produced in Brazil and Argentina.\n\nThe liqueur is made from 13 herbs and plants. Artichoke leaf is the only one disclosed, and the rest of the recipe is not public. The standard bottling is 16.5 percent alcohol, and a stronger version, Cynar 70, was added in the 2010s.",
   "curios": [
@@ -601,6 +1409,103 @@
    {
     "title": "Angelo Dalle Molle, Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Angelo_Dalle_Molle"
+   }
+  ]
+ },
+ "Cynar 70": {
+  "history": "Cynar 70 is the stronger bottling of Cynar, the artichoke amaro from the Veneto. Campari America announced it in October 2015 as a 70 proof liqueur, 35 percent alcohol against the 16.5 percent of the standard version. The company says it follows the same recipe of 13 herbs and plants, made in two stages of infusion and blending but finished at a higher strength, and it was presented as an after-dinner drink in a one litre bottle.\n\nThe original was developed at G.B. Pezziol of Padua, a firm owned by the Dalle Molle brothers. Campari credits the entrepreneur Angelo Dalle Molle, while Italian accounts name his employee Rino Dondi Pinton as the inventor in 1948. It was named after Cynara scolymus in 1949 and went on sale in 1952. Campari has owned the brand since 1995.\n\nArtichoke leaf is the only ingredient the brand names. The rest of the formula is secret.",
+  "curios": [
+   "The first version of the drink was called CaB1 and contained vitamin B1, which was later removed from the recipe.",
+   "From 1966 to 1984 the actor Ernesto Calindri advertised Cynar on Italian television by sipping it at a small table set in the middle of traffic, under the slogan about the wear and tear of modern life.",
+   "Rino Dondi Pinton, named in Italy as the inventor of Cynar, died in March 2025 at the age of 103."
+  ],
+  "sources": [
+   {
+    "title": "Campari America Launches New Cynar 70 Proof - PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/campari-america-launches-new-cynar-70-proof--twice-the-kick-of-the-original-bittersweet-artichoke-liqueur-300155657.html"
+   },
+   {
+    "title": "Cynar - Wikipedia (Italian)",
+    "url": "https://it.wikipedia.org/wiki/Cynar"
+   },
+   {
+    "title": "Cynar - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cynar"
+   },
+   {
+    "title": "Things You Should Know About Cynar - VinePair",
+    "url": "https://vinepair.com/articles/ntk-cynar/"
+   }
+  ]
+ },
+ "Dolin Blanc Vermouth": {
+  "history": "Dolin Blanc is a sweet, colourless vermouth from Maison Dolin of Chambéry in Savoie, and the house is credited with originating the style. One account dates it to 1881, when both Dolin and its Chambéry neighbour Comoz are said to have begun making a clear sweet vermouth, Dolin's being the sweeter and fruitier of the two. Italian producers later took up the idea under the name bianco.\n\nThe firm itself descends from Joseph Chavasse, who made his first Vermouth de Chambéry in 1821, and takes its name from his son-in-law Louis-Ferdinand Dolin. The Sevez family has owned it since 1919.\n\nThe recipe is secret. About 32 plants and spices are reported, including basil, hibiscus, gentian, cinnamon and artemisia, macerated in Ugni Blanc wine. It is bottled at 16 percent.",
+  "curios": [
+   "Comoz, the rival Chambéry house that shares credit for blanc vermouth, closed in 1981 and its brand was later revived by Dolin.",
+   "In 1902 Marie-Rosalie Dolin bottled the local habit of mixing vermouth with strawberry as Chambéryzette, which the house still sells."
+  ],
+  "sources": [
+   {
+    "title": "Dolin: what to know - VinePair",
+    "url": "https://vinepair.com/articles/ntk-dolin/"
+   },
+   {
+    "title": "The Dolin company - Dolin",
+    "url": "https://dolin.fr/en/?p=2275"
+   },
+   {
+    "title": "Dolin Blanc Vermouth de Chambéry - Haus Alpenz",
+    "url": "https://alpenz.com/product-dolin_blanc.html"
+   }
+  ]
+ },
+ "Dolin Coeur de Genepy 1821": {
+  "history": "This is the senior génépi of Maison Dolin of Chambéry, which the house now lists as Génépi 1821. The number is the founding year claimed by the company. In 1821 Joseph Chavasse, a distiller and liqueur maker from Les Échelles in Savoie, created the vermouth of Chambéry. His daughter Marie married Louis-Ferdinand Dolin in 1843 and the business took his name. In 1919 it passed to Charles and Joseph Sevez, Chambéry grocers and friends of the family, and it is still owned by their descendants.\n\nThe liqueur is flavoured with génépi, the small Alpine wormwood that grows among rocks and snowfields above 1,800 metres and is picked at midsummer. Dolin says the recipe is about two hundred years old and does not publish it in full. The plant is both macerated and distilled, then blended with neutral alcohol, sugar and water. It is bottled at 40 percent.",
+  "curios": [
+   "A sprig of génépi is put inside each bottle and goes on infusing the liqueur.",
+   "Marie Dolin ran the firm after her husband's death and won a medal for its vermouth at the 1876 Philadelphia Centennial Exposition."
+  ],
+  "sources": [
+   {
+    "title": "Génépi 1821, Dolin",
+    "url": "https://www.dolin.fr/en/?p=1993"
+   },
+   {
+    "title": "The Dolin company, Dolin",
+    "url": "https://www.dolin.fr/en/?p=2275"
+   },
+   {
+    "title": "Our génépis, Dolin",
+    "url": "https://www.dolin.fr/en/range/our-genepis/"
+   },
+   {
+    "title": "Dolin Génépy le Chamois Liqueur, Haus Alpenz",
+    "url": "https://alpenz.com/product-genepy.html"
+   }
+  ]
+ },
+ "Dolin Dry Vermouth": {
+  "history": "Dolin Dry is the pale, dry vermouth of Maison Dolin in Chambéry, Savoie. The firm dates its vermouth to 1821 and to Joseph Chavasse, a distiller and liqueur maker at Les Échelles, whose daughter married Louis-Ferdinand Dolin in 1843. The light, dry style became the town's signature, and in 1932 Vermouth de Chambéry gained an appellation of origin, the only one France granted for vermouth. It required production in Chambéry, maceration of real plants and sweetening only with grape must, wine or sugar.\n\nThe recipe is a family secret. The importer gives more than thirty Alpine herbs, while another account puts the count near fifteen and names wormwood, rose and brooklime. The wine is Ugni Blanc and the strength 17.5 percent, a little higher than the Blanc and Rouge.\n\nThe Sevez family bought the house in 1919 and still controls it. The appellation lapsed in 2017, though Dolin continues to follow its rules.",
+  "curios": [
+   "The clean Chambéry dry style is credited with making the Martini of equal parts gin and vermouth workable.",
+   "A Dolin vermouth won a medal at the 1876 Philadelphia Centennial Exposition, which the company records as bronze and other accounts as gold."
+  ],
+  "sources": [
+   {
+    "title": "The Dolin company - Dolin",
+    "url": "https://dolin.fr/en/?p=2275"
+   },
+   {
+    "title": "Dolin: what to know - VinePair",
+    "url": "https://vinepair.com/articles/ntk-dolin/"
+   },
+   {
+    "title": "Dolin Dry Vermouth de Chambéry - Haus Alpenz",
+    "url": "https://alpenz.com/product-dolin_dry.html"
+   },
+   {
+    "title": "Dolin - Wikipedia (French)",
+    "url": "https://fr.wikipedia.org/wiki/Dolin"
    }
   ]
  },
@@ -626,6 +1531,94 @@
    }
   ]
  },
+ "Dolin Rouge Vermouth": {
+  "history": "Dolin Rouge is the red vermouth of Maison Dolin of Chambéry in Savoie. The house goes back to Joseph Chavasse, a distiller at Les Échelles who, according to the company, created his Vermouth de Chambéry in 1821 after a new stagecoach route brought the vermouths of Turin within reach. His daughter Marie married Louis-Ferdinand Dolin in 1843 and the business took his name.\n\nThe recipe is secret. The importer speaks of more than fifty Alpine plants for the Rouge, while other accounts give thirty to forty and name rhubarb, coriander and hyssop among them. The base wine is Ugni Blanc, a white grape, and whole plants are macerated in it. It is bottled at 16 percent and is lighter and drier than most Italian red vermouths.\n\nCharles and Joseph Sevez, grocers and friends of the family, took over in 1919, and their descendants and in-laws still run the firm.",
+  "curios": [
+   "In 1976 Dolin bought Bonal Gentiane-Quina, an aperitif created by a former Carthusian monk, Hippolyte Bonal."
+  ],
+  "sources": [
+   {
+    "title": "The Dolin company - Dolin",
+    "url": "https://dolin.fr/en/?p=2275"
+   },
+   {
+    "title": "Dolin: what to know - VinePair",
+    "url": "https://vinepair.com/articles/ntk-dolin/"
+   },
+   {
+    "title": "Dolin Rouge Vermouth de Chambéry - Haus Alpenz",
+    "url": "https://alpenz.com/product-dolin_rouge.html"
+   }
+  ]
+ },
+ "Elisir Novasalus": {
+  "history": "Elisir Novasalus is the flagship of Antica Erboristeria Cappelletti, a herbalist's business that Giuseppe Cappelletti opened in Trento in the first decade of the 1900s. The company dates its founding to 1906, while some accounts give 1909. Giuseppe made tonics and syrups and preserved them in wine and alcohol, which led to the house's first bitters. Novasalus is reported to have appeared in the years after the First World War, and it was built into a household name under his nephew Ferrante, who took over in 1954.\n\nIt is a wine-based amaro at 16% alcohol, made on dry Marsala with more than thirty medicinal plants. Those named publicly include gentian, dandelion, burdock, aloe and buckthorn, along with manna, the sap of Sicilian ash trees. Some plants are infused and others are cooked first, and the importer describes a six-month process.\n\nThe firm now works from Aldeno, south of Trento, under the fourth generation, Luigi and Maddalena Cappelletti.",
+  "curios": [
+   "The company's export business is said to have begun when an American importer noticed an old Novasalus bottle with its colourful label in a bar in Munich and got in touch.",
+   "Its Italian advertising slogans included \"Quando ci vuole, ci vuole\", roughly \"when it is needed, it is needed\", and \"the friend in need\".",
+   "A social media hashtag, \"facce da Nova Salus\", collected the faces people made on tasting it for the first time."
+  ],
+  "sources": [
+   {
+    "title": "Elisir Novasalus, Haus Alpenz",
+    "url": "https://alpenz.com/product-novasalus.html"
+   },
+   {
+    "title": "Il viaggio lungo 120 anni dell'Antica Erboristeria Cappelletti, il Dolomiti",
+    "url": "https://www.ildolomiti.it/societa/2026/tutto-parti-da-un-giovane-che-raccoglieva-le-erbe-dei-suoi-monti-dal-negozio-di-trento-ai-liquori-in-5-continenti-il-viaggio-lungo-120-anni-dellantica-erboristeria-cappelletti"
+   },
+   {
+    "title": "Cappelletti (distillery), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cappelletti_(distillery)"
+   },
+   {
+    "title": "An Amaro Tour of the Italian Alps, Punch",
+    "url": "https://punchdrink.com/articles/italian-amaro-tour-alps-italy-braulio-cappelletti/"
+   }
+  ]
+ },
+ "Elixir China Nardini": {
+  "history": "Elixir China is the cinchona liqueur of the Nardini distillery in Bassano del Grappa. China here is the Italian name for cinchona, the tree whose bark yields quinine, and the bottle belongs to a small group of bitter Italian liqueurs built on that bark. Difford's Guide calls it a very traditional Nardini liqueur, though the date it was first made is not recorded.\n\nThe botanicals are unusually well documented. The liqueur is an infusion of calisaya cinchona bark, condurango bark, bitter orange peel, mace, coriander, cinnamon and cloves in neutral grain alcohol, with a modest addition of sugar. It is bottled at 34% and is far from sweet. It is taken after meals.\n\nCalisaya cinchona also appears in the ingredient list of Nardini's Rosso aperitivo.",
+  "curios": [
+   "Nothing in the bottle comes from China, and one retailer traces the word to quinquina, an old term for aromatised wines dosed with quinine."
+  ],
+  "sources": [
+   {
+    "title": "Nardini Elixir China, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/4387/nardini-elixir-china"
+   },
+   {
+    "title": "Nardini Elixir China, FineDrams",
+    "url": "https://www.finedrams.com/nardini-elixir-china-1-liter.html"
+   },
+   {
+    "title": "Nardini Distillery history, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producers/642/nardini-distillery/history"
+   }
+  ]
+ },
+ "Elixir d'Anvers": {
+  "history": "Elixir d'Anvers, the elixir of Antwerp, was created by François-Xavier de Beukelaer, who had studied medicine and pharmacy. The company says he completed the final recipe at two in the morning on 19 March 1863, after years of trials. He started distilling at the Paardenmarkt in Antwerp and moved several times as demand grew. The present distillery on the Haantjeslei, a Flemish neo-Renaissance building, dates from 1894.\n\nThe firm stayed in the de Beukelaer family until 2008, when it was bought by the Nolet de Brauwere family, also distillers. The whole process, including oak ageing and bottling, still takes place on site.\n\nThe liqueur is made with 32 herbs and spices. Cinnamon, saffron and star anise are named, and the rest is a secret. The botanicals steep in alcohol for a day and are distilled, and the distillate is blended with alcohol, water and sugar and aged for months in old oak barrels.",
+  "curios": [
+   "One of its many exhibition diplomas, awarded at Boulogne-sur-Mer in 1887, is signed by Louis Pasteur.",
+   "In the 1920s an ailing elephant at Antwerp Zoo is said to have recovered after being given three bottles.",
+   "It was once recommended for sluggish horses as well as for people, and the distillery's motto was Uti, non abuti, use but do not abuse."
+  ],
+  "sources": [
+   {
+    "title": "Elixir d'Anvers: About us",
+    "url": "https://www.elixirdanvers.be/en/about-us/"
+   },
+   {
+    "title": "De Beukelaer (distillery) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/De_Beukelaer_(distillery)"
+   },
+   {
+    "title": "Focus on Belgium: Elixir d'Anvers, the golden-yellow nectar",
+    "url": "https://focusonbelgium.be/en/lifestyle/elixir-danvers-golden-yellow-nectar"
+   }
+  ]
+ },
  "Fernet Branca": {
   "history": "Fernet-Branca was formulated in Milan in 1845 by Bernardino Branca, a self-taught apothecary from Pallanza on Lake Maggiore. It was first promoted as a medicine against fever, worms and cholera. The origin of the word fernet is unclear. Early advertising credited a Swedish doctor named Fernet, a figure now regarded as invented, and another explanation points to the Milanese phrase fer net, meaning clean iron.\n\nIt is still made in Milan by Fratelli Branca Distillerie, which remains in the Branca family. Niccolò Branca has chaired the company since 1998. A second distillery opened in Buenos Aires in 1925, and Argentina is among its largest markets.\n\nThe company states that 27 herbs and spices are used and keeps the formula secret. Named ingredients include aloe, rhubarb, gentian, chamomile, cinchona, galangal, zedoary, linden, iris, saffron and myrrh. The liqueur is aged in oak for at least a year.",
   "curios": [
@@ -645,6 +1638,162 @@
    {
     "title": "Fratelli Branca Distillerie history, Difford's Guide",
     "url": "https://www.diffordsguide.com/producers/22/fratelli-branca-distillerie-srl/history"
+   }
+  ]
+ },
+ "Fernet Francisco": {
+  "history": "Fernet Francisco was launched in the Bay Area in April 2015 by Max Rudsten, who came from finance, and Ben Flajnik, known from the television series The Bachelor. The name is a tribute to San Francisco's long attachment to fernet. The two met at the Coachella festival and made trial batches in a backyard before bringing in the distiller Farid Dormishian of Falcon Spirits. The liqueur is distilled in Richmond, across the bay.\n\nRudsten is reported to have catalogued more than 50 herbs and botanicals during development. The final recipe uses 12, all sourced in the Bay Area, and the full list is secret. Rhubarb, chamomile, orange peel, bay leaf and mint have been named.\n\nAccording to Punch, a vapour-infused distillate is blended with organic grain spirit and a local grape brandy, then aged for a month. It is bottled at 40 percent alcohol and carries less sugar than most fernets.",
+  "curios": [
+   "During his backyard trials Rudsten drew on ingredients from about 15 countries and spent more on shipping than on the herbs themselves.",
+   "Farid Dormishian, a biochemist by training, began distilling in a basement with fruit from his family's orchard in Iran."
+  ],
+  "sources": [
+   {
+    "title": "San Francisco Invents Its Very Own Local Fernet - Punch",
+    "url": "https://punchdrink.com/articles/san-francisco-invents-its-very-own-local-fernet/"
+   },
+   {
+    "title": "'The Bachelor' Ben Flajnik + Partner Launch Fernet Francisco - 7x7",
+    "url": "https://www.7x7.com/the-bachelor-ben-flajnik-partner-launch-fernet-francisco-1787119196.html"
+   },
+   {
+    "title": "A Guide to the Best American Amaro - Punch",
+    "url": "https://punchdrink.com/articles/a-guide-to-the-best-american-amaro-fernet-aperitivo-liqueur/"
+   }
+  ]
+ },
+ "Fernet Leopold Highland Amaro": {
+  "history": "Fernet Leopold Highland Amaro is made by Leopold Bros., the Denver distillery of brothers Todd and Scott Leopold, who moved their business from Michigan to Colorado in the mid-2000s to concentrate on distilling. Punch dates the release to 2011 and calls it the first American-made fernet since Prohibition. Other writers give 2012, the year the first reviews appeared.\n\nAn early review traces the idea to conversations with the Atlanta bartender Greg Best of Holeman & Finch, who wondered aloud what an American fernet might be. Several years of development followed.\n\nThe recipe is partly disclosed. Published descriptions list three kinds of mint, three bittering botanicals and three floral ones, along with ginger, cocoa and vanilla, and reviewers count more than 20 botanicals in all, with bitter aloe and spearmint the most prominent. One account says it is rested in Chardonnay barrels. It is bottled at 40 percent alcohol.",
+  "curios": [
+   "Difford's Guide lists the liqueur at zero grams of residual sugar per litre, unusual for an amaro.",
+   "The distillery that makes it has its own malting floor and kiln, described by the company as the first at a Colorado distillery."
+  ],
+  "sources": [
+   {
+    "title": "Fernet Leopold Highland Amaro Review - Drink Spirits",
+    "url": "https://www.drinkspirits.com/?p=4599"
+   },
+   {
+    "title": "Fernet Leopold Highland Amaro - Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/4589/fernet-leopold-highland-amaro"
+   },
+   {
+    "title": "The Essential New-School Fernets - Punch",
+    "url": "https://punchdrink.com/articles/best-essential-new-school-fernet-amaro-faccia-brutto-rhine-hall/"
+   },
+   {
+    "title": "Story - Leopold Bros.",
+    "url": "https://www.leopoldbros.com/story"
+   }
+  ]
+ },
+ "Fernet Nardini": {
+  "history": "Fernet Nardini is the fernet of the Nardini distillery of Bassano del Grappa, a house far better known for grappa. Fernet is a strong, very bitter style of amaro associated above all with Milan, and Nardini's is one of several bitters the firm added to its range over two centuries. The year it was introduced is not recorded.\n\nThe company discloses little of the formula. It names Chinese rhubarb and gentian root and otherwise refers only to herbs and spices. Unlike the house grappas, the liqueur is built on neutral grain alcohol, in which the botanicals are infused. It is bottled at 40%, a normal strength for the style and well above the 24% of the Nardini aperitivo liqueurs.\n\nIt is made at Bassano, while most of the firm's grappa distilling now takes place at a second distillery at Monastier, near Treviso, bought in 1995.",
+  "curios": [
+   "The label carries the words Distilleria a Vapore, a reference to the steam distillation Nardini adopted for grappa in 1860, although the fernet itself is an infusion in grain spirit.",
+   "The house's grappa label is set so that the eye catches the last four letters of Bassano, sano, the Italian word for healthy."
+  ],
+  "sources": [
+   {
+    "title": "Nardini Fernet, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/4391/nardini-fernet"
+   },
+   {
+    "title": "Pure Spirits: Nardini Fernet, Galumbi",
+    "url": "https://www.galumbi.com/?p=4457"
+   },
+   {
+    "title": "Nardini Distillery history, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producers/642/nardini-distillery/history"
+   }
+  ]
+ },
+ "Fernet Stock": {
+  "history": "Fernet Stock has Italian roots and a Czech home. Lionello Stock, born in 1866, founded the distillery Camis & Stock in Trieste in 1884 and built it on brandy. After Austria-Hungary broke up and trade from Trieste grew difficult, he bought a distillery at Božkov, now part of Plzeň, in 1920. The first Fernet Stock was made there in 1927.\n\nThe plant was seized as Jewish property in 1939, returned briefly to Stock in 1947 and nationalised by the communist government in 1948. Stock of Trieste regained a majority in 1993, and in 2007 the Plzeň company was sold to an arm of Oaktree Capital Management. It still makes the liqueur at Božkov.\n\nThe recipe is secret and is said to use 14 herbs. Six are publicly known: gentian root, centaury, Roman chamomile, cinchona bark, orange peel and blessed thistle. They macerate for at least two months before the liquid is matured in vats.",
+  "curios": [
+   "The written recipe is reported to be kept by a notary in London, and five employees have to agree on the balance of the herbs.",
+   "During the Nazi occupation the Jewish master distiller Arnošt Müller was kept on at the plant because he was the only person who knew the recipe.",
+   "Czech slang names for the drink include coffin varnish and dead milkman's breath."
+  ],
+  "sources": [
+   {
+    "title": "Fernet Stock - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fernet_Stock"
+   },
+   {
+    "title": "Fernet Stock - Wikipedia (Czech)",
+    "url": "https://cs.wikipedia.org/wiki/Fernet_Stock"
+   }
+  ]
+ },
+ "Fernet Vittone": {
+  "history": "Fernet Vittone is an Italian fernet whose owners date it to 1842, three years before Fernet-Branca, and describe it as the oldest fernet in the world. The claim rests on the brand's own account of an 1842 trademark. The Oxford Companion to Spirits and Cocktails credits Branca with launching the category in 1845 while noting that Vittone has worked to substantiate its earlier date.\n\nThe brand now belongs to the Polini Group, a spirits producer founded in the late 1960s between Bergamo and Brescia, and is made at its plant in Paratico, in the province of Brescia.\n\nThe recipe is proprietary. The company states that it is an infusion of 40 herbs and spices, bottled at 40 percent alcohol, and it also sells a mint version, Menta Fernet Vittone.",
+  "curios": [
+   "The name fernet was once explained by a Swedish Doctor Fernet said to have lived for more than a century on his elixir, a figure the Oxford Companion treats as an invention of eighteenth century elixir sellers."
+  ],
+  "sources": [
+   {
+    "title": "The Original Fernet Vittone 1842 Enters National Sales Partnership with Blackheath Beverage Group - PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/the-original-fernet-vittone-1842-enters-national-sales-partnership-with-blackheath-beverage-group-264603801.html"
+   },
+   {
+    "title": "Fernet - The Oxford Companion to Spirits and Cocktails",
+    "url": "https://www.spiritsanddistilling.com/dictionary/acref-9780199311132-e-1085"
+   },
+   {
+    "title": "Polini Group - Bottle of Italy",
+    "url": "https://bottleofitaly.com/en/produttori/polini-group"
+   }
+  ]
+ },
+ "Fernet-Vallet Aperitivo": {
+  "history": "Fernet-Vallet is a Mexican fernet created by Henri Vallet, a French entrepreneur who arrived in Mexico in the 1860s, during the reign of Emperor Maximilian, and remained after the emperor was overthrown and executed. Working in downtown Mexico City, he became one of the capital's leading liqueur makers. The fernet is usually dated to 1882, although one importer puts the founding of the house at 1891. The brand is now marketed as Royal Vallet.\n\nIt is bottled at 35% alcohol. The disclosed botanicals are quassia wood, clove, cardamom, gentian root, cinnamon and spearmint, and the rest of the recipe is kept private. The ingredients are macerated in strong aguardiente from Veracruz, not distilled, and a small amount of sugar is added.\n\nSources disagree on the present site of production. Some place it in the state of Hidalgo, while the importer Skurnik names Texcoco, north-east of Mexico City.",
+  "curios": [
+   "The importer describes the production site as closer to a laboratory full of tanks than to a distillery, since nothing is distilled there.",
+   "A later stablemate, Granada-Vallet, is coloured with cochineal, a dye made from insects.",
+   "Mezcalistas lists Royal Vallet in its brand directory with the note that it is not a mezcal producer, because the bitters are so often served alongside mezcal and tequila."
+  ],
+  "sources": [
+   {
+    "title": "Royal Vallet: Mexican bitters (Mezcalistas)",
+    "url": "https://www.mezcalistas.com/?p=29907"
+   },
+   {
+    "title": "Vallet Amaro (Skurnik Wines & Spirits)",
+    "url": "https://www.skurnik.com/producer/vallet-amaro/"
+   },
+   {
+    "title": "Review: Fernet-Vallet and Amargo-Vallet Amari (Drinkhacker)",
+    "url": "https://www.drinkhacker.com/2013/08/22/review-fernet-vallet-amargo-vallet-liqueurs/"
+   },
+   {
+    "title": "Fernet-Vallet Liqueur (Difford's Guide)",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/7104/fernet-vallet"
+   }
+  ]
+ },
+ "Florio Fernet": {
+  "history": "Florio Fernet is a fernet-style bitter sold under the name of Cantine Florio, the Marsala house founded by Vincenzo Florio in 1833 on the seafront at Marsala, in western Sicily. It is a different product from the better known Amaro Florio, which the company makes from 13 herbs and ages in wood. Who devised the fernet, and when, is not recorded, and its recipe is not published.\n\nFlorio began as the first Italian-owned Marsala producer, set between the English firms of Woodhouse and Ingham-Whitaker, which it later absorbed. The family sold the business to Cinzano in the 1920s. It later passed to ILLVA Saronno, the group behind Disaronno, and is now part of its Duca di Salaparuta wine division.",
+  "curios": [
+   "Florio was the first Marsala house to put an Italian producer's name on its labels, which also cite royal warrants from the houses of Savoy, Belgium, Romania and Bavaria.",
+   "The cellars were badly damaged by Allied bombing in the Second World War, and their restoration was not finished until 1984."
+  ],
+  "sources": [
+   {
+    "title": "Cantine Florio, Wikipedia (Italian)",
+    "url": "https://it.wikipedia.org/wiki/Cantine_Florio"
+   },
+   {
+    "title": "Florio, DiWineTaste",
+    "url": "https://www.diwinetaste.com/dwt/en2007064.php"
+   },
+   {
+    "title": "Florio Fernet and Florio Amaro, Difford's Guide forum",
+    "url": "https://www.diffordsguide.com/forum/LkG24L"
+   },
+   {
+    "title": "La ricetta segreta di Vincenzo Florio, Balarm",
+    "url": "https://www.balarm.it/news/in-sicilia-abbiamo-un-bitter-sopraffino-ma-per-pochi-la-ricetta-segreta-di-vincenzo-florio-128141"
    }
   ]
  },
@@ -696,6 +1845,27 @@
    }
   ]
  },
+ "Galliano L’Aperitivo": {
+  "history": "Galliano L’Aperitivo is a red bitter added to the Galliano range and released in the United States on 29 May 2017. It was developed with the Italian bartender Ago Perrone. The parent liqueur dates from 1896, when the Tuscan distiller Arturo Vaccari created it and named it after Giuseppe Galliano, an Italian army officer of the First Italo-Ethiopian War. The brand now belongs to the Dutch firm Lucas Bols.\n\nThe bitter is made at the Maraschi e Quirici distillery near Turin. The brand gives a count of 50 ingredients and does not publish the full list. The core is Mediterranean citrus: orange, bitter orange, bergamot, chinotto, tangerine and grapefruit. A small share of the botanicals used in Galliano L’Autentico is added, including anise, juniper, cardamom, sandalwood, sage, lavender, peppermint, cinnamon and vanilla. The ingredients are macerated and rested for at least two weeks, then filtered and blended. It is bottled at 24 percent.",
+  "curios": [
+   "Difford's Guide lists the liqueur as a product of Italy that is processed in the Netherlands, home of its owner Lucas Bols.",
+   "The brand says 80 percent of the ingredients come from the Alpine north-west of Italy."
+  ],
+  "sources": [
+   {
+    "title": "Galliano Launches L’Aperitivo, Chilled Magazine",
+    "url": "https://chilledmagazine.com/?p=11941"
+   },
+   {
+    "title": "Galliano L'Aperitivo Bitter, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/6073/galliano-laperitivo"
+   },
+   {
+    "title": "Galliano (liqueur), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Galliano_(liqueur)"
+   }
+  ]
+ },
  "Gammel Dansk": {
   "history": "Gammel Dansk was developed by J.K. Asmund, factory manager and master blender at the Roskilde plant of De Danske Spritfabrikker (Danish Distillers). The plant was short of work, and Asmund offered to create a new product. The brand says more than 100 herbal substances were tried over about three years before the bitter went on sale in 1964. The name means Old Danish.\n\nThe brand is owned by the Norwegian group Arcus, which announced in 2014 that production would leave Denmark. It has been made in Norway since 2015, and the company says the recipe did not change.\n\nThe producer states that 29 herbs, spices and flowers are used and keeps the full list and proportions secret. Publicly named ingredients include rowan berries, angelica root, star anise, nutmeg, aniseed, ginger, laurel, gentian, Seville orange and cinnamon. The mixture rests in strong alcohol for three months before it is diluted to 38%.",
   "curios": [
@@ -718,6 +1888,54 @@
    }
   ]
  },
+ "Genepi Des Peres Chartreux": {
+  "history": "Génépi des Pères Chartreux is the Carthusian monks' version of génépi, the Alpine liqueur flavoured with small mountain wormwoods of the genus Artemisia. It is a recent addition to a very old house. The monks of the Grande Chartreuse are known for the green and yellow liqueurs that carry their name, and began producing a génépi in the 2000s as a side product. It is sold mostly in the region around the monastery.\n\nThe liqueur is bottled at 40 percent. As with Chartreuse, the recipe is secret, and the label gives only alcohol, sugar, water and plant substances. It is made under the monks' supervision at their distillery at Aiguenoire, which replaced the old site in Voiron in 2017 for safety reasons.\n\nSales, bottling and the running of the distillery are handled by Chartreuse Diffusion, a company set up in 1970 and based in Voiron. The monks also sell a second version labelled Intense.",
+  "curios": [
+   "Only two monks know the recipes, and they prepare the plant mixtures inside the monastery before the distillery receives them.",
+   "The monks' strongest product, the Élixir Végétal, is about 69 percent alcohol and is sold in small bottles cased in wood.",
+   "The order once made a white Chartreuse, produced from 1860 to 1880 and again from 1886 to 1903."
+  ],
+  "sources": [
+   {
+    "title": "Chartreuse (liqueur), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chartreuse_(liqueur)"
+   },
+   {
+    "title": "Génépi des Pères Chartreux, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/964/genepi-des-peres-chartreux"
+   },
+   {
+    "title": "Traditional Génépi of the Pères Chartreux, Chartreuse",
+    "url": "https://www.chartreuse.fr/?p=32968"
+   }
+  ]
+ },
+ "Golden Moon Amer Dit Picon": {
+  "history": "Amer dit Picon was made by Golden Moon Distillery in Golden, Colorado, a craft distillery founded in 2008 by Stephen Gould and Karen Knight. It was first released in July 2013 as an attempt at the strong orange bitter that Gaétan Picon began selling in Algeria in 1837. The name means, roughly, the bitter known as Picon.\n\nThe distillery said it had recreated Picon's original manufacturing processes and sourced the same kinds of ingredients he used in the 1830s. It did not publish a recipe. The style is built on bitter orange peel, cinchona bark and gentian root. It was bottled at 39 percent, the strength of the nineteenth century original and more than twice that of modern French Picon.\n\nGolden Moon closed after 16 years. Gould said the company could not service the debt from an expansion completed shortly before the pandemic, and an attempted sale fell through. The liqueur is no longer made.",
+  "curios": [
+   "Golden Moon ran a 1930s still built by Deroy Fils of Paris, which Gould valued because its inefficiency added character.",
+   "Gould was the first American to be named a Warden of the Gin Guild in London.",
+   "For a related amer, Gould said the only change from an 1851 formula was removing calamus root, which United States food rules do not allow."
+  ],
+  "sources": [
+   {
+    "title": "Golden Moon Amer dit Picon, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/4194/golden-moon-amer-dit-picon"
+   },
+   {
+    "title": "Distiller's Perspective: Antique Amer, Spirits & Distilling",
+    "url": "https://spiritsanddistilling.com/distillers-perspective-antique-amer"
+   },
+   {
+    "title": "Distiller Stephen Gould Blends Past With Present, 303 Magazine",
+    "url": "https://303magazine.com/2019/08/golden-moon-distillery-stephen-gould/"
+   },
+   {
+    "title": "Golden Moon Amer dit Picon, Let's Drink Scotch",
+    "url": "https://letsdrinkscotch.blogspot.com/2022/02/golden-moon-amer-dit-picon.html"
+   }
+  ]
+ },
  "Gran Classico": {
   "history": "Gran Classico follows a recipe for a Bitter of Turin that dates from the 1860s and was first sold in that city as Torino Gran Classico. In 1925 the formula was bought by E. Luginbühl, a small Swiss distillery near Bern, which went on making a version mostly for local drinkers.\n\nThe present bottling comes from Tempus Fugit Spirits of Petaluma, California. It owns the brand worldwide and says its version goes back to the original recipe.\n\nThe producer states that 25 aromatic herbs and roots are macerated, and names wormwood, gentian, bitter orange peel, rhubarb and hyssop. The rest are not disclosed. The liquid is then filtered, diluted and sweetened with sugar. No colouring is added, so the amber colour comes from the plants alone.",
   "curios": [
@@ -731,6 +1949,54 @@
    {
     "title": "Wikipedia: Gran Classico Bitter",
     "url": "https://en.wikipedia.org/wiki/Gran_Classico_Bitter"
+   }
+  ]
+ },
+ "Grand Poppy Amaro": {
+  "history": "Grand Poppy is made by Greenbar Distillery in downtown Los Angeles, the company founded in 2004 by the married couple Melkon Khosrovian and Litty Mathew. It is named for the California poppy, the state flower, which is its lead botanical. The idea came from spring hikes in the Santa Monica Mountains, the San Gabriels and Griffith Park, and the recipe took about four years to settle, partly because batches were hard to keep consistent.\n\nThe disclosed ingredients, all certified organic, include the whole poppy plant, bearberry, California bay leaf, pink peppercorn, orange, lemon, grapefruit, dandelion, artichoke and gentian. The citrus is bought from farms within about 100 miles.\n\nProduction can take up to three months. The botanicals are infused in a spirit made from molasses, which is then redistilled and infused a second time, a sequence the makers compare to absinthe production. It is bottled at about 20% alcohol.",
+  "curios": [
+   "The founders first planned a sweet flower liqueur, like their hibiscus and jasmine bottlings, and changed course only when the poppy turned out to be intensely bitter.",
+   "Greenbar says it plants one tree for every bottle sold, and Khosrovian claims that one cocktail made with its spirits leaves the drinker carbon negative for the day.",
+   "Khosrovian designed the label himself, a black ground with an orange poppy and yellow ring intended to recall a 1920s film poster."
+  ],
+  "sources": [
+   {
+    "title": "Grand Poppy: A Sip of the Golden State (PBS SoCal)",
+    "url": "https://www.pbssocal.org/food/grand-poppy-a-sip-of-the-golden-state"
+   },
+   {
+    "title": "Poppy liqueur (The Dinner Party Download)",
+    "url": "https://www.dinnerpartydownload.org/poppy-liquer"
+   },
+   {
+    "title": "Greenbar Distillery profile (Beverly Press)",
+    "url": "https://beverlypress.com/2018/09/52576/"
+   }
+  ]
+ },
+ "Hooghoudt Authentieke Beerenburg": {
+  "history": "Hooghoudt was founded in Groningen in 1888 by Hero Jan Hooghoudt, a former baker, and his wife Grietje, who began with liqueurs in a cellar on the Oosterstraat. Hero Jan died in 1898 and Grietje ran the firm alone for decades, distilling its first jenever in 1920.\n\nBeerenburg came late to the house. The company's timeline records its first herbal bitter in 1973, sold as Kalmoes Beerenburg and at first labelled Beerenburger. Kalmoes is Dutch for calamus, the root the company credits for the drink's mildness. Hooghoudt states that 77 herbs are used. It names calamus, bay leaf and gentian root, with orange and lemon extract, steeped for three weeks. The bottling is 30 percent.\n\nThe family sold the business to the French group La Martiniquaise in May 2025. The Groningen distillery was then scheduled to close at the end of that year, with production moving to Ghent in Belgium.",
+  "curios": [
+   "The company says its half-om-half liqueur came about by accident in its first years.",
+   "Hooghoudt claims to have been the first Dutch distillery to advertise on television, in 1968.",
+   "A copper still installed in 2014 was christened Grietje after the co-founder."
+  ],
+  "sources": [
+   {
+    "title": "Historie, Hooghoudt",
+    "url": "https://hooghoudt.nl/historie/"
+   },
+   {
+    "title": "Kalmoes Beerenburg, Hooghoudt",
+    "url": "https://hooghoudt.nl/product/kalmoes-beerenburg/"
+   },
+   {
+    "title": "Hooghoudt (distillery), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hooghoudt_distillery"
+   },
+   {
+    "title": "Dikke tranen nu Gronings familiebedrijf Hooghoudt in Franse handen komt, NOS",
+    "url": "https://nos.nl/artikel/2566262-dikke-tranen-nu-gronings-familiebedrijf-hooghoudt-in-franse-handen-komt"
    }
   ]
  },
@@ -796,6 +2062,267 @@
    }
   ]
  },
+ "Jägermeister Manifest": {
+  "history": "Manifest is the premium, oak-aged member of the Jägermeister family, launched in March 2017 by Mast-Jägermeister of Wolfenbüttel in Lower Saxony. The company presents it as the first super-premium herbal liqueur. In its first year it was released in limited amounts to high-end bars and restaurants.\n\nIt starts from the original 1934 recipe of 56 botanicals, which Curt Mast devised after taking over his father's vinegar and wine business. The standard liqueur is built from four macerates. Manifest adds a fifth, extracted with a wheat distillate that has spent 15 months in small toasted oak barrels, along with additional botanicals that the company does not name. Mast-Jägermeister says the result holds more than twice the botanical content of the original.\n\nThe blend is matured again in large oak casks and bottled at 38%, against 35% for the standard liqueur. The full recipe remains secret.",
+  "curios": [
+   "Unlike the original, which the brand urges drinkers to serve ice cold, Manifest is meant to be drunk without deep chilling.",
+   "The stag with a glowing cross on the label refers to Saints Hubert and Eustace, patrons of hunters, and the verse around it comes from a poem by Oskar von Riesenthal, who is not credited.",
+   "In 1973 Jägermeister made Eintracht Braunschweig the first Bundesliga club to wear a sponsor's logo on its shirt."
+  ],
+  "sources": [
+   {
+    "title": "Mast-Jägermeister: Jägermeister Manifest",
+    "url": "https://www.mast-jaegermeister.de/en/products/jaegermeister-manifest/"
+   },
+   {
+    "title": "Morning Advertiser: Jägermeister premiumises with Manifest",
+    "url": "https://www.morningadvertiser.co.uk/Article/2017/03/02/Jaegermeister-premiumises-with-Manifest"
+   },
+   {
+    "title": "Jägermeister (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/J%C3%A4germeister"
+   }
+  ]
+ },
+ "Killepitsch": {
+  "history": "Killepitsch is a herbal liqueur from Düsseldorf made by the Busch family, who have produced spirits since 1858. Peter Busch and his wife Johanna opened a wine, spirits and spice shop in the old town in 1910, and later generations added a distillery. The liqueur itself was first poured in 1955, when the family opened the small bar Et Kabüffke on Flinger Straße.\n\nThe company traces the name to a wartime air-raid shelter, where Willi Busch and the Düsseldorf playwright Hans Müller-Schlösser are said to have joked about being killed and agreed that, if they survived, Busch would make a drink called Killepitsch.\n\nLikörfabrik Peter Busch is now run by the fourth and fifth generations. The recipe is a family secret, and the firm says only that it uses 98 herbs, berries and fruits. The liqueur is bottled at 42% and is blended, not distilled, after the premix has rested for months in steel tanks.",
+  "curios": [
+   "Et Kabüffke still serves the liqueur to passers-by through a small window onto the street.",
+   "Since 2005 it has been made in a 27 metre glass cube in Düsseldorf's Medienhafen, built so that production on the upper floors can be watched from outside.",
+   "After bombs destroyed the family shop in 1943, the Busches kept going across the street with a rationed wartime spirit they called Schabäuke."
+  ],
+  "sources": [
+   {
+    "title": "Killepitsch (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Killepitsch"
+   },
+   {
+    "title": "Killepitsch: About us",
+    "url": "https://killepitsch.de/en/about-us/"
+   },
+   {
+    "title": "Killepitsch: Die gläserne Fabrik",
+    "url": "https://www.killepitsch.de/die-glaeserne-fabrik/"
+   }
+  ]
+ },
+ "Kuemmerling": {
+  "history": "Kuemmerling is a German semi-bitter herbal liqueur named after its creator, Hugo Kuemmerling, who began experimenting with herbal spirits in 1921 in Deesbach, a village in the Thuringian Forest. The recipe still in use was settled in 1938, and the company itself was founded in 1945. In 1949 it moved to Coburg in Bavaria, where Kuemmerling's son-in-law Johannes Persch built up industrial production and marketing in the 1950s.\n\nFrom 1963 the liqueur was made at Bodenheim near Mainz. The family sold the business to Allied Domecq in 2001. It passed to Fortune Brands in 2005, and in 2010 to Henkell, the sparkling wine house of the Oetker group, which moved production to Wiesbaden in 2018.\n\nIt is bottled at 35% and is best known in 2 cl miniature bottles. The recipe is not published.",
+  "curios": [
+   "The spot where the company was founded now lies under the water of the Leibis-Lichte reservoir in Thuringia, and a memorial stone marks it.",
+   "The Bodenheim plant was reported to fill about one million 2 cl miniatures a day.",
+   "In 2000 Kuemmerling was Germany's fourth-largest spirits brand and its second-largest bitter."
+  ],
+  "sources": [
+   {
+    "title": "Kuemmerling (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Kuemmerling"
+   },
+   {
+    "title": "Kuemmerling (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kuemmerling"
+   }
+  ]
+ },
+ "L.N.Mattei Cap Corse Blanc Aperitif": {
+  "history": "Cap Corse Mattei is the best known aperitif of Corsica. It takes its name from the peninsula at the northern tip of the island, where its creator Louis-Napoléon Mattei was born in 1849, at Ersa, into a family of sailors. He opened a shop in Bastia in his twenties and founded his distilling business in 1872, starting with a liqueur made from the local citron. The importer gives 1872 as the year of the aperitif as well, while a history of the firm reported in the Corsican press puts the launch of Cap Corse in 1894.\n\nThe Blanc is a pale quinquina. Its base is entirely mistelle, grape juice whose fermentation is stopped with spirit, from Vermentinu and Muscat à Petits Grains. It is flavoured with cinchona bark, spices and local cédrat, and bottled at 17 percent. The full recipe is not published.\n\nMaceration, ageing and bottling are done in house in Bastia. The owners of the Corsican brewery Pietra are now shareholders.",
+  "curios": [
+   "Mattei is said to have learned about cinchona bark on a voyage to the Caribbean and brought it home to blend with local wine.",
+   "Cédrat, the citron used in the Blanc, is a thick-skinned ancestor of the lemon, and Mattei's first product was a liqueur made from it.",
+   "The company's old shop on Place Saint-Nicolas in Bastia is a listed historic monument."
+  ],
+  "sources": [
+   {
+    "title": "Mattei Cap Corse Blanc Quinquina, Haus Alpenz",
+    "url": "https://alpenz.com/product-cap_corse_blanc.html"
+   },
+   {
+    "title": "L.N. Mattei, Haus Alpenz",
+    "url": "https://alpenz.com/producer-mattei.html"
+   },
+   {
+    "title": "L.N. Mattei : 150 ans d'histoire, Corse Net Infos",
+    "url": "https://www.corsenetinfos.corsica/L-N-Mattei-150-ans-d-histoire-a-decouvrir-dans-un-livre-signe-Dominique-Mattei_a68051.html"
+   },
+   {
+    "title": "Mattei Cap Corse, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producers/1747/mattei-cap-corse"
+   }
+  ]
+ },
+ "Lazzaroni Fernet Amaro": {
+  "history": "Lazzaroni Fernet is the fernet-style bitter in the liqueur range of Paolo Lazzaroni & Figli, the Saronno family company known mainly for Amaretto Lazzaroni 1851. It is a separate product from the house's Amaro Lazzaroni and considerably stronger, bottled at 40% alcohol against 25% for the amaro.\n\nWhen and by whom it was first made is not recorded. The family's liqueur business goes back to the mid nineteenth century, when Paolo Lazzaroni began making liqueurs and mostarda while his brother Davide kept up the amaretti bakery in Saronno. The liqueur company today remains in the hands of the Lazzaroni family and sells in more than 58 countries.\n\nThe recipe is undisclosed. The American importer, Laird & Company, describes it only as a prolonged infusion of aromatic herbs and spices.",
+  "curios": [
+   "The house's amaretto is made in an unusual way, by steeping actual amaretti biscuits in alcohol and then filtering the infusion.",
+   "The family's old recipes and papers are kept by a historical archive association named after Mario Lazzaroni, based at the cloister in Saronno."
+  ],
+  "sources": [
+   {
+    "title": "Lazzaroni Fernet, Laird & Company",
+    "url": "https://www.lairdandcompany.com/products/lazzaroni-fernet"
+   },
+   {
+    "title": "Lazzaroni, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lazzaroni"
+   },
+   {
+    "title": "Saronno riconquista i propri amaretti, VareseNews",
+    "url": "https://www.varesenews.it/2009/07/saronno-riconquista-i-propri-amaretti/172809/"
+   },
+   {
+    "title": "Lazzaroni producer page, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en/pages/produttore-lazzaroni"
+   }
+  ]
+ },
+ "Leopold Bros Aperitivo": {
+  "history": "Leopold Bros Aperitivo is a red bitter made in Denver, Colorado, by the distillery of brothers Todd and Scott Leopold. It came out in 2015 and has since been renamed Aperitivo Classico, with new packaging. The distributor describes it as the first commercially produced American red bitter since Prohibition.\n\nThe base spirit is distilled from potatoes, wheat and barley malted on the distillery's own floor. Grapefruit and coriander are distilled separately and blended into that base, and the other botanicals are then macerated in it. Gentian root supplies most of the bitterness. Other named ingredients are petite wormwood, hyssop, genepì and sarsaparilla, the last chosen as an American touch. The liqueur is sweetened with cane sugar, coloured with cochineal and bottled at 24 percent. A complete recipe is not published.\n\nTodd Leopold is the distiller. The American Distilling Institute named the company Distillery of the Year in 2015.",
+  "curios": [
+   "The base spirit is reduced in strength before maceration because that helps keep the cochineal colour vivid.",
+   "Leopold Bros began in 1999 as a brewpub in a converted brake factory in Ann Arbor, Michigan, and stopped brewing when it moved to Denver.",
+   "Its Denver site has the largest traditional floor malting room of any distillery in the United States."
+  ],
+  "sources": [
+   {
+    "title": "Aperitivo Classico Liqueur, Leopold Bros, Skurnik Wines",
+    "url": "https://www.skurnik.com/sku/aperitivo-classico-liqueur-leopold-bros-2/"
+   },
+   {
+    "title": "Leopold Bros. Aperitivo: Perfectly Bitter, 5280",
+    "url": "https://5280.com/2015/07/leopold-bros-aperitivoperfectly-bitter/"
+   },
+   {
+    "title": "Leopold Bros., Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leopold_Bros."
+   },
+   {
+    "title": "Now You Can Put Bugs in Your Negroni, Just Like the Old Days, VinePair",
+    "url": "https://vinepair.com/articles/now-you-can-put-bugs-in-your-negroni-just-like-the-old-days"
+   }
+  ]
+ },
+ "Letherbee Besk": {
+  "history": "Bësk is made by Letherbee Distillers in Chicago and began as a bartender's project. Robby Haynes, then managing The Violet Hour in Wicker Park, worked out his own version of malört, the wormwood spirit that Swedish immigrants brought to the city, and poured it at the bar. Letherbee started producing it commercially in 2013 under the name R. Franklin's Original Recipe Malört.\n\nThe name did not last. The Carl Jeppson Company, maker of Jeppson's Malört, claimed the word as a trademark, and by March 2014 Letherbee had relabelled the bottle Bësk, after bäsk, the Swedish term for wormwood-flavoured spirit. The word means bitter, and Letherbee treats it as a category, not a brand.\n\nThe ingredients are disclosed: wormwood, gentian root, grapefruit peel, juniper, star anise and elderflower. It is bottled at 100 proof.",
+  "curios": [
+   "R. Franklin was the bar name of Robert Franklin Haynes, the bartender who wrote the recipe.",
+   "Jeppson's secured its trademark on Malört on 3 November 2015, after other distillers had already renamed their versions.",
+   "Malört, the Swedish word for wormwood, literally means moth herb."
+  ],
+  "sources": [
+   {
+    "title": "Bësk, Letherbee Distillers",
+    "url": "https://www.letherbee.com/besk"
+   },
+   {
+    "title": "Letherbee's Malört Is Now Bësk, Chicagoist",
+    "url": "https://www.chicagoist.com/2014/03/20/letherbees_malort_is_now_besk.php"
+   },
+   {
+    "title": "Violet Hour and Leatherbee Make a Better Malört, The Chuck Cowdery Blog",
+    "url": "https://chuckcowdery.blogspot.com/2013/01/violet-hour-and-leatherbee-make-better.html"
+   },
+   {
+    "title": "Jeppson's Malört, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Malort"
+   }
+  ]
+ },
+ "Letherbee Fernet": {
+  "history": "Letherbee Fernet is made in Chicago by Letherbee Distillers, the company of Brenton Engel, a bartender who first earned a local following for homemade moonshine. He went legal with a gin produced in the Ravenswood neighbourhood, which reached the market in spring 2012. The distillery has no outside investors and is staffed largely by bartenders.\n\nThe fernet followed in 2014 and reached shops that July. Letherbee credits the recipe chiefly to Nathan Ozug. It quickly became a fixture behind Chicago bars, where Punch compared its local standing to that of Malört.\n\nThe recipe is partly disclosed. Saffron leads, with rhubarb root and myrrh gum behind it and spearmint and eucalyptus supplying the menthol. Liquorice, fennel, cardamom, wormwood, gentian and aloe are also named. It is bottled at 35 percent alcohol, which the distillery says was a deliberate step down from the usual 40.",
+  "curios": [
+   "Engel taught himself to distil and once built a still out of plumbing parts.",
+   "He has said he moved to Chicago for school and stayed for his punk band.",
+   "The fernet won a Good Food Award in 2022."
+  ],
+  "sources": [
+   {
+    "title": "Fernet - Letherbee Distillers",
+    "url": "https://www.letherbee.com/fernet"
+   },
+   {
+    "title": "Letherbee gin debuts - Time Out Chicago",
+    "url": "https://www.timeout.com/chicago/food-drink/letherbee-gin-debuts"
+   },
+   {
+    "title": "Spotlight: Letherbee - LVL3",
+    "url": "https://lvl3official.com/spotlight-letherbee/"
+   },
+   {
+    "title": "The Essential New-School Fernets - Punch",
+    "url": "https://punchdrink.com/articles/best-essential-new-school-fernet-amaro-faccia-brutto-rhine-hall/"
+   }
+  ]
+ },
+ "Lillet Aperitif Rouge": {
+  "history": "Lillet Rouge dates from 1962, ninety years after the brothers Paul and Raymond Lillet set up their wine and spirits house at Podensac, south of Bordeaux, in 1872. The firm's fame rested on the white Kina Lillet of 1887. The red was devised by Pierre Lillet, Raymond's grandson, with the United States in mind, where red wine was gaining ground. The suggestion is credited to Michael Dreyfus, an American merchant who was among the first to import Lillet.\n\nLike the rest of the range it is roughly 85 percent Bordeaux wine and 15 percent fruit liqueurs made by macerating mostly citrus peel, with cinchona bark supplying quinine. The wine here is Merlot, with Cabernet Sauvignon also cited. The blend rests about a year in oak. It was reformulated between 1990 and 1993 with better base wines.\n\nLillet has belonged to Pernod Ricard since 2008 and is still made at Podensac.",
+  "curios": [
+   "The bitter green oranges used in the Lillet liqueurs are sourced from Haiti, the sweet ones from Spain and Morocco.",
+   "The idea of making aperitifs in Bordeaux is credited to Father Kermann, a doctor who had lived in Brazil.",
+   "The word Kina, from quinquina, was dropped from the Lillet name in the 1970s because so many rival aperitifs used it."
+  ],
+  "sources": [
+   {
+    "title": "Lillet - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lillet"
+   },
+   {
+    "title": "Lillet Rouge - Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/285/lillet-rouge"
+   },
+   {
+    "title": "Lillet: a guide - VinePair",
+    "url": "https://vinepair.com/articles/ntk-lillet-liqueur-guide/"
+   }
+  ]
+ },
+ "Lo-Fi Gentian Amaro": {
+  "history": "Lo-Fi Aperitifs was launched in 2016 as a joint venture between E. & J. Gallo, the California wine company, and Quaker City Mercantile, the Philadelphia agency run by Steven Grasse, who earlier developed Hendrick's Gin and Sailor Jerry rum. The bartender Claire Sprouse helped develop the products and acted as the brand's spokesperson. The range opened with a dry vermouth, a sweet vermouth and this Gentian Amaro.\n\nThe brand is based in Napa, where the bottles are filled at William Hill Estate Winery. The amaro is wine based: California white wine fortified with neutral grape spirit to 17.5% alcohol.\n\nThe recipe is openly stated. The ingredients named are gentian root, cinchona bark, anise, hibiscus, grapefruit, ginger, orange oil and bois de rose. The name is explained as a reference to whole ingredients and simple methods, and it also reflects the company's ties to music.",
+  "curios": [
+   "The ingredients are printed on the front of the bottle, a deliberate break from the secret recipes usual in the category.",
+   "Charlie Hall, drummer of the band The War on Drugs, has curated the brand's Spotify station.",
+   "Napa was chosen as the production site over both Philadelphia and Gallo's headquarters in the Central Valley."
+  ],
+  "sources": [
+   {
+    "title": "Lo-Fi Aperitifs vermouth (VinePair)",
+    "url": "https://vinepair.com/wine-blog/lo-fi-aperitifs-vermouth/"
+   },
+   {
+    "title": "True Fidelity (North Bay Bohemian)",
+    "url": "https://bohemian.com/?p=242570"
+   },
+   {
+    "title": "Review: Lo-Fi Aperitifs Vermouth and Amaro, Complete Lineup (Drinkhacker)",
+    "url": "https://www.drinkhacker.com/2024/04/12/review-lo-fi-aperitifs-vermouth-and-amaro-complete-lineup/"
+   }
+  ]
+ },
+ "Lucano Anniversario Amaro": {
+  "history": "Lucano Anniversario is a stronger special edition of Amaro Lucano, released to mark 120 years of the company. The original was created in 1894 by Pasquale Vena, a confectioner who experimented with herbal infusions in the back room of his biscuit bakery at Pisticci, in Basilicata. Lucania is the old name of that region, and the amaro is named after it.\n\nThe company says the Anniversario was developed from an old recipe of the founder. It is bottled at 34% alcohol, against 28% for the standard amaro, and uses more than 30 herbs. The recipe is secret, but wormwood, gentian and holy thistle are named, and the producer says the higher strength was chosen to bring out those bitter notes.\n\nThe firm, Lucano 1894, is still owned by the Vena family. The founder's grandson, also called Pasquale Vena, runs it with the fourth generation from a plant at Pisticci Scalo, opened in 1965.",
+  "curios": [
+   "As a teenager Pasquale Vena went to Naples with his brothers, who meant to sail for America, but he stayed behind to work in a pastry shop.",
+   "The Lucano label has always shown women in the traditional dress of Pisticci carrying baskets of freshly picked herbs.",
+   "After the Second World War the founder's son Giuseppe sold the amaro around Italy from a small van, when output was about 3,000 bottles a year."
+  ],
+  "sources": [
+   {
+    "title": "Lucano Anniversario Amaro, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/5858/lucano-anniversario-amaro"
+   },
+   {
+    "title": "Lucano history, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producer/1240/lucano/history"
+   },
+   {
+    "title": "Lucano Anniversario Amaro, Kobrand",
+    "url": "https://www.kobrandwineandspirits.com/product/lucano_anniversario_amaro/"
+   },
+   {
+    "title": "Amaro Lucano, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amaro_Lucano"
+   }
+  ]
+ },
  "Luxardo Amaro Abano": {
   "history": "Amaro Abano has been made by Luxardo since 1952. It is named after Abano Terme, a spa town of Roman origin in the Euganean Hills of the Veneto, close to the company's distillery at Torreglia near Padua. The label shows the baths as they looked around 1600.\n\nLuxardo was founded in 1821 in Zara, now Zadar in Croatia, by Girolamo Luxardo, and is best known for maraschino. The Zara distillery was destroyed by bombing in 1943, and the family rebuilt the business in the Padua area after the war. It remains family owned, and Abano was among the products created in the new home.\n\nThe recipe is only partly disclosed. Luxardo describes an infusion of wild herbs with cardamom, cinnamon and bitter orange peel. Difford's Guide adds condurango and cinchona, steeped in neutral alcohol and sweetened with sugar. It is bottled at 30%.",
   "curios": [
@@ -813,6 +2340,52 @@
    {
     "title": "Wikipedia: Girolamo Luxardo",
     "url": "https://en.wikipedia.org/wiki/Girolamo_Luxardo"
+   }
+  ]
+ },
+ "Luxardo Aperitivo": {
+  "history": "Luxardo Aperitivo is the low-strength spritz liqueur from Girolamo Luxardo of Torreglia, near Padua. It is a modern addition to the range of a house founded in 1821, and its listed awards begin in 2014.\n\nThe company describes it as an infusion of herbs, roots and several kinds of citrus fruit and does not publish the recipe. It is sold at 11 percent alcohol, with a 15 percent version in some markets.\n\nLuxardo began in Zara, on the Dalmatian coast, where Girolamo Luxardo and his wife Maria Canevari started making maraschino. The Zara distillery was destroyed by bombing in 1943 and 1944 and several family members were killed. Giorgio Luxardo rebuilt the business at Torreglia in 1946. The firm is still family owned.",
+  "curios": [
+   "For its 200th anniversary in 2021 Luxardo put the Aperitivo into a canned spritz for the United States."
+  ],
+  "sources": [
+   {
+    "title": "Aperitivo, Luxardo",
+    "url": "https://www.luxardo.it/en/products/liqueurs/aperitivo/"
+   },
+   {
+    "title": "Luxardo Aperitivo, Difford's Guide",
+    "url": "https://diffordsguide.com/beer-wine-spirits/6610/luxardo-aperitivo"
+   },
+   {
+    "title": "Things You Should Know About Luxardo, VinePair",
+    "url": "https://vinepair.com/articles/ntk-luxardo/"
+   }
+  ]
+ },
+ "Luxardo Bitter": {
+  "history": "Luxardo Bitter, also sold as Bitter Rosso, is the red aperitivo bitter of Girolamo Luxardo, the family distillery founded in Zara in 1821 and rebuilt at Torreglia, near Padua, after the Second World War. Accounts of its age differ. The American importer says it was first made in 1885, while Difford's Guide reports that the product was launched in Italy in the 1990s. It reached the United Kingdom only in 2024.\n\nThe company says bitter herbs, aromatic plants and citrus fruits are each infused separately in water and alcohol, then blended to a family recipe, filtered and bottled at 25 percent. It names gentian and wormwood as the leading flavours. Trade descriptions add sweet and bitter orange, rhubarb, mint, marjoram and thyme. The full recipe is not published.",
+  "curios": [
+   "The red comes from the colouring E122, not from cochineal, and the company labels the liqueur vegan friendly and kosher certified.",
+   "In 2019 Luxardo released a colourless companion, Bitter Bianco.",
+   "One serve the company suggests is a Shakerato, the bitter shaken hard on its own with ice and strained into a stemmed glass."
+  ],
+  "sources": [
+   {
+    "title": "Bitter, Luxardo",
+    "url": "https://www.luxardo.it/en/liqueurs-and-distillates/bitter/"
+   },
+   {
+    "title": "Luxardo Bitter Rosso, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/5840/luxardo-bitter-liqueur"
+   },
+   {
+    "title": "Luxardo Bitter, Hotaling & Co.",
+    "url": "https://www.hotalingandco.com/portfolio/luxardo/luxardo-bitter"
+   },
+   {
+    "title": "Things You Should Know About Luxardo, VinePair",
+    "url": "https://vinepair.com/articles/ntk-luxardo/"
    }
   ]
  },
@@ -834,6 +2407,140 @@
    {
     "title": "Tales of the Cocktail: The Scoop on Luxardo's New Herbal Liqueur",
     "url": "https://talesofthecocktail.org/luxardo-bitter-bianco/"
+   }
+  ]
+ },
+ "Luxardo Fernet Amaro": {
+  "history": "Luxardo says it has made its fernet since 1889, which places the recipe in the firm's years at Zara, the Dalmatian port now called Zadar in Croatia. Girolamo Luxardo and his wife Maria Canevari settled there in 1817, and her homemade maraschino led to the distillery he opened in 1821.\n\nThe Zara distillery was destroyed by bombing in 1943 and 1944 and several members of the family were killed. Giorgio Luxardo, the one survivor of his generation, restarted the business at Torreglia near Padua in 1946. The family still controls the company and makes the fernet there.\n\nThe full recipe is not published. Luxardo describes a long infusion of herbs and spices and names liquorice, cardamom, gentian and saffron among them. It is bottled at 40 percent alcohol.",
+  "curios": [
+   "Giorgio Luxardo is said to have left Zara with a single cherry sapling, and a colleague who had saved the company recipe book helped him rebuild the range.",
+   "The dove on Luxardo labels recalls the carrier pigeons that Girolamo Luxardo reportedly used to send orders home to his wife.",
+   "The company lists its fernet as kosher certified and suitable for vegans."
+  ],
+  "sources": [
+   {
+    "title": "Fernet - Luxardo",
+    "url": "https://www.luxardo.it/liqueurs/fernet/"
+   },
+   {
+    "title": "Luxardo Fernet Amaro - Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/6609/luxardo-fernet-amaro"
+   },
+   {
+    "title": "Things You Should Know About Luxardo - VinePair",
+    "url": "https://vinepair.com/articles/ntk-luxardo/"
+   },
+   {
+    "title": "Girolamo Luxardo - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Girolamo_Luxardo"
+   }
+  ]
+ },
+ "Maraska Pelinkovac": {
+  "history": "Maraska is the Zadar distillery best known for maraschino. It was formed after the Second World War, when Yugoslavia nationalised what remained of the city's historic liqueur houses, including Drioli, Luxardo and Vlahov, and merged them into one state enterprise set up in the former Luxardo premises. Allied bombing in 1943 and 1944 had destroyed most of the town. The firm became a joint-stock company in 1993 and was bought by the Stanić Group in 2022.\n\nPelinkovac, a wormwood liqueur, is credited to Franjo Pokorny of Zagreb, and Maraska's bottling is the Dalmatian counterpart to Badel's. A writer who visited the distillery in 2017 was told it was then the company's best seller, ahead of the cherry liqueurs it is known for abroad.\n\nThe company keeps its methods to itself, but an account of that visit gives seven herbs. Wormwood leads, followed by fennel, sage and mint. It is bottled at 28 percent.",
+  "curios": [
+   "Maraska's cherry orchard at Zemunik Donji, with about 100,000 trees, was planted on a former minefield.",
+   "Badel's pelinkovac is said to dominate in central Croatia and Slavonia, while Maraska's leads in Dalmatia.",
+   "Romano Vlahov, one of the Zadar houses folded into Maraska, was known for its own bitter, Vlahovac, from 1861."
+  ],
+  "sources": [
+   {
+    "title": "Maraska, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Maraska"
+   },
+   {
+    "title": "Maraska distillery visit, Food Perestroika",
+    "url": "https://foodperestroika.com/?p=27690"
+   },
+   {
+    "title": "Pelinkovac, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pelinkovac"
+   }
+  ]
+ },
+ "Martini Bitter": {
+  "history": "Martini Bitter is the red bitter aperitif of Martini & Rossi, the Piedmontese vermouth house based at Pessione near Turin. The company dates it to 1872, nine years after the firm took the Martini name, and attributes the recipe to Luigi Rossi, the partner who also wrote the formula for Martini Rosso.\n\nIt has come and gone from the range. A version was sold in the 1990s, and in March 2014 the bitter was brought back for the company's 150th anniversary, at first only for London bars for three months. The botanicals named then were sweet oranges and limes, Italian artemisia, Chinese rhubarb, gentian and Bulgarian roses, chosen by the house herbalist Ivano Tonutti. The full recipe is not published.\n\nA Riserva Speciale Bitter at 28.5 percent, described as inspired by the 1872 recipe, followed in July 2017. Martini & Rossi has been part of Bacardi since 1992.",
+  "curios": [
+   "The Riserva Speciale version keeps carmine from the cochineal insect as its colouring, as in the original recipe, a practice most Italian red bitters have dropped.",
+   "Ivano Tonutti, who selects the botanicals for Martini, is also the herbalist behind Bombay Sapphire gin."
+  ],
+  "sources": [
+   {
+    "title": "Martini Bitter - Martini",
+    "url": "https://www.martini.com/products/martini-bitter/"
+   },
+   {
+    "title": "Martini relaunches Martini Bitter - Drinks International",
+    "url": "https://drinksint.com/news/fullstory.php/aid/4351/Martini_relaunches_Martini_Bitter.html"
+   },
+   {
+    "title": "Martini Riserva Speciale Bitter - Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/6123/martini-riserva-speciale-bitter"
+   },
+   {
+    "title": "Martini (vermouth) - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Martini_(vermouth)"
+   }
+  ]
+ },
+ "Martini Riserva Speciale Rubino": {
+  "history": "Riserva Speciale Rubino was launched in June 2015 together with a paler sibling, Ambrato, as Martini & Rossi's entry into the Vermouth di Torino category. The names refer to the colours, ruby and amber. It comes from the company's plant at Pessione, near Turin, and Martini & Rossi belongs to Bacardi.\n\nThe company says the wines were chosen by its master blender Beppe Musso and include small parcels of Langhe DOC Nebbiolo. The house herbalist Ivano Tonutti put together a blend of three kinds of artemisia grown around Pancalieri in Piedmont, supplied through the local herb growers' cooperative. Two further botanicals are disclosed, Italian holy thistle and red sandalwood from Central Africa. The rest of the recipe is not published.\n\nThe botanical extracts rest for more than two months in a small oak vat of the type called a Piemontese tino before blending. It is bottled at 18 percent, stronger than Martini Rosso.",
+  "curios": [
+   "The same tino cask was later used to rest Martini's Riserva Speciale Bitter, released in 2017.",
+   "In its launch material the company claimed that the House of Savoy was the first to protect the term Vermouth di Torino."
+  ],
+  "sources": [
+   {
+    "title": "Martini launches new crafted style of Vermouth di Torino - Bacardi Limited",
+    "url": "https://news.bacardilimited.com/p/4816/martinir-launches-new-crafted-style-of-vermouth-di-torino"
+   },
+   {
+    "title": "Martini Riserva Speciale Rubino Vermouth di Torino - Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/5111/martini-riserva-speciale-rubino"
+   },
+   {
+    "title": "Martini Riserva Speciale Bitter - Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/6123/martini-riserva-speciale-bitter"
+   }
+  ]
+ },
+ "Martini Rosso": {
+  "history": "Martini Rosso is the founding product of Martini & Rossi. The business began in Turin in 1847 as the distillery of Michel, Re, Agnelli and Baudino, which later hired Alessandro Martini and Teofilo Sola. In 1863 the two took it over as Martini, Sola e Compagnia and brought in Luigi Rossi, whose formula became the red vermouth. A year later the firm moved to Pessione, a hamlet beside the Turin to Genoa railway, where the plant still stands. The Sola family sold out in 1879 and the name became Martini & Rossi.\n\nThe recipe is not published. The vermouth is made from wine, botanicals, sugar and alcohol and is bottled at 15 percent.\n\nExports started early, with crates reaching New York in 1867 and a subsidiary and plant opening in Buenos Aires in 1883. Rossi's descendants ran the company until a 1992 merger with Bacardi, the present owner.",
+  "curios": [
+   "The victory figure on the certificate of the firm's first prize, won at the Dublin exhibition of 1865, was worked into the label design.",
+   "In 1970 and 1971 Martini & Rossi backed unofficial women's football world championships in Italy and Mexico, held outside FIFA.",
+   "The brand is one of the candidates for the origin of the martini cocktail's name, though other theories exist."
+  ],
+  "sources": [
+   {
+    "title": "Our History - Martini",
+    "url": "https://www.martini.com/our-heritage/our-history"
+   },
+   {
+    "title": "Martini (vermouth) - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Martini_(vermouth)"
+   }
+  ]
+ },
+ "Meletti 1870 Bitter": {
+  "history": "Meletti 1870 is a red bitter aperitivo from the Silvio Meletti distillery in Ascoli Piceno, in the Marche. The number is the year Silvio Meletti founded the firm, which made its name with an anisette based on his mother's home preparations. The bitter itself is recent. According to the importer's launch announcement, Matteo Meletti, of the fifth generation, went back to the family archives and reworked an old recipe, and the liqueur went on sale across the United States from 1 February 2015.\n\nIt is built from three separately made components, a sweet orange distillate, a bitter orange distillate and an infusion of herbs and spices, which are blended with neutral spirit and sugar. Gentian, coriander, clove and cinnamon are the botanicals named in trade material. The rest of the recipe is not disclosed. It is bottled at 25 percent. The company remains family run, with Mauro and Matteo Meletti in charge.",
+  "curios": [
+   "Silvio Meletti favoured a bain-marie still, which heats indirectly and evaporates slowly.",
+   "His anisette earned an honourable mention at the Paris Universal Exposition of 1878.",
+   "The family also developed the Caffè Meletti on Piazza del Popolo in Ascoli Piceno."
+  ],
+  "sources": [
+   {
+    "title": "Meletti 1870 Bitter technical sheet, Classico Wines",
+    "url": "https://classicowines.com/assets/pdf/tn/Meletti%201870%20Bitter.pdf"
+   },
+   {
+    "title": "Meletti 1870 Bitter Aperitivo, Blackwell's Wines & Spirits",
+    "url": "https://www.blackwellswines.com/products/meletti-1870-bitter-aperitivo-italian-liqueur-750ml"
+   },
+   {
+    "title": "Meletti, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en/pages/produttore-meletti"
    }
   ]
  },
@@ -859,6 +2566,277 @@
    }
   ]
  },
+ "Mezzoemezzo Nardini": {
+  "history": "Mezzoemezzo means half and half, and the bottle is a ready blend of two older Nardini liqueurs, the red Rosso and the rhubarb-based Rabarbaro. The drink came first. The usual aperitivo at the Grapperia Nardini, the firm's bar on the old bridge of Bassano del Grappa, was Rosso with seltzer. By the account given by Italy's historic venues association and by Difford's Guide, a customer in the 1970s tried it with a splash of Rabarbaro and the habit spread, settling as an equal mix of the two.\n\nFor decades the mix was made by hand at the bar and was hard to find outside Bassano. Nardini released it premixed in 2017, at 22%, and later added a small bottled version already cut with soda.\n\nThe company lists Chinese rhubarb, orange, gentian root, Roman wormwood, cinchona and vanilla. The serve is equal parts liqueur and soda with lemon peel.",
+  "curios": [
+   "A sign near the bridge where the drink was born advertises a toothpaste made with Nardini grappa."
+  ],
+  "sources": [
+   {
+    "title": "Nardini Mezzo e Mezzo, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/6018/nardini-mezzo-e-mezzo"
+   },
+   {
+    "title": "Mezzoemezzo Nardini, Nardini",
+    "url": "https://www.nardini.it/product/35484696/mezzoemezzo-nardini?lang=en_US"
+   },
+   {
+    "title": "Mezzo e mezzo, Locali Storici d'Italia",
+    "url": "https://old.localistorici.it/en/category/historical-recipes/"
+   },
+   {
+    "title": "The Hardened Veteran to the Bright, Young Spritz, Roads & Kingdoms",
+    "url": "https://roadsandkingdoms.com/2018/mezzo-e-mezzo-in-bassano/"
+   }
+  ]
+ },
+ "Mirto Zedda Piras": {
+  "history": "Zedda Piras is one of the largest producers of mirto, the Sardinian liqueur made by steeping myrtle in alcohol. The house traces itself to 1854 and to Francesco Zedda Piras, who began as a wine producer in Sardinia. Liqueurs, and mirto above all, became the focus in the twentieth century.\n\nThe brand joined the Sella & Mosca wine group of Alghero in the 1990s and passed to Campari in 2002 when it bought that group. Campari later sold the wines but kept the mirto until December 2025, when it agreed to sell Zedda Piras together with Averna to Illva Saronno, now Disaronno Group. The sale closed on 28 May 2026.\n\nThe red mirto is made from ripe berries of wild Myrtus communis, picked in Sardinian scrub between late November and January, with myrtle leaves also used. It is bottled at 32% ABV at the plant in Alghero.",
+  "curios": [
+   "Zedda Piras and Averna changed hands as a pair for 100 million euros, and the new owner placed them in a company based in Sassari called Meridia.",
+   "By legend it was Sardinian bandits who carried the habit of making myrtle liqueur across to Corsica.",
+   "In antiquity myrtle was held sacred to Aphrodite."
+  ],
+  "sources": [
+   {
+    "title": "Zedda Piras, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en/produttori/zedda"
+   },
+   {
+    "title": "Campari vende Zedda Piras e Amaro Averna, Gambero Rosso",
+    "url": "https://www.gamberorosso.it/notizie/attualita/campari-vendita-zedda-piras-amaro-averna-gruppo-illva-saronno/"
+   },
+   {
+    "title": "Disaronno finalizza l'acquisizione di Averna e Zedda Piras, Forbes Italia",
+    "url": "https://forbes.it/2026/06/03/disaronno-finalizza-lacquisizione-di-averna-e-zedda-piras-da-campari/"
+   },
+   {
+    "title": "Zedda Piras Mirto di Sardegna Rosso, Weinquelle",
+    "url": "https://www.weinquelle.com/artikel/Zedda_Piras_Mirto_di_Sardegna_Rosso_11451_e.html"
+   }
+  ]
+ },
+ "Mr Black Coffee Amaro": {
+  "history": "Mr Black was founded in August 2013 by the designer Tom Baker and the distiller Philip Moore, after Baker tasted a coffee liqueur Moore was making at Distillery Botanica in Erina, on the Central Coast of New South Wales. Their cold brew coffee liqueur came first. The Coffee Amaro followed in late 2017 as the second permanent bottling in the range.\n\nIt joins the house cold brew coffee to an amaro built from 14 botanicals, some distilled and some macerated. Those listed publicly are orange, lemon, lime, grapefruit, angelica, coriander, liquorice root, gentian, quassia, caraway, cardamom, macadamia and an Illawarra plant, alongside the coffee itself. Some of the citrus is picked in the distillery's own garden. It is bottled at 28.5% alcohol.\n\nDiageo took a minority stake in Mr Black in 2015 through its Distill Ventures programme and bought the company outright in September 2022.",
+  "curios": [
+   "Before turning to spirits, Philip Moore ran a large herb-growing business, and the brand credits the amaro to his 30 years of work with plants.",
+   "The parent coffee liqueur is certified kosher by the Kashrut Authority of Australia and New Zealand."
+  ],
+  "sources": [
+   {
+    "title": "Mr Black Coffee Amaro (Difford's Guide)",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/6240/mr-black-coffee-amaro"
+   },
+   {
+    "title": "Mr Black adds Coffee Amaro as second permanent expression (The AU Review)",
+    "url": "https://www.theaureview.com/?p=82789"
+   },
+   {
+    "title": "The chance encounter that sparked Mr Black (Inside FMCG)",
+    "url": "https://insidefmcg.com.au/2018/08/16/the-chance-encounter-that-sparked-mr-black-cold-brew-liquor/"
+   },
+   {
+    "title": "Diageo acquires premium cold brew coffee liqueur Mr Black (Diageo)",
+    "url": "https://www.diageo.com/en/news-and-media/press-releases/2022/diageo-acquires-premium-cold-brew-coffee-liqueur-mr-black"
+   }
+  ]
+ },
+ "Pasubio Vino Amaro": {
+  "history": "Pasubio is a wine-based amaro from Antica Erboristeria Cappelletti, the Trentino herbalist's firm started by Giuseppe Cappelletti in Trento in the early 1900s. The recipe is attributed to Giuseppe himself and dated to the early twentieth century, which makes it one of the house's first bitters. It takes its name from Monte Pasubio, the massif on the border of Trentino and Veneto, which is drawn on the label.\n\nThe base is aged wine rather than neutral spirit, and the strength is 17%. The full recipe is not published. The producer and importer point to mugo pine, the dwarf mountain pine of the Dolomites, and to wild mountain berries, blueberry above all, which is an uncommon ingredient in amaro.\n\nProduction is in house at Aldeno, about 20 km south of Trento, where the fourth generation of the family, Luigi and Maddalena Cappelletti, runs the company.",
+  "curios": [
+   "The mugo pine buds and young cones are gathered wild in spring and then dried in the sun through the summer and into autumn.",
+   "Monte Pasubio was a First World War front line, and in 1917 Italian miners cut a supply road up it that passes through 52 tunnels.",
+   "Maddalena and Luigi Cappelletti pick some of the mugo pine themselves near Lake Molveno."
+  ],
+  "sources": [
+   {
+    "title": "Pasubio Vino Amaro, Haus Alpenz",
+    "url": "https://alpenz.com/product-pasubio.html"
+   },
+   {
+    "title": "An Amaro Tour of the Italian Alps, Punch",
+    "url": "https://punchdrink.com/articles/italian-amaro-tour-alps-italy-braulio-cappelletti/"
+   },
+   {
+    "title": "Pasubio Amaro, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/7107/pasubio-amaro"
+   },
+   {
+    "title": "Pasubio, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pasubio"
+   }
+  ]
+ },
+ "Petrus Boonekamp": {
+  "history": "Petrus Boonekamp is a Dutch-born bitter that the brand dates to 1777, when Petrus Boonekamp, described as an apothecary or distiller and spirits merchant, is said to have made it in a small shop in Leidschendam, South Holland, from genever and a blend of herbs. Accounts differ on the details: another tradition speaks of a Leidschendam pharmacist around 1780 who sold his recipe to a firm in Antwerp. The spices are linked to the Dutch East India trade.\n\nThe style was widely copied, and boonekamp became a generic word for stomach bitters in Belgium, Germany and beyond. This brand found its main market in Italy, introduced there by Buton of Bologna and later owned by Cinzano, Guinness and Diageo.\n\nIn April 2020 Diageo sold it to Gruppo Caffo 1915, the Calabrian maker of Vecchio Amaro del Capo. The recipe is secret. It is bottled at 45% and contains no sugar.",
+  "curios": [
+   "Italian advertising of the 1970s sold it as the bitter for the strong man, with an armoured knight's hand setting the bottle on a table.",
+   "So many makers used the Boonekamp name that the German firm Underberg once sold its own bitter as a Boonekamp too.",
+   "Its Italian nickname is amarissimo, the very bitter one, because of the absence of sugar."
+  ],
+  "sources": [
+   {
+    "title": "about-drinks: Petrus Boonekamp geht in die Hände der Gruppo Caffo 1915 über",
+    "url": "https://www.about-drinks.com/petrus-boonekamp-geht-in-die-haende-der-gruppo-caffo-1915-ueber/"
+   },
+   {
+    "title": "Skurnik Wines: Petrus Boonekamp l'Amaro",
+    "url": "https://www.skurnik.com/?p=348149"
+   },
+   {
+    "title": "Peachridge Glass: What is Boonekamp?",
+    "url": "https://www.peachridgeglass.com/2015/06/what-is-boonekamp/"
+   },
+   {
+    "title": "Bottle of Italy: Petrus Boonekamp",
+    "url": "https://bottleofitaly.com/en/pages/distilleria-petrus-boonekamp"
+   }
+  ]
+ },
+ "Peychaud's Aperitivo": {
+  "history": "Peychaud's Aperitivo is a red bitter liqueur released by the Sazerac Company in February 2016. It takes its name and its colour from Peychaud's Bitters, the gentian-based cocktail bitters devised in New Orleans by the apothecary Antoine Amédée Peychaud, a Creole from Saint-Domingue, in the middle of the nineteenth century. Sazerac owns that brand and makes the bitters at Buffalo Trace Distillery in Kentucky.\n\nThe Aperitivo is a different product from the bitters and is not made alongside them. Difford's Guide lists it as a product of Italy from a producer that Sazerac does not name. It is bottled at 11% alcohol, low even for the aperitivo category.\n\nThe recipe has not been published and no botanical count is given.",
+  "curios": [
+   "The original Peychaud's Bitters are dated only loosely, to some point between 1849 and 1857."
+  ],
+  "sources": [
+   {
+    "title": "Peychaud's Aperitivo Liqueur (Difford's Guide)",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/liqueurs-alc-cordials/botanical-herb/spice/BWS005651/peychauds-aperitivo"
+   },
+   {
+    "title": "Peychaud's Bitters (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peychaud%27s_Bitters"
+   },
+   {
+    "title": "Sazerac's Peychaud's Aperitivo, product launch (Just Drinks)",
+    "url": "https://www.just-drinks.com/news/sazeracs-peychauds-aperitivo-product-launch"
+   }
+  ]
+ },
+ "Picon Bière": {
+  "history": "Picon goes back to Gaétan Picon, a Frenchman born in 1809 who trained in distilleries in Provence and then served with the army in Algeria. In 1837 he began selling an orange bitter there under the name Amer Africain. A bronze medal at the 1862 London exhibition made its reputation, and in 1872 he moved the business to France and built a factory in Marseille.\n\nPicon Bière is the version intended for adding to a glass of beer, the usual way of taking Picon in northern and eastern France, Belgium and Luxembourg. Since 1995 it has been sold alongside Picon Club, which is meant for white wine. The publicly stated recipe is dried orange peel, gentian root and cinchona bark macerated in alcohol, finished with sugar syrup and caramel.\n\nThe original bitter was bottled at 39 percent. The strength was cut in stages and has been 18 percent since 1989. Campari bought the brand from Diageo in May 2022 for about 119 million euros.",
+  "curios": [
+   "Picon refused to enter the 1862 London exhibition, so a local sub-prefect shipped a case there without telling him, and it won a medal.",
+   "In Marseille the zested oranges left over from production were sold in the street as picons, and a seller of them became a figure in the local nativity scene.",
+   "The town of Amnéville in Moselle makes a sausage flavoured with Picon, the Piconwurst."
+  ],
+  "sources": [
+   {
+    "title": "Picon (apéritif), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Picon_(ap%C3%A9ritif)"
+   },
+   {
+    "title": "Picon, Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Picon"
+   },
+   {
+    "title": "The Obscure French Bitter That Took Over Nevada, Saveur",
+    "url": "https://www.saveur.com/amer-picon-nevada"
+   }
+  ]
+ },
+ "Pio Cesare Barolo Chinato": {
+  "history": "Pio Cesare is a family wine house in Piedmont, and its chinato is built on its own Barolo. The house says it made small amounts of Barolo Chinato and vermouth from its earliest years, to a family recipe attributed to the founder.\n\nProduction stopped in the early 1950s, when customers were turning to sweeter liqueur wines and to vermouths with less traditional flavours. The recipe was kept by the founder's granddaughter, and in recent years the winery has gone back to making both drinks in small quantities.\n\nThe recipe is partly disclosed. Bark of two cinchonas, calisaya and succirubra, macerates for 21 days in a small amount of the estate's classic Barolo. Gentian root, rhubarb, cardamom seeds, sweet and bitter orange, cinnamon and other unnamed herbs are then added. After some weeks more Barolo goes in, and the blend is fined, aged four months in oak and rested two months in bottle. It is 16% ABV.",
+  "curios": [
+   "Only about 1,000 bottles are released in a year."
+  ],
+  "sources": [
+   {
+    "title": "Pio Cesare Barolo Chinato, Maisons Marques & Domaines",
+    "url": "https://mmdusa.net/portfolio/pio-cesare/barolo-chinato"
+   },
+   {
+    "title": "Pio Cesare Barolo Chinato, Superiore.de",
+    "url": "https://www.superiore.de/en/wine/piedmont/pio-cesare/barolo-chinato-in-gift-box.html"
+   }
+  ]
+ },
+ "Poli Vaca Mora Amaro": {
+  "history": "Vaca Mora is the amaro of Poli Distillerie at Schiavon, between Vicenza and Bassano del Grappa. The name is Veneto dialect for black cow, the local nickname for the steam trains that once crossed the province. GioBatta Poli, who had traded in wine, groceries and straw hats, moved to Schiavon in 1885 and opened the Osteria al Cappello beside the line. The company says travellers waiting for the train drank wine or a bitter herb infusion there, and that the driver sometimes stepped in for a quick one. The distillery was added to the tavern premises in 1898.\n\nThe liqueur is an infusion of plants, herbs, flowers, peels and roots in grappa and alcohol, bottled at 32%. Poli does not publish the botanicals.\n\nCompany records date the Bassano to Vicenza steam line to November 1910, so the name belongs to the railway era in general.",
+  "curios": [
+   "By a story Poli tells, a driver on the line up to Asiago fixed a piece of iron to the funnel so the smoke split into two horns, a joke aimed at husbands riding up to join wives on skiing holidays.",
+   "In 1937 the Vaca Mora stopped outside the distillery to load cakes of pressed grape seeds, a fuel left over from making grape seed oil.",
+   "Before turning innkeeper the founder had traded in straw hats, and his tavern was called Al Cappello, meaning at the hat."
+  ],
+  "sources": [
+   {
+    "title": "Vaca Mora, Poli Distillerie",
+    "url": "https://www.poligrappa.com/eng/liqueurs/vaca-mora"
+   },
+   {
+    "title": "Vaca Mora Riserva, Poli Distillerie",
+    "url": "https://www.poligrappa.com/eng/liqueurs/vaca-mora-riserva"
+   },
+   {
+    "title": "The Vaca Mora train stop at the Poli Distillery, Poli Distillerie",
+    "url": "https://www.poligrappa.com/eng/tappe-poli-distillerie/the-vaca-mora-train-stop-at-the-poli-distillery.php"
+   }
+  ]
+ },
+ "R. Jelînek Fernet": {
+  "history": "This Czech fernet comes from Rudolf Jelínek, the distillery at Vizovice in Moravia that is best known for slivovitz. Sellers of the liqueur trace its style to the late nineteenth century, under the Habsburg monarchy, and to the country around the spa town of Luhačovice. A precise date and author are not recorded. It is bottled at 38% and the herbs and spices in it are not disclosed.\n\nThe Jelínek family came from Luhačovice, where Jakub Jelínek was a brewer. His son Zikmund rented a distillery in Vizovice from 1882 and founded his own in the early 1890s. Zikmund's son Rudolf gave the firm its present name in 1926. The business was taken from the family under German occupation, nationalised after the war, and returned to private ownership after 1989.",
+  "curios": [
+   "Rudolf Jelínek began making kosher spirits in the 1930s and shipped his first bottles to the United States in 1934.",
+   "Rudolf Jelínek and his wife were murdered at Auschwitz in 1944, and the communist state later kept his name on the bottles because the brand earned hard currency abroad.",
+   "The first written record of distilling at Vizovice dates from 1585."
+  ],
+  "sources": [
+   {
+    "title": "Radio Prague International: Rudolf Jelínek, Moravian slivovitz maker with a fascinating history",
+    "url": "https://english.radio.cz/node/8765139"
+   },
+   {
+    "title": "Delicando: R. Jelínek Fernet Liqueur 38%",
+    "url": "https://gastro.delicando.com/en/products/33432-r-jelinek-fernet-liqueur-38-vol-07l-en"
+   },
+   {
+    "title": "Wooden Cork: Rudolph Jelinek Fernet Liqueur",
+    "url": "https://woodencork.com/collections/liqueur/products/rudolph-jelinek-fernet-liqueur"
+   }
+  ]
+ },
+ "Rabarbaro Nardini": {
+  "history": "Rabarbaro Nardini is the rhubarb bitter of the Nardini distillery in Bassano del Grappa. It takes its name from rabarbaro, Italian for rhubarb, and is flavoured with the root of Chinese rhubarb, not the stalks. Nardini does not say when it was first made.\n\nThe recipe is not published beyond the rhubarb root, with retailers listing herbs, roots, alcohol and sugar. It is an infusion, rested in steel and not in wood, and is bottled at 19%, below the 24% of the house Bitter and Rosso.\n\nIts main role in Bassano is as half of the town's aperitivo. At the Nardini bar on the old bridge it is poured in equal measure with the house Rosso, lengthened with soda and finished with lemon peel, a mix the firm later bottled as Mezzoemezzo.",
+  "curios": [
+   "The bar where it is served stands at the end of a wooden bridge built to a 1569 design by Palladio and rebuilt after the Second World War by the Alpini mountain troops.",
+   "The Nardini family firm belongs to Les Hénokiens, a club open only to family companies more than 200 years old."
+  ],
+  "sources": [
+   {
+    "title": "Nardini Rabarbaro, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/1740/nardini-rabarbaro"
+   },
+   {
+    "title": "Amaro Rabarbaro Nardini, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en-us/products/amaro-rabarbaro-nardini-100cl-nardini"
+   },
+   {
+    "title": "The Hardened Veteran to the Bright, Young Spritz, Roads & Kingdoms",
+    "url": "https://roadsandkingdoms.com/2018/mezzo-e-mezzo-in-bassano/"
+   }
+  ]
+ },
+ "Ramazzotti Aperitivo Rosato": {
+  "history": "Aperitivo Rosato is a modern addition to a very old name. Ramazzotti goes back to 1815, when Ausano Ramazzotti, a pharmacist from Bologna, began making his amaro in Milan. The brand has belonged to the French group Pernod Ricard since 1985 and is bottled at Canelli, in the province of Asti.\n\nThe Rosato was presented on 20 March 2014 by Pernod Ricard's German subsidiary, first in bars and restaurants and then in shops that summer. At launch the company said it had been developed exclusively for the German market, where Ramazzotti was known as an after-dinner bitter, and it was the first aperitif to carry the name. It has since been sold in other countries, including the United States.\n\nIt is a pink liqueur of 15% alcohol. The only flavourings the company names are hibiscus and orange blossom, and the rest of the recipe is not published.",
+  "curios": [
+   "The recipe was tuned through surveys and tasting tests with the mainly female audience that the German launch was aimed at.",
+   "The house serve at launch, called Rosato Mio, was garnished with basil leaves."
+  ],
+  "sources": [
+   {
+    "title": "Aperitivo Rosato, die fruchtig-frische Produktinnovation von Ramazzotti, about-drinks",
+    "url": "https://www.about-drinks.com/aperitivo-rosato-die-fruchtig-frische-produktinnovation-von-ramazzotti/"
+   },
+   {
+    "title": "Ramazzotti (amaro), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ramazzotti_(amaro)"
+   },
+   {
+    "title": "Ramazzotti: Bitters Full of Botanical Bliss, Eataly",
+    "url": "https://www.eataly.com/us_en/magazine/producer-stories/ramazzotti-bitters-botanical-bliss"
+   }
+  ]
+ },
  "Riga Black Balsam": {
   "history": "Riga Black Balsam traces its recipe to 1752, when the Riga apothecary Abraham Kunze began selling a herbal balsam as a remedy. His version was a pale, fairly weak medicinal tincture. In 1789 Semyon Leluchin obtained a patent and turned it into a stronger, black drink meant for general consumption. During the nineteenth century the Wolfschmidt firm was the largest producer.\n\nThe recipe was lost in 1939 when its last keepers, the Schrader brothers, left for Germany. It was reconstructed in 1950 by former staff, with the technologist Maiga Podračniece credited with a central role. The balsam is made today by Latvijas Balzams in Riga.\n\nThe producer states 24 natural ingredients, 17 of them botanicals. Those disclosed include bilberries, raspberries, birch buds, ginger, gentian, wormwood, valerian, nutmeg, peppercorn, honey and burnt sugar. The exact recipe is secret. The liquid is matured in oak and sold in ceramic bottles.",
   "curios": [
@@ -874,6 +2852,31 @@
    {
     "title": "Everything you've wanted to know about Riga Black Balsam, Live Riga",
     "url": "https://www.liveriga.com/en/14600-riga-black-balsam"
+   }
+  ]
+ },
+ "Rosso Nardini": {
+  "history": "Rosso Nardini is the bright red aperitivo liqueur of the Nardini distillery and the traditional pre-dinner drink of Bassano del Grappa, where it is served cold with soda or seltzer and a strip of lemon peel at the firm's bar on the old bridge. The date of its first production is not recorded.\n\nIt sits close to a red vermouth in style, and is sometimes described as one, but it is built on neutral spirit and not on wine. Difford's Guide notes that a portion of vermouth is blended into the infusion. The company names orange, gentian root, calisaya cinchona and vanilla as the flavourings, and it is bottled at 24%.\n\nSince the 1970s it has also been one half of the Mezzoemezzo, mixed in equal measure with Nardini Rabarbaro.",
+  "curios": [
+   "Copper vessels from the late 1700s and early 1800s are still on show in the bar where the Rosso is poured, and its cellars keep marks of the 1966 flood of the river Brenta.",
+   "Reference guides have filed it both as a vermouth and as a liqueur, since it has a spirit base but contains some vermouth."
+  ],
+  "sources": [
+   {
+    "title": "Rosso Nardini, Nardini",
+    "url": "https://www.nardini.it/product/22368707/?lang=en_US"
+   },
+   {
+    "title": "Nardini Rosso, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/2035/nardini-rosso"
+   },
+   {
+    "title": "Mezzo e mezzo, Locali Storici d'Italia",
+    "url": "https://old.localistorici.it/en/category/historical-recipes/"
+   },
+   {
+    "title": "Visita alla Distilleria Nardini di Bassano del Grappa, Beverfood",
+    "url": "https://www.beverfood.com/visita-distilleria-nardini-bassano-del-grappa/"
    }
   ]
  },
@@ -895,6 +2898,97 @@
    {
     "title": "Distillerie de la Salers, Haus Alpenz",
     "url": "https://alpenz.com/producer-distillerie_de_la_salers.html"
+   }
+  ]
+ },
+ "Salmiakki Dala Scandinavian Fernet": {
+  "history": "Salmiakki Dala comes from the people behind Bittermens, the cocktail bitters company run by Avery and Janet Glasser since 2007. Bittermens Spirits was started in 2011 with partner Mayur Subbarao, and its Nordic-styled bottlings were later grouped as Dala Spirits, named for the painted wooden Dala horse of Swedish folk tradition.\n\nThe idea was to cross a classic fernet with salmiak, the salty liquorice confection popular across the Nordic countries. The brand describes the Nordic flavour palette it works with as wormwood, dill, caraway, liquorice and sal ammoniac.\n\nThe complete recipe has not been published, and where the liqueur is produced is reported inconsistently.",
+  "curios": [
+   "Bittermens describes itself as the first independent cocktail bitters maker licensed in the United States after Prohibition.",
+   "The first Dala spirit was a Nordic-style bitter schnapps that the Glassers launched in Sweden in autumn 2012."
+  ],
+  "sources": [
+   {
+    "title": "Salmiakki Dala Bitter, Aries Wine and Spirits",
+    "url": "https://aries-wineny.com/product/salmiakki-dala-bitter/"
+   },
+   {
+    "title": "Nordic Spirits, FED Guides",
+    "url": "https://fed-guides.squarespace.com/features/nordic-spirits"
+   }
+  ]
+ },
+ "Schierker Feuerstein": {
+  "history": "Schierker Feuerstein was created in 1908 by Willy Drube, a 28-year-old pharmacist, at his pharmacy Zum Roten Fingerhut in Schierke, a resort village in the Harz mountains. He devised it as a stomach remedy for spa guests. The name comes from the Feuersteinklippen, a reddish granite outcrop in the village that resembles the red-brown colour of the liqueur and has appeared on the label from the start. The trademark was registered in 1924.\n\nAfter the war Schierke lay in East Germany. Drube's son-in-law Ernst Geyer founded a second company at Bad Lauterberg in the West in 1952, and the Schierke business was expropriated in 1972. Drube's grandson Dieter Geyer bought it back in 1990, and the family still owns the reunited firm.\n\nIt is a 35% semi-bitter made by steeping domestic and imported herbs and roots in grain spirit. The exact mix is secret. Herbs are still prepared in the old pharmacy and bottling is at Bad Lauterberg.",
+  "curios": [
+   "During the division of Germany the eastern plant worked from a so-called wartime recipe because many of the original herbs and roots could not be obtained, while the western plant kept the original.",
+   "The founder's pharmacy was named after the red foxglove, and the building now also houses holiday apartments.",
+   "The company bought the naming rights to the ice arena in Schierke in 2017."
+  ],
+  "sources": [
+   {
+    "title": "Schierker Feuerstein (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Schierker_Feuerstein"
+   },
+   {
+    "title": "Schierker Feuerstein: Story",
+    "url": "https://schierker-feuerstein.de/story/"
+   },
+   {
+    "title": "Schierker Feuerstein",
+    "url": "https://www.schierker-feuerstein.de/"
+   }
+  ]
+ },
+ "Silvio Carta Mirto": {
+  "history": "This mirto comes from the Silvio Carta winery and distillery near Oristano on the west coast of Sardinia. Silvio Carta, born in 1929 to a farming family in Baratili San Pietro, started the business in the early 1950s to make Vernaccia di Oristano. When demand for that wine fell, he and his son Elio, a trained oenologist, added a distillery and liqueur plant. One account dates it to the late 1970s and the family's own gives 1982.\n\nMirto was among the traditional Sardinian liqueurs the new plant was built for. The red version uses only ripe berries of myrtle, which grows wild near the coast. They infuse in alcohol for several months and are then pressed, and the liqueur is sweetened and bottled at 30% ABV. A separate Ricetta Storica bottling is presented as following a historic Sardinian recipe.\n\nThe third generation now works in the firm.",
+  "curios": [
+   "Silvio Carta had no formal schooling and began with a small plot inherited from his father at the age of 23.",
+   "The house ages its wines and spirits in old Sardinian chestnut casks, which the family says can be reused indefinitely, unlike oak.",
+   "The winery and distillery run on their own photovoltaic power."
+  ],
+  "sources": [
+   {
+    "title": "Così è nata Silvio Carta, Forbes Italia",
+    "url": "https://forbes.it/2025/10/09/cosi-e-nata-silvio-carta-lazienda-vinicola-e-distilleria-nel-cuore-della-sardegna/"
+   },
+   {
+    "title": "Alberto Mason: the grandson of Sardinia's Silvio Carta, Australian Bartender",
+    "url": "https://australianbartender.com.au/?p=50650"
+   },
+   {
+    "title": "Mirto di Sardegna Silvio Carta, Vino.com",
+    "url": "https://www.vino.com/en/dettaglio/mirto-di-sardegna-silvio-carta.html"
+   },
+   {
+    "title": "Farewell to Silvio Carta, L'Unione Sarda",
+    "url": "https://www.unionesarda.it/en/sardinia/farewell-to-silvio-carta-the-quot-lordquot-of-vernaccia-gnau2d6a"
+   }
+  ]
+ },
+ "Sonnema Beerenberg": {
+  "history": "Sonnema Berenburg dates from 1860, when Fedde Sonnema, an innkeeper in the Frisian town of Dokkum, began selling his own herbal bitter on a jenever base. The company's account is that Frisian skippers brought packets of herbs from the Amsterdam merchant Hendrik Beerenburg north by boat, and that Sonnema added plants he gathered around the Frisian lakes and meadows. He spelled the name with one e fewer than the original.\n\nIn 1970 the firm merged with a berenburg maker in Bolsward and settled there. The brand now belongs to Herman Jansen Beverages, and the Bolsward visitor centre has closed.\n\nThe recipe is secret and the number of herbs is not published. The company does name sandalwood, wormwood, juniper, bay leaf, gentian root, orange peel, centaury, nettle and calamus. Some herbs are extracted and others distilled. The standard strength is 30 percent.",
+  "curios": [
+   "Dutch Wikipedia attributes the single e in Berenburg to Sonnema lacking the rights to the Beerenburg name, which Weduwe Joustra claims.",
+   "The company describes a continuous herb bed, to which fresh herbs are added while some of the old ones stay in place.",
+   "A 160th anniversary edition called Sonnema 1860 was released in 2020 at 35 percent with a different herb blend."
+  ],
+  "sources": [
+   {
+    "title": "Over Sonnema, Sonnema",
+    "url": "https://www.sonnema.nl/over-sonnema/"
+   },
+   {
+    "title": "Recept, Sonnema",
+    "url": "https://www.sonnema.nl/over-sonnema/recept/"
+   },
+   {
+    "title": "Sonnema Berenburg, Wikipedia (Dutch)",
+    "url": "https://nl.wikipedia.org/wiki/Sonnema_Berenburg"
+   },
+   {
+    "title": "Sonnema celebrates 160th anniversary with special Berenburg, The Art of Drinks",
+    "url": "https://theartofdrinks.nl/en/sonnema-celebrates-160th-anniversary-with-special-berenburg"
    }
   ]
  },
@@ -968,6 +3062,106 @@
    }
   ]
  },
+ "Suze Saveur D'Autrefois": {
+  "history": "Saveur d'Autrefois, meaning taste of yesteryear, is a stronger bottling of the French gentian aperitif Suze. It was introduced in 2009 for what the company counted as the brand's 120th anniversary. It is bottled at 20 percent rather than the 15 percent usual in France, and is said to be inspired by the original formulation, with a more pronounced gentian character and less sweetness. The label says only that it takes its inspiration from the original recipe. A bottle under this name was on sale in the United States by 2012, and the same blend has since been sold simply as Suze.\n\nSuze itself is credited to the Parisian distiller Fernand Moureaux and his partner Henri Porte. The company dates it to 1889, though the documented history of the brand begins with its registration in 1898. Pernod bought the firm in 1965, and Pernod Ricard makes it at the Caves Byrrh in Thuir. Gentian roots are macerated in alcohol and distilled, then blended with secret botanicals.",
+  "curios": [
+   "Suze was first sold at 32 percent alcohol, then cut to 20 percent after the First World War and 15 percent after the Second.",
+   "Picasso pasted a real Suze label into his 1912 collage Verre et bouteille de Suze.",
+   "Wild gentian roots take 20 to 30 years to mature before they are dug up by hand."
+  ],
+  "sources": [
+   {
+    "title": "Suze, Oxford Companion to Spirits and Cocktails via Spirits & Distilling",
+    "url": "https://www.spiritsanddistilling.com/dictionary/acref-9780199311132-e-1309"
+   },
+   {
+    "title": "Suze gentian liqueur, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/4215/suze-gentian-liqueur"
+   },
+   {
+    "title": "Suze, Kindred Cocktails",
+    "url": "https://kindredcocktails.com/node/322"
+   },
+   {
+    "title": "Suze, VinePair",
+    "url": "https://vinepair.com/articles/ntk-suze/"
+   }
+  ]
+ },
+ "Tattersall Fernet": {
+  "history": "Tattersall Fernet comes from Tattersall Distilling, which opened in Minneapolis in 2015. The founders are Dan Oskey and Jon Kreidler, childhood friends who went into business after Kreidler took a distilling course at Michigan State University. Liqueurs make up much of its range alongside gin and whiskey, and the company now lists its address at River Falls, Wisconsin.\n\nThe year the fernet was first released is not recorded, though it was part of the range by 2016. The recipe is not disclosed. Tattersall says it uses more than 30 botanicals, spices and herbs, ages the liqueur in its own bourbon barrels and bottles it at 35 percent alcohol, describing the result as drier than traditional fernets.",
+  "curios": [],
+  "sources": [
+   {
+    "title": "Fernet - Tattersall Distilling",
+    "url": "https://www.tattersalldistilling.com/products/fernet"
+   },
+   {
+    "title": "About - Tattersall Distilling",
+    "url": "https://www.tattersalldistilling.com/about/"
+   },
+   {
+    "title": "Made in Minnesota: Tattersall Distilling - Haskell's",
+    "url": "https://blog.haskells.com/made-in-minnesota-tattersall-distilling"
+   },
+   {
+    "title": "Tasting Three Spirits from Minneapolis' Tattersall Distilling - Paste",
+    "url": "https://www.pastemagazine.com/drink/tattersall-distilling/tasting-three-spirits-from-minneapolis-tattersall"
+   }
+  ]
+ },
+ "Tempus Fugit Kina L'Aero": {
+  "history": "Kina L'Aéro d'Or is a quinquina, a wine aperitif made bitter with cinchona bark, from Tempus Fugit Spirits. The company was set up in California in the mid 2000s by John Troia and Peter Schaf to bring back forgotten liqueurs and aperitifs from old recipes. The kina was released in 2012 under the name Kina L'Avion d'Or and was later renamed. It was aimed at bartenders looking for something close to Kina Lillet, the bitter aperitif that older cocktail books call for and that no longer exists in that form.\n\nIt is made in Switzerland by Oliver Matter at the Matter-Luginbühl distillery in Kallnach, and is reported to follow a recipe from his great-grandfather Ernst Luginbühl-Bögli, who founded the firm. The base is white wine from Cortese grapes grown in Piedmont, infused with cinchona bark, orange peel, wormwood and other spices that are not all disclosed. It is bottled at 18 percent.\n\nThe name means the golden aeroplane.",
+  "curios": [
+   "The label commemorates Louis Blériot's flight across the English Channel in 1909 in a monoplane of his own design.",
+   "An early description of the first release also listed ginger and sandalwood among the flavourings.",
+   "Quinquina wines were developed to make quinine easier to take for French soldiers posted to malarial colonies."
+  ],
+  "sources": [
+   {
+    "title": "Tempus Fugit Kina L'Aéro d'Or, Difford's Guide",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/5034/tempus-fugit-kina-laero-dor"
+   },
+   {
+    "title": "Kina L'Avion d'Or Released, Tasting Table",
+    "url": "https://www.tastingtable.com/684632/kina-lavion-dor-released-an-aperitif-replacement"
+   },
+   {
+    "title": "Bar-Vademecum",
+    "url": "https://bar-vademecum.eu/?p=307"
+   },
+   {
+    "title": "Tempus Fugit, Difford's Guide",
+    "url": "https://www.diffordsguide.com/producer/1305/tempus-fugit/story"
+   }
+  ]
+ },
+ "Torani Amer": {
+  "history": "Torani Amer is an American stand-in for French Amer Picon, made for decades by Torani, the San Francisco syrup company founded in 1925 by Rinaldo and Ezilda Torre, immigrants from Lucca. Accounts of its start differ. A company representative told Saveur that Torani began making an amer just after Prohibition ended, because the city's Basque community wanted a local, cheaper base for the Picon Punch. The company's 2024 announcement instead dates the product to the 1960s, under Harry Lucheta, a son-in-law of the founders.\n\nIt became the standard amer in Basque American bars and boarding houses in Nevada, California and Idaho once Amer Picon stopped being exported and was reduced in strength. It is bottled at 80 proof. The formula is confidential, but the company describes bitter orange, cinchona bark, gentian and a little mint.\n\nIn December 2024 Torani said it would stop production in March 2025 and hand the recipe, free of charge, to Ferino Distillery in Reno, owned by Joe Cannella, which now makes it in Nevada.",
+  "curios": [
+   "After Torani dropped its other spirits in the late 1980s, the amer was the only alcoholic product left in a range of more than 160 non-alcoholic flavours.",
+   "A shortage of the liqueur in 2024 lasted a couple of months in Nevada, and in June 2025 the Picon Punch was made the official state drink.",
+   "Old ranchers are said to have kept the lemon rinds in their glass to count how many Picon Punches they had drunk."
+  ],
+  "sources": [
+   {
+    "title": "The Obscure French Bitter That Took Over Nevada, Saveur",
+    "url": "https://www.saveur.com/amer-picon-nevada"
+   },
+   {
+    "title": "Torani and Ferino Distillery Partner to Preserve the Iconic Amer Liqueur, Business Wire via FinancialContent",
+    "url": "https://markets.financialcontent.com/stocks/article/bizwire-2024-12-10-torani-and-ferino-distillery-partner-to-preserve-the-iconic-amer-liqueur"
+   },
+   {
+    "title": "Picon Punch is having a big year in Nevada, NPR via WFAE",
+    "url": "https://www.wfae.org/npr-arts-life/2025-10-06/a-contribution-from-basque-immigrants-picon-punch-is-having-a-big-year-in-nevada"
+   },
+   {
+    "title": "Picon Punch, Punch",
+    "url": "https://punchdrink.com/articles/picon-punch-cocktail/"
+   }
+  ]
+ },
  "Underberg": {
   "history": "Hubert Underberg founded his firm in Rheinberg, on the Lower Rhine in Germany, on 17 June 1846. It was also the day he married Catharina Albrecht, and the business was first called H. Underberg-Albrecht. The bitter carries the family name and the motto Semper Idem, meaning always the same.\n\nUnderberg is still a family company, now in its fifth generation. Production stopped in 1939 for lack of raw materials and resumed in December 1949. That year the founder's grandson Emil Underberg introduced the 20 ml single-portion bottle, wrapped in straw-coloured paper, which is the only format in which the bitter is sold.\n\nThe recipe is secret. The company says only that it uses herbs from 43 countries, and that the extract is matured for several months in Slovenian oak. The exact botanicals have never been published.",
   "curios": [
@@ -987,6 +3181,31 @@
    {
     "title": "Underberg, VinePair",
     "url": "https://vinepair.com/articles/ntk-underberg-bitters-guide/"
+   }
+  ]
+ },
+ "Varnelli Dell'Erborista Amaro": {
+  "history": "Amaro dell'Erborista, the herbalist's amaro, is made by Distilleria Varnelli in the Marche, on the slopes of the Sibillini mountains. The house dates from 1868, when the herbalist Girolamo Varnelli began working with mountain plants and created Amaro Sibilla, a bitter based on gentian and cinchona. His son Antonio later developed the dry anise spirit for which Varnelli is best known in Italy.\n\nIt is made the same old-fashioned way as Sibilla. Herbs, roots and barks are boiled as a decoction over a wood fire, and the liquid is sweetened only with honey, with no sugar. It is bottled unfiltered at 21% alcohol, so it is cloudy in the glass. The full recipe is not published, though gentian and rhubarb are regularly named.\n\nThe company has its headquarters at Muccia and is run by four women of the fourth generation of the Varnelli family.",
+  "curios": [
+   "Because it is left unfiltered, one drinks writer compared its appearance to a wheat beer, and another to cloudy apple cider.",
+   "The house's first product, Amaro Sibilla, won a gold medal at the international exhibition in Turin in 1909."
+  ],
+  "sources": [
+   {
+    "title": "Varnelli producer page, Bottle of Italy",
+    "url": "https://bottleofitaly.com/en/pages/produttore-varnelli"
+   },
+   {
+    "title": "A Field Guide to Italian Amaro, Saveur",
+    "url": "https://www.saveur.com/guide-italian-amaro"
+   },
+   {
+    "title": "Introducing Varnelli, Chambers Street Wines",
+    "url": "https://chambersstwines.com/blogs/articles/introducing-varnelli"
+   },
+   {
+    "title": "Varnelli Amaro Erborista, Vine Arts",
+    "url": "https://vinearts.ca/product/varnelli-amaro-erborista"
    }
   ]
  },
@@ -1031,6 +3250,50 @@
    }
   ]
  },
+ "Weduwe Joustra Beerenburg": {
+  "history": "Weduwe Joustra means Widow Joustra. In 1864, after the early death of the Sneek wine merchant Steven Joustra, his widow Anjenette began making a herbal bitter to support herself. By the usual account she learned the method from passing boat crews, who steeped the stomach herbs sold by the Amsterdam spice merchant Hendrik Beerenburg in jenever. Sources date Beerenburg's shop variously to 1645 and 1724.\n\nThe business stayed with her descendants for generations and still operates from Kleinzand 32 in Sneek, a building dated 1484. A later owner, Jaap Sonnenberg, obtained permission from Beerenburg's heirs to reproduce the herb blend. After the parent company Dirkzwager went bankrupt in 2016, the brand passed to Boomsma of Leeuwarden.\n\nThe recipe is secret. About 25 herbs, gentian among them, are steeped for roughly a month in mild jenever, and the standard bottling is 35 percent.",
+  "curios": [
+   "The distillery claims the exclusive right to the double-e spelling Beerenburg, which is why rivals write Berenburg or Beerenburger.",
+   "The shop still has a liquor organ, a rack of old spirit barrels from which customers once had their own bottles refilled.",
+   "For its 150th anniversary in 2014 the company released a beerenburg aged 15 years in oak."
+  ],
+  "sources": [
+   {
+    "title": "Weduwe Joustra, Wikipedia (Dutch)",
+    "url": "https://nl.wikipedia.org/wiki/Weduwe_Joustra"
+   },
+   {
+    "title": "Beerenburg distillery, Sneek tourist office",
+    "url": "https://www.sneek.nl/en/routes/beerenburg-distillery"
+   },
+   {
+    "title": "Traditional tonic, Stayokay",
+    "url": "https://www.stayokay.com/en/tips/traditional-tonic"
+   },
+   {
+    "title": "Beerenburg, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beerenburg"
+   }
+  ]
+ },
+ "Wurzelpeter": {
+  "history": "Wurzelpeter is a Berlin herbal liqueur first made in 1935 by Heyer & Pöschke, a wine and spirits wholesaler founded that year in Berlin-Mitte by Paul Pöschke and Walter Heyer. Pöschke is credited with developing it, and the recipe is said to go back to one documented in 1875. The name refers to the roots (Wurzel) in the recipe, which also uses bark, herbs and spices. No full ingredient list is published.\n\nPöschke later left for West Germany, and from about 1960 the liqueur was made by the state enterprise VEB Bärensiegel in East Berlin. It became a cult drink of the GDR, often compared to Jägermeister.\n\nAfter reunification the wine firm F. W. Langguth Erben bought Bärensiegel in 1990 and kept production in Berlin. The strength, 40% in GDR times, was cut to 30% and raised again to 40% in 2017. The brand has since moved to Nordbrand Nordhausen in Thuringia.",
+  "curios": [
+   "In East Germany it was Bückware, goods so scarce that shopkeepers kept them under the counter for favoured customers or barter.",
+   "The long-running slogan, which says that sooner or later everyone drinks Wurzelpeter, has also been read as a dark joke about death.",
+   "The label carries a kobold, and a later redesign made it fluorescent."
+  ],
+  "sources": [
+   {
+    "title": "Wurzelpeter (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Wurzelpeter"
+   },
+   {
+    "title": "Wurzelpeter (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wurzelpeter"
+   }
+  ]
+ },
  "Zucca Rabarbaro Amaro": {
   "history": "Rabarbaro Zucca was first made in Milan in 1845 by Ettore Zucca. By the usual account he was inspired by a rhubarb preparation that his wife, Tilde Beduschi, used to drink. Zucca is the family surname and has nothing to do with the Italian word for pumpkin. Rabarbaro means rhubarb, the root that defines the drink.\n\nThe brand now belongs to Illva Saronno, the group behind Disaronno, which produces and distributes it.\n\nThe base is rhubarb root, which the company says comes from the mountains of Gansu in northern China, infused in alcohol for about ten days. Other ingredients on record are bitter orange peel, cardamom seeds and cinchona, with a blend of aromatic herbs that is not disclosed.",
   "curios": [
@@ -1054,6 +3317,50 @@
    {
     "title": "Bar Zucca, now Camparino, Luca Turin",
     "url": "https://lucaturin.substack.com/p/bar-zucca-now-camparino"
+   }
+  ]
+ },
+ "Zwack Liqueur/Unicum Next": {
+  "history": "Unicum Next is a milder sibling of Unicum, the Hungarian bitter made by the Zwack company of Budapest. It was introduced in Hungary in the early 2000s to reach younger drinkers, using essentially the same recipe as Unicum but with less bitterness and a pronounced citrus character. In the United States the same liqueur was sold simply as Zwack, launched soon after Sándor and Izabella Zwack, the sixth generation, took over the company in 2008. For some years it was the only Zwack product on the American market, until Unicum and Unicum Plum arrived in 2013.\n\nThe parent recipe is secret and is said to use more than 40 herbs and spices, some distilled and some macerated, with ageing in oak casks. By legend it dates to 1790 and a court physician named Zwack. The firm itself was founded by József Zwack in the 1840s, nationalised in 1948, and bought back by Péter Zwack in 1989.",
+  "curios": [
+   "When the factory was nationalised, Béla Zwack is reported to have handed the communist authorities a fake recipe and stayed on as an ordinary worker, while János and Péter Zwack left for the Bronx with the real one.",
+   "Unicum is said to owe its name to Emperor Joseph II, who on tasting it supposedly declared it a unicum, something unique.",
+   "Péter Zwack, who recovered the company, was appointed Hungarian ambassador to the United States in 1990."
+  ],
+  "sources": [
+   {
+    "title": "Zwack (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zwack"
+   },
+   {
+    "title": "Unicum (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Unicum"
+   },
+   {
+    "title": "Difford's Guide: Unicum Next",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/686/unicum-next"
+   },
+   {
+    "title": "Drinkhacker: Review of Zwack, Unicum and Unicum Plum",
+    "url": "https://www.drinkhacker.com/2014/01/13/review-zwack-unicum-zwack-plum-liqueur/"
+   }
+  ]
+ },
+ "Zwack Unicum": {
+  "history": "Unicum is the bitter liqueur of the Zwack family of Budapest. The company's story places its invention in 1790, when a Dr. Zwack, physician to the Habsburg court, is said to have offered it to Emperor Joseph II, whose reply, \"Das ist ein Unikum\", supplied the name. That account is a legend. The firm itself, J. Zwack & Co., was founded by József Zwack in 1840, or 1847 by some sources, and grew into one of the largest distilleries in central Europe.\n\nThe factory was damaged in the Second World War and nationalised in 1948. János Zwack and his son Péter left for the United States, settling in the Bronx. Péter returned in 1988, bought the business back from the state the next year and put the original Unicum on sale again in 1990.\n\nThe recipe is secret. More than 40 herbs and spices are said to be used, and the liqueur rests for over six months in oak casks.",
+  "curios": [
+   "When the factory was nationalised, Béla Zwack stayed behind, handed the state a false recipe and worked on as an ordinary employee, so the Unicum sold under communism was a different formula.",
+   "Before emigrating, János Zwack entrusted a family friend in Milan with making Unicum to the original recipe.",
+   "Péter Zwack became Hungary's ambassador to the United States in 1990, the year the original Unicum returned to the home market."
+  ],
+  "sources": [
+   {
+    "title": "Unicum - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Unicum"
+   },
+   {
+    "title": "Zwack - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zwack"
    }
   ]
  }
